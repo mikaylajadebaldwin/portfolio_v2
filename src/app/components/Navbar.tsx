@@ -19,7 +19,7 @@ export function Navbar() {
 
         {/* CV Button */}
         <a
-          href="/MikaylaBaldwin_CV_261001.pdf"
+          href="/Mikayla_Baldwin_CV_261222.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className={styles.cv}

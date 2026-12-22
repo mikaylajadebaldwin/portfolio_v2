@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import styles from "./page.module.css";
 
 const EMAIL = "mikaylajadebaldwin@gmail.com";
-const CV = "/MikaylaBaldwin_CV_261001.pdf";
+const CV = "/Mikayla_Baldwin_CV_261222.pdf";
 
 // The projects. To add a project, copy one { ... } block and change it.
 // subtitle: shown next to the name in the list on the left
