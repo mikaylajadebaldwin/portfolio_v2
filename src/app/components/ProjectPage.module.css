@@ -144,6 +144,17 @@
   background-color: #f2f2f2;
 }
 
+/* Framed images: light grey background with space around each image */
+.framed img {
+  background-color: transparent;
+}
+.framed .rowOne,
+.framed .rowTwo,
+.framed .rowThree {
+  background-color: #f2f2f2;
+  padding: 48px;
+}
+
 /* ---------- Smaller screens: one column ---------- */
 @media (max-width: 900px) {
   .page {
@@ -169,6 +180,11 @@
   .rowTwo,
   .rowThree {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .framed .rowOne,
+  .framed .rowTwo,
+  .framed .rowThree {
+    padding: 16px;
   }
   .headerLeft {
     align-items: flex-start;

@@ -10,6 +10,9 @@ export type ProjectSection = {
   tags?: string[];
   // Each row is a list of image file names. 1 image = full width, 2 = side by side, 3 = three across.
   rows: string[][];
+  // true = show the images on a light grey background with some space around them
+  // (good for white pages like brand guidelines, so their edges are visible)
+  framed?: boolean;
 };
 
 export type Project = {
@@ -66,7 +69,7 @@ export function ProjectPage({ project }: { project: Project }) {
             )}
           </div>
 
-          <div className={styles.images}>
+          <div className={`${styles.images} ${section.framed ? styles.framed : ""}`}>
             {section.rows.map((row) => (
               <div
                 key={row.join("-")}

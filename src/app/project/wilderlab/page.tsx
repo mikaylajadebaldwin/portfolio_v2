@@ -37,7 +37,8 @@ const project: Project = {
         "Brand identity and guidelines covering colour, typography and specifications, keeping every touchpoint consistent.",
       ],
       tags: ["Brand identity", "Guidelines"],
-      rows: [["05.jpg", "06.jpg"], ["07.jpg", "08.jpg"], ["09.jpg"]],
+      rows: [["05.jpg"], ["06.jpg"], ["07.jpg"], ["08.jpg"], ["09.jpg"]],
+      framed: true,
     },
     {
       heading: "Print & Events",
