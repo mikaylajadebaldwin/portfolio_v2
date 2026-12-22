@@ -1,121 +1,54 @@
-/* Screen sizes: tablet = up to 1279px wide, mobile = up to 767px wide */
+/* Homepage: intro on the left, projects stacked on the right.
+   On smaller screens (up to 900px wide) everything stacks in one column. */
 
 .page {
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  flex-shrink: 0;
-  box-sizing: border-box;
-  height: auto;
-  margin-bottom: 100px;
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(0, 2fr);
+  column-gap: 80px;
+  padding: 40px 40px 100px;
 }
 
-/* ---------- Header ---------- */
-.header {
-  position: relative;
-  flex-shrink: 0;
-  box-sizing: border-box;
-  width: 70%;
-  align-self: center;
-  margin-top: 80px;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  gap: 60px;
-  margin-bottom: 180px;
-  height: 300px;
-}
-
-.headerSpacer {
+/* ---------- Left: intro ---------- */
+.intro {
+  position: sticky;
+  top: 130px; /* just below the navbar */
+  align-self: start;
   display: flex;
   flex-direction: column;
-  position: relative;
-  flex-shrink: 0;
-  box-sizing: border-box;
-  height: auto;
-  width: auto;
-  flex-grow: 0;
-  align-self: stretch;
-  gap: 20px;
-  justify-content: space-between;
+  gap: 24px;
 }
 
 .portrait {
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  flex-shrink: 0;
-  box-sizing: border-box;
-  min-width: 250px;
-  overflow: hidden;
-  height: auto;
-  align-self: stretch;
-  max-width: 300px;
-}
-
-.intro {
-  flex-direction: column;
-  box-sizing: border-box;
-  height: auto;
-  align-self: center;
-  display: flex;
-  gap: 30px;
+  width: 180px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
 }
 
 .role {
-  position: relative;
-  box-sizing: border-box;
-  display: flex;
-  height: auto;
-  flex-shrink: 0;
-  flex-direction: column;
-  line-height: 28px;
   font-size: 20px;
+  line-height: 28px;
   font-weight: 600;
 }
 
 .introText {
-  position: relative;
-  box-sizing: border-box;
-  display: flex;
-  height: auto;
-  flex-shrink: 0;
-  flex-direction: column;
-  line-height: 22px;
   font-size: 16px;
+  line-height: 24px;
+  color: #525252;
 }
 
 .tags {
-  position: relative;
-  box-sizing: border-box;
   display: flex;
-  width: 100%;
-  flex-shrink: 0;
-  flex-grow: 0;
-  flex-direction: row;
   flex-wrap: wrap;
   column-gap: 1.5rem;
   row-gap: 0.625rem;
   /* thin light line above and below */
   border-top: 1px solid #e5e5e5;
   border-bottom: 1px solid #e5e5e5;
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
+  padding: 0.75rem 0;
 }
 
 .tag,
-.tagDark {
-  position: relative;
-  box-sizing: border-box;
-  display: flex;
-  height: auto;
-  width: auto;
-  flex-shrink: 0;
-  flex-grow: 0;
-  flex-direction: column;
-  align-self: flex-start;
-  overflow: hidden;
-  /* Plain text labels (not buttons) */
+.tagHighlight {
   color: #737373;
   font-size: 0.75rem;
   line-height: 1rem;
@@ -123,103 +56,89 @@
   text-transform: uppercase;
 }
 
-/* The highlighted first tag */
-.tagDark {
+.tagHighlight {
   color: #000000;
   font-weight: 600;
 }
 
-/* ---------- Project cards ---------- */
+/* ---------- Right: projects ---------- */
 .projects {
-  display: grid;
-  width: 100%;
-  grid-template-columns: repeat(2, minmax(0px, 1fr));
-  row-gap: 30px;
-  column-gap: 30px;
-  max-width: 1728px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
 }
 
 .card {
   display: flex;
   flex-direction: column;
-  column-gap: 0.625rem;
-  row-gap: 0.625rem;
-  cursor: pointer;
+  gap: 16px;
 }
 
 .cardHeader {
-  margin-top: 1.25rem;
   display: flex;
-  flex-direction: row;
-  margin-bottom: 10px;
-  padding-left: 20px;
-  padding-right: 20px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
 }
 
 .cardTitle {
-  position: relative;
-  margin-top: auto;
-  margin-bottom: auto;
-  box-sizing: border-box;
   display: flex;
-  flex-shrink: 0;
-  flex-direction: row;
-  column-gap: 1.25rem;
+  align-items: center;
+  gap: 1.25rem;
+  font-weight: 600;
+  color: #000000;
 }
 
 .square {
-  position: relative;
-  margin-top: auto;
-  margin-bottom: auto;
-  display: flex;
-  height: 0.5rem;
   width: 0.5rem;
+  height: 0.5rem;
+  background-color: #000000;
   flex-shrink: 0;
-  background-color: rgb(0, 0, 0);
-}
-
-.cardName {
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  font-weight: 600;
-  color: rgb(0, 0, 0);
 }
 
 .cardSubtitle {
-  margin-left: auto;
   text-align: right;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
   opacity: 0.5;
 }
 
-.cardImages {
-  position: relative;
-  width: 100%;
-}
-
 .cardImage {
+  overflow: hidden;
+  aspect-ratio: 1708 / 1000; /* landscape, like the old cards */
+  background-color: #f2f2f2;
+}
+
+.cardImage img {
   width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-/* Tablet */
-@media (max-width: 1279px) {
-  .header {
-    margin-top: 40px;
-    width: 80%;
+/* Hover: black and white, fading to colour when you point at a project.
+   Only on devices with a mouse — on phones the images just show in colour. */
+@media (hover: hover) {
+  .cardImage img {
+    filter: grayscale(1);
+    transition: filter 0.5s ease;
   }
-  .introText {
-    font-size: 14px;
-    line-height: 16px;
+  .card:hover .cardImage img,
+  .card:focus-visible .cardImage img {
+    filter: grayscale(0);
   }
 }
 
-/* Mobile */
-@media (max-width: 767px) {
-  .header {
-    flex-direction: column;
-    align-items: stretch;
-    height: auto;
-    flex-grow: 0;
+/* ---------- Smaller screens: one column ---------- */
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 60px;
+    padding: 20px 20px 80px;
+  }
+  .intro {
+    position: static;
+  }
+  .projects {
+    gap: 60px;
   }
 }
