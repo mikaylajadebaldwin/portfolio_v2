@@ -23,7 +23,7 @@ const project: Project = {
         "Please note: the Wilderlab logo was already designed when I joined the company.",
       ],
       tags: ["Packaging design", "Instruction design"],
-      rows: [["01.jpg"], ["03.jpg", "04.jpg"]],
+      rows: [["01.jpg"], ["03.jpg"], ["04.jpg"]],
     },
     {
       heading: "Illustrated Infographics",
