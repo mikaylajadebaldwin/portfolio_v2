@@ -127,7 +127,7 @@ export default function AgainPage() {
                   <div className={styles.patterns}>
                     <div className={styles.text12}>
                       <div>
-                        <p>BRAND PATTERNS</p>
+                        <p>Brand Patterns</p>
                       </div>
                     </div>
                     <div className={styles.text13}>
@@ -158,7 +158,7 @@ export default function AgainPage() {
                   <div className={styles.colourPalette}>
                     <div className={styles.text14}>
                       <div>
-                        <p>COLOUR PALETTE</p>
+                        <p>Colour Palette</p>
                       </div>
                     </div>
                     <div className={styles.text15}>
@@ -263,7 +263,7 @@ export default function AgainPage() {
                   <div className={styles.tonalDirection}>
                     <div className={styles.text30}>
                       <div>
-                        <p>TONAL DIRECTION</p>
+                        <p>Tonal Direction</p>
                       </div>
                     </div>
                     <div className={styles.text31}>
@@ -339,7 +339,7 @@ export default function AgainPage() {
                     {/* TONAL DIRECTION... */}
                     <div className={styles.tonalDirection2}>
                       <div>
-                        <p>TYPOGRAPHY</p>
+                        <p>Typography</p>
                       </div>
                     </div>
                     <div className={styles.text38}>
@@ -551,7 +551,7 @@ export default function AgainPage() {
                   <div className={styles.mockup}>
                     <div className={styles.text65}>
                       <div>
-                        <p>MOCKUP</p>
+                        <p>Mockup</p>
                       </div>
                     </div>
                     <div className={styles.text66}>
@@ -567,7 +567,7 @@ export default function AgainPage() {
                   <div className={styles.buttonGuide}>
                     <div className={styles.text67}>
                       <div>
-                        <p>BUTTON GUIDE</p>
+                        <p>Button Guide</p>
                       </div>
                     </div>
                     <div className={styles.text68}>
@@ -883,7 +883,7 @@ export default function AgainPage() {
                   <div className={styles.otherPages}>
                     <div className={styles.text123}>
                       <div>
-                        <p>PROJECT REFERENCES</p>
+                        <p>Project References</p>
                       </div>
                     </div>
                     <div className={styles.text124}>

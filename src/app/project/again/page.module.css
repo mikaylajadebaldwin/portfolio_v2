@@ -3399,3 +3399,19 @@
   padding-top: 0.75rem;
   padding-bottom: 0.75rem;
 }
+
+/* Section headings (Brand Patterns, Colour Palette, ...): bold and black */
+.text12,
+.text14,
+.text30,
+.tonalDirection2,
+.text65,
+.text67,
+.text123 {
+  font-weight: 600;
+  color: #000000;
+}
+/* The Typography heading sits inside the Aptos section; keep it in the site font like the other headings */
+.tonalDirection2 {
+  font-family: var(--font-inter-tight), sans-serif;
+}
