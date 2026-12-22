@@ -161,23 +161,6 @@
   color: #a3a3a3;
 }
 
-/* Short project summary under the categories: same size as the intro text, in grey.
-   It hangs below the block so it doesn't push the heading off the middle of the screen. */
-.currentInfo {
-  position: relative;
-  flex: 1; /* full column width, so the summary uses the whole width */
-}
-.summary {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  right: 0;
-  margin-top: 12px;
-  font-size: 1rem;
-  line-height: 1.55rem;
-  color: #a3a3a3;
-}
-
 .bottomRow {
   align-self: end;
   display: flex;

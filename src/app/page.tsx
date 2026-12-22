@@ -11,15 +11,12 @@ const LINKEDIN = "https://www.linkedin.com/in/mikaylabaldwin/";
 // The projects. To add a project, copy one { ... } block and change it.
 // subtitle: shown on the right when the project is selected
 // categories: shown on the right when the project is in the middle of the screen
-// summary: two short sentences, shown in grey text under the categories
 // focus: which part of the image to show when it is cropped, e.g. "center", "top", "center 30%"
 const projects = [
   {
     title: "A Catalogue of Words",
     subtitle: "ISTD Editorial Project",
     categories: "Editorial Design / Typography",
-    summary:
-      "A short book for young adults about Roget\u2019s Thesaurus and the man who made lists. The layout borrows from the thesaurus itself: long lists in black and grey, with yellow only where a word matters.",
     link: "/project/a-catalogue-of-words",
     image: "/images/home/catalogue-cover.jpg",
     focus: "center",
@@ -28,8 +25,6 @@ const projects = [
     title: "Twenty Typefaces",
     subtitle: "University Editorial Project",
     categories: "Book Design / Typography",
-    summary:
-      "An editorial book about twenty typefaces and the stories behind them. Bold, colourful section openers and a clear grid guide the reader through, ending with a fold-out specimen poster for Flegrei.",
     link: "/project/twenty-typefaces",
     image: "/images/home/twenty-typefaces.jpg",
     focus: "center",
@@ -38,8 +33,6 @@ const projects = [
     title: "Wilderlab",
     subtitle: "Junior Designer",
     categories: "Packaging / Brand Identity / Infographics",
-    summary:
-      "Design work for Wilderlab, an environmental DNA lab in New Zealand. I helped shape the brand and designed packaging and infographics, turning complex science into clear, friendly visuals.",
     link: "/project/wilderlab",
     image: "/images/home/wilderlab.jpg",
     focus: "center",
@@ -48,8 +41,6 @@ const projects = [
     title: "Kayla Jewellery",
     subtitle: "My Own Jewellery Brand",
     categories: "Brand Identity / Photography / Social Media",
-    summary:
-      "My own jewellery brand, with every piece handmade in Copenhagen from natural stones, freshwater pearls and glass seed beads. I created everything around it: the logo, the photography, the Instagram and the market stall.",
     link: "/project/kayla-jewellery",
     image: "/images/home/jewellery.jpg",
     focus: "center",
@@ -58,8 +49,6 @@ const projects = [
     title: "a:gain ApS",
     subtitle: "Graphic Designer",
     categories: "Visual Identity / Web Design",
-    summary:
-      "As a small company, we all take on many roles. At a:gain I developed the visual identity, designed and built the website, photographed our projects and produced the marketing material.",
     link: "/project/again",
     image: "/images/home/again-pattern.svg",
     focus: "center 85%",
@@ -68,8 +57,6 @@ const projects = [
     title: "eRangers",
     subtitle: "Final Bachelors Project",
     categories: "Illustration / Game Design",
-    summary:
-      "A card game that teaches kids about New Zealand\u2019s freshwater species and how to protect them. I designed everything, from the gameplay and illustrations to the packaging and rules, and it\u2019s now used in schools.",
     link: "/project/erangers",
     image: "/images/erangers/93.jpg", // the packaged game box
     focus: "center",
@@ -339,7 +326,6 @@ export default function Home() {
           <a href={current.link} className={styles.currentInfo}>
             <span>{current.subtitle}</span>
             <span className={styles.categories}>{current.categories}</span>
-            <span className={styles.summary}>{current.summary}</span>
           </a>
         </div>
 
