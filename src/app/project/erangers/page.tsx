@@ -646,7 +646,7 @@ export default function ErangersPage() {
                     </div>
                   </div>
                   {/* Typography: Box */}
-                  <div className={styles.typography} style={{  }}>
+                  <div className={styles.typography}>
                     <p className={styles.p}></p>
                   </div>
                 </div>
@@ -746,7 +746,7 @@ export default function ErangersPage() {
                     </div>
                   </div>
                   {/* Typography: Box */}
-                  <div className={styles.typography2} style={{  }}>
+                  <div className={styles.typography2}>
                     <p className={styles.p2}></p>
                   </div>
                 </div>
@@ -828,7 +828,7 @@ export default function ErangersPage() {
                     </div>
                   </div>
                   {/* Typography: Box */}
-                  <div className={styles.typography3} style={{  }}>
+                  <div className={styles.typography3}>
                     <p className={styles.p3}></p>
                   </div>
                 </div>

@@ -335,7 +335,7 @@ export default function AgainPage() {
                     </div>
                   </div>
                   {/* Typography: Box */}
-                  <div className={styles.typography} style={{  }}>
+                  <div className={styles.typography} style={{ fontFamily: "var(--font-aptos), sans-serif" }}>
                     {/* TONAL DIRECTION... */}
                     <div className={styles.tonalDirection2}>
                       <div>

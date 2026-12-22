@@ -724,8 +724,10 @@
   overflow: hidden;
 }
 .text16 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .text17 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .box19 {
   box-sizing: border-box;
@@ -753,9 +755,11 @@
   overflow: hidden;
 }
 .text18 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(249, 247, 240);
 }
 .text19 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(249, 247, 240);
 }
 .box22 {
@@ -784,9 +788,11 @@
   overflow: hidden;
 }
 .text20 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(2, 47, 32);
 }
 .text21 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(2, 47, 32);
 }
 .box25 {
@@ -822,8 +828,10 @@
   overflow: hidden;
 }
 .text22 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .box27 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .box28 {
   box-sizing: border-box;
@@ -854,8 +862,10 @@
   color: rgb(96, 48, 27);
 }
 .text24 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .text25 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(96, 48, 27);
 }
 .box31 {
@@ -884,9 +894,11 @@
   overflow: hidden;
 }
 .text26 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(249, 247, 240);
 }
 .text27 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(249, 247, 240);
 }
 .box34 {
@@ -918,8 +930,10 @@
   color: rgb(249, 247, 240);
 }
 .text28 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .text29 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(249, 247, 240);
 }
 .tonalDirection {
@@ -1021,6 +1035,7 @@
   color: #f2f2f2;
 }
 .text32 {
+  font-family: var(--font-aptos), sans-serif;
   line-height: 22px;
   color: rgb(249, 247, 240);
 }
@@ -1032,6 +1047,7 @@
   font-weight: 500;
 }
 .text33 {
+  font-family: var(--font-aptos), sans-serif;
   line-height: 22px;
   font-weight: 600;
   color: rgb(249, 247, 240);
@@ -1055,6 +1071,7 @@
   color: rgb(2, 47, 32);
 }
 .text34 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(249, 247, 240);
 }
 .image5 {
@@ -1145,6 +1162,7 @@
   line-height: 1.5rem;
 }
 .text35 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(249, 247, 240);
   line-height: 22px;
 }
@@ -1156,6 +1174,7 @@
   font-weight: 500;
 }
 .text36 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(249, 247, 240);
   line-height: 22px;
   font-weight: 600;
@@ -1179,6 +1198,7 @@
   color: rgb(2, 47, 32);
 }
 .text37 {
+  font-family: var(--font-aptos), sans-serif;
   color: rgb(249, 247, 240);
 }
 .image7 {
@@ -1271,6 +1291,7 @@
   line-height: 120px;
 }
 .text39 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .box45 {
   font-size: 1.125rem;
@@ -1280,13 +1301,16 @@
   font-weight: 400;
 }
 .text40 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .box47 {
   font-weight: 600;
 }
 .text41 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .box48 {
+  font-family: var(--font-aptos), sans-serif;
   font-weight: 700;
 }
 .box49 {
@@ -1316,6 +1340,7 @@
   line-height: 44px;
 }
 .text43 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .span7 {
   white-space-collapse: collapse;
@@ -1347,6 +1372,7 @@
   line-height: 38px;
 }
 .text45 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .span9 {
   white-space-collapse: collapse;
@@ -1378,6 +1404,7 @@
   line-height: 30px;
 }
 .text47 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .span11 {
   white-space-collapse: collapse;
@@ -1409,6 +1436,7 @@
   line-height: 1.5rem;
 }
 .text49 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .span13 {
   white-space-collapse: collapse;
@@ -1440,6 +1468,7 @@
   line-height: 22px;
 }
 .text51 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .span15 {
   white-space-collapse: collapse;
@@ -1472,6 +1501,7 @@
   line-height: 18px;
 }
 .text53 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .span17 {
   white-space-collapse: collapse;
@@ -1504,6 +1534,7 @@
   line-height: 1rem;
 }
 .text55 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .span19 {
   white-space-collapse: collapse;
@@ -1884,6 +1915,7 @@
   color: rgb(82, 82, 82);
 }
 .text64 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .box69 {
   position: relative;
@@ -2003,16 +2035,20 @@
   margin-bottom: 50px;
 }
 .text69 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .p6 {
+  font-family: var(--font-aptos), sans-serif;
 }
 .text70 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text71 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2021,10 +2057,12 @@
   padding-top: 15px;
 }
 .text72 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text73 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2033,10 +2071,12 @@
   padding-top: 15px;
 }
 .text74 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text75 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2045,10 +2085,12 @@
   padding-top: 15px;
 }
 .text76 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text77 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2057,6 +2099,7 @@
   padding-top: 15px;
 }
 .text78 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2071,10 +2114,12 @@
   margin-bottom: 30px;
 }
 .text79 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text80 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2082,6 +2127,7 @@
   margin-bottom: 0px;
 }
 .text81 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2090,14 +2136,17 @@
   padding-top: 15px;
 }
 .text82 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text83 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text84 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2106,19 +2155,23 @@
   padding-top: 15px;
 }
 .text85 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
   margin-top: 20px;
 }
 .text86 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text87 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text88 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2127,10 +2180,12 @@
   padding-top: 15px;
 }
 .text89 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text90 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2145,6 +2200,7 @@
   margin-bottom: 30px;
 }
 .text91 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2152,6 +2208,7 @@
   margin-bottom: 0px;
 }
 .text92 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2160,14 +2217,17 @@
   padding-top: 15px;
 }
 .text93 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text94 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text95 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2176,18 +2236,22 @@
   padding-top: 15px;
 }
 .text96 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text97 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text98 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text99 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2196,10 +2260,12 @@
   padding-top: 15px;
 }
 .text100 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text101 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2214,23 +2280,28 @@
   margin-bottom: 30px;
 }
 .box102 {
+  font-family: var(--font-aptos), sans-serif;
   line-height: 22px;
   margin-bottom: 20px;
 }
 .text102 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
   font-weight: 600;
 }
 .text103 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text104 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text105 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2238,6 +2309,7 @@
   background-color: #efddc8;
 }
 .text106 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
@@ -2247,11 +2319,13 @@
   padding-top: 15px;
 }
 .text107 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
 }
 .text108 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
@@ -2261,10 +2335,12 @@
   padding-top: 15px;
 }
 .text109 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text110 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
@@ -2274,10 +2350,12 @@
   padding-top: 15px;
 }
 .text111 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text112 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
@@ -2287,6 +2365,7 @@
   padding-top: 15px;
 }
 .text113 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2300,10 +2379,12 @@
   flex-grow: 0;
 }
 .text114 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text115 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2312,10 +2393,12 @@
   padding-top: 15px;
 }
 .text116 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text117 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2324,10 +2407,12 @@
   padding-top: 15px;
 }
 .text118 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text119 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2336,10 +2421,12 @@
   padding-top: 15px;
 }
 .text120 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text121 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2348,6 +2435,7 @@
   padding-top: 15px;
 }
 .text122 {
+  font-family: var(--font-aptos), sans-serif;
   font-size: 16px;
   line-height: 22px;
 }

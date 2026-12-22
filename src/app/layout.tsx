@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter_Tight } from "next/font/google";
+import localFont from "next/font/local";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import "./globals.css";
@@ -8,6 +9,16 @@ import "./globals.css";
 const interTight = Inter_Tight({
   subsets: ["latin"],
   variable: "--font-inter-tight",
+});
+
+// The a:gain brand font, only used for the a:gain brand guide examples
+const aptos = localFont({
+  src: [
+    { path: "./fonts/Aptos.ttf", weight: "400" },
+    { path: "./fonts/Aptos-SemiBold.ttf", weight: "600" },
+    { path: "./fonts/Aptos-Bold.ttf", weight: "700" },
+  ],
+  variable: "--font-aptos",
 });
 
 export const metadata: Metadata = {
@@ -23,7 +34,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${interTight.variable} h-full antialiased`}
+      className={`${interTight.variable} ${aptos.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <Navbar />

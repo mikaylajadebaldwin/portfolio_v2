@@ -202,7 +202,7 @@ export default function CatalogueOfWordsPage() {
                     <Picture src="/images/a-catalogue-of-words/07.jpg" alt="" aspectRatio={0.667} />
                   </div>
                   {/* Typography: Box */}
-                  <div className={styles.typography} style={{  }}>
+                  <div className={styles.typography}>
                     <p className={styles.p}></p>
                   </div>
                 </div>
@@ -404,7 +404,7 @@ export default function CatalogueOfWordsPage() {
                     </div>
                   </div>
                   {/* Typography: Box */}
-                  <div className={styles.typography2} style={{  }}>
+                  <div className={styles.typography2}>
                     <p className={styles.p2}></p>
                   </div>
                 </div>
