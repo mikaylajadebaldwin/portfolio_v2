@@ -41,18 +41,7 @@
   opacity: 0.6;
 }
 
-.cv {
-  display: inline-flex;
-  gap: 10px;
-  align-items: center;
-  font-size: 0.875rem;
-  letter-spacing: 0.05em;
-  line-height: 1;
-  border-bottom: 0.5px solid currentColor;
-  padding-bottom: 5px;
-}
-
-/* Smaller screens: one column, name on the left and CV on the right */
+/* Smaller screens: one column */
 @media (max-width: 900px) {
   .nav {
     grid-template-columns: minmax(0, 1fr);
