@@ -312,3 +312,23 @@
     margin-right: 8px;
   }
 }
+
+/* ---------- Trial: left column on a black background with light text (big screens only) ---------- */
+@media (min-width: 901px) {
+  .left {
+    background-color: #1a1a1a;
+    color: #f5f5f5;
+  }
+  .left .listName {
+    color: #4a4a4a;
+  }
+  .left .listName:hover {
+    color: #8a8a8a;
+  }
+  .left .listActive .listName {
+    color: #ffffff;
+  }
+  .left .smallPrint {
+    color: #8a8a8a;
+  }
+}
