@@ -13,22 +13,6 @@ const LINKEDIN = "https://www.linkedin.com/in/mikaylabaldwin/";
 // focus: which part of the image to show when it is cropped, e.g. "center", "top", "center 30%"
 const projects = [
   {
-    title: "a:gain ApS",
-    subtitle: "Graphic Designer",
-    categories: "Visual Identity / Web Design",
-    link: "/project/again",
-    image: "/images/home/again-pattern.svg",
-    focus: "center 85%",
-  },
-  {
-    title: "eRangers",
-    subtitle: "Final Bachelors Project",
-    categories: "Illustration / Game Design",
-    link: "/project/erangers",
-    image: "/images/home/erangers.jpg",
-    focus: "center",
-  },
-  {
     title: "A Catalogue of Words",
     subtitle: "ISTD Editorial Project",
     categories: "Editorial Design / Typography",
@@ -60,6 +44,22 @@ const projects = [
     image: "/images/home/jewellery.jpg",
     focus: "center",
   },
+  {
+    title: "a:gain ApS",
+    subtitle: "Graphic Designer",
+    categories: "Visual Identity / Web Design",
+    link: "/project/again",
+    image: "/images/home/again-pattern.svg",
+    focus: "center 85%",
+  },
+  {
+    title: "eRangers",
+    subtitle: "Final Bachelors Project",
+    categories: "Illustration / Game Design",
+    link: "/project/erangers",
+    image: "/images/home/erangers.jpg",
+    focus: "center",
+  },
 ];
 
 // Moves the "View project" box to where the mouse is over an image
@@ -69,8 +69,8 @@ function followMouse(e: React.MouseEvent<HTMLElement>) {
   e.currentTarget.style.setProperty("--y", `${e.clientY - box.top}px`);
 }
 
-// Which project is selected when the page opens (0 = first in the list above, 2 = A Catalogue of Words)
-const START = 2;
+// Which project is selected when the page opens (0 = the first one in the list above)
+const START = 0;
 
 // The image column repeats the projects this many times so it can loop forever
 const COPIES = 5;
