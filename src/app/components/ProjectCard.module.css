@@ -1,0 +1,94 @@
+.card {
+  position: relative;
+  display: block;
+  overflow: hidden; /* keeps the label inside the image */
+}
+
+/* Image: about 40% of the screen tall, so you see two and a half on arrival */
+.image {
+  height: 38vh;
+  min-height: 220px;
+  overflow: hidden;
+  background-color: #f2f2f2;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The label sits just below and to the right of the mouse pointer */
+.label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(calc(var(--x, 0px) + 18px), calc(var(--y, 0px) + 18px));
+  padding: 8px 12px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.arrow {
+  font-weight: 400;
+  margin-left: 4px;
+}
+
+/* Touch screens only: small caption under the image */
+.caption {
+  display: none;
+  gap: 12px;
+  align-items: baseline;
+  padding: 10px 0 20px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.captionTitle {
+  font-weight: 600;
+  color: #000000;
+}
+
+.captionSubtitle {
+  color: #737373;
+}
+
+/* Devices with a mouse: black and white image fades to colour, label appears */
+@media (hover: hover) {
+  .image img {
+    filter: grayscale(1);
+    transition: filter 0.6s ease;
+  }
+  .card:hover .image img,
+  .card:focus-visible .image img {
+    filter: grayscale(0);
+  }
+  .card:hover .label {
+    opacity: 1;
+  }
+}
+
+@media (hover: none) {
+  .label {
+    display: none;
+  }
+  .caption {
+    display: flex;
+  }
+}
+
+/* Narrow screens: images keep a landscape shape */
+@media (max-width: 900px) {
+  .image {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+  }
+}

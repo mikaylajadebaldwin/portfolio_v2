@@ -1,6 +1,5 @@
-"use client";
 /* eslint-disable @next/next/no-img-element */
-import { useState } from "react";
+import { ProjectCard } from "./components/ProjectCard";
 import styles from "./page.module.css";
 
 // The little tags under your intro. The first one is highlighted.
@@ -33,12 +32,6 @@ const projects = [
 ];
 
 export default function Home() {
-  // Which project is being hovered (in the list or on the images); null = none
-  const [active, setActive] = useState<number | null>(null);
-
-  // Class names for a list item / image depending on what's hovered
-  const state = (i: number) => (active === null ? "" : active === i ? styles.isActive : styles.isDimmed);
-
   return (
     <main className={styles.page}>
       {/* Left: photo + intro (stays in place while the projects scroll) */}
@@ -56,49 +49,12 @@ export default function Home() {
             </span>
           ))}
         </div>
-
-        {/* Project list: hovering a name brings its image into colour */}
-        <ol className={styles.list}>
-          {projects.map((project, i) => (
-            <li key={project.link}>
-              <a
-                href={project.link}
-                className={`${styles.listItem} ${state(i)}`}
-                onMouseEnter={() => setActive(i)}
-                onMouseLeave={() => setActive(null)}
-                onFocus={() => setActive(i)}
-                onBlur={() => setActive(null)}
-              >
-                <span className={styles.listNumber}>{String(i + 1).padStart(2, "0")}</span>
-                <span className={styles.listTitle}>{project.title}</span>
-                <span className={styles.listSubtitle}>{project.subtitle}</span>
-              </a>
-            </li>
-          ))}
-        </ol>
       </div>
 
       {/* Right: projects stacked */}
       <div className={styles.projects}>
-        {projects.map((project, i) => (
-          <a
-            key={project.link}
-            href={project.link}
-            className={`${styles.card} ${state(i)}`}
-            onMouseEnter={() => setActive(i)}
-            onMouseLeave={() => setActive(null)}
-            onFocus={() => setActive(i)}
-            onBlur={() => setActive(null)}
-          >
-            <div className={styles.cardImage}>
-              <img src={project.image} alt={project.title} style={{ objectPosition: project.focus }} />
-            </div>
-            {/* Caption: only shown on touch screens, where there's no hover */}
-            <div className={styles.cardCaption}>
-              <span className={styles.cardTitle}>{project.title}</span>
-              <span className={styles.cardSubtitle}>{project.subtitle}</span>
-            </div>
-          </a>
+        {projects.map((project) => (
+          <ProjectCard key={project.link} {...project} />
         ))}
       </div>
     </main>
