@@ -12,7 +12,9 @@ export function Navbar() {
       <div className={styles.inner}>
         {/* Always goes to the home page */}
         <a href="/" className={styles.name}>
-          Mikayla Baldwin
+          Mikayla
+          <br />
+          Baldwin
         </a>
 
         {/* CV Button */}

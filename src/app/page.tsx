@@ -166,9 +166,12 @@ export default function Home() {
       {/* ---------- Left: name, project list, footer ---------- */}
       <div className={styles.left}>
         <h1 className={styles.name}>
-          Mikayla
-          <br />
-          Baldwin
+          {/* Home button: same on every page */}
+          <a href="/">
+            Mikayla
+            <br />
+            Baldwin
+          </a>
         </h1>
 
         <ol className={styles.list}>
@@ -217,11 +220,11 @@ export default function Home() {
       <div className={styles.right}>
         <div>
           <nav className={styles.links}>
-            <a href={`mailto:${EMAIL}`}>/ Contact</a>
+            <a href={`mailto:${EMAIL}`}>Contact</a>
             {/* No About page yet, so this points to the intro text below */}
-            <a href="#about">/ About</a>
+            <a href="#about">About</a>
             <a href={CV} target="_blank" rel="noopener noreferrer">
-              / View my CV
+              View my CV
             </a>
           </nav>
 

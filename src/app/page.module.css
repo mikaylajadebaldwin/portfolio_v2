@@ -94,6 +94,19 @@
   font-size: 1rem;
 }
 
+/* Small black square in front of each link */
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.links a::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background-color: currentColor;
+}
+
 .links a:hover,
 .email:hover {
   opacity: 0.6;

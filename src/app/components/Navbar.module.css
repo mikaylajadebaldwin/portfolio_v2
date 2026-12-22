@@ -19,19 +19,26 @@
 .inner {
   pointer-events: auto;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 20px;
   height: 100%;
   /* white background reaching the left edge of the screen */
   background-color: white;
   margin: 0 -40px;
-  padding: 0 40px;
+  padding: 44px 50px 0; /* name sits in the same spot as on the home page */
 }
 
+/* Same big name as on the home page */
 .name {
-  font-size: 0.875rem;
-  letter-spacing: 0.05em;
+  font-size: 2.25rem;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.name:hover {
+  opacity: 0.6;
 }
 
 .cv {
@@ -53,6 +60,6 @@
   }
   .inner {
     margin: 0 -20px;
-    padding: 0 20px;
+    padding: 24px 20px 0;
   }
 }
