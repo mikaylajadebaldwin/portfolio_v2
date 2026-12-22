@@ -96,6 +96,11 @@
   flex-wrap: wrap;
   column-gap: 1.5rem;
   row-gap: 0.625rem;
+  /* thin light line above and below */
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
 }
 
 .tag,

@@ -2413,3 +2413,15 @@
   color: #000000;
   font-weight: 600;
 }
+
+/* Tag rows: thin light line above and below */
+.box3,
+.box17,
+.box25,
+.box31,
+.box37 {
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}

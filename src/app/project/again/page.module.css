@@ -3387,3 +3387,15 @@
   color: #023f20;
   font-weight: 600;
 }
+
+/* Tag rows: thin light line above and below */
+.box3,
+.box10,
+.box59,
+.box128,
+.box137 {
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
