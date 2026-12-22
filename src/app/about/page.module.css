@@ -19,6 +19,7 @@
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center 30%;
+  filter: grayscale(100%); /* black and white */
 }
 
 .text {
