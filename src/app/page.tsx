@@ -329,9 +329,11 @@ export default function Home() {
           </a>
         </div>
 
-        {/* Bottom row: location */}
+        {/* Bottom row: email */}
         <div className={styles.bottomRow}>
-          <p className={styles.smallPrint}>Copenhagen, Denmark</p>
+          <a href={`mailto:${EMAIL}`} className={`${styles.smallPrint} ${styles.emailLink}`}>
+            {EMAIL}
+          </a>
         </div>
       </div>
     </main>
