@@ -135,7 +135,7 @@
   justify-content: space-between;
   align-items: flex-start;
   gap: 20px;
-  border-top: 1px solid #a3a3a3; /* thin line between the intro and the selected project */
+  border-top: 1px solid #404040; /* thin line between the intro and the selected project */
   padding-top: 1rem;
 }
 
