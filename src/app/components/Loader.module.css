@@ -1,0 +1,44 @@
+/* Homepage loading screen: white, with the name top-left and a big counter bottom-right */
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 36px 40px 30px;
+  background-color: #ffffff;
+  transition: transform var(--slide) cubic-bezier(0.7, 0, 0.2, 1);
+}
+
+/* When the count reaches 100 the white screen slides up out of view */
+.leaving {
+  transform: translateY(-100%);
+}
+
+/* Same as the name on the homepage, in the same spot */
+.name {
+  font-size: 1.5rem;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Big bold counter, in the spot where the project number sits */
+.count {
+  align-self: flex-end;
+  font-size: 8rem;
+  line-height: 0.8;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 900px) {
+  .loader {
+    padding: 24px 20px;
+  }
+  .count {
+    font-size: 5rem;
+  }
+}

@@ -2,6 +2,7 @@
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from "react";
 import styles from "./page.module.css";
+import { Loader } from "./components/Loader";
 
 const EMAIL = "mikaylajadebaldwin@gmail.com";
 const CV = "/Mikayla_Baldwin_CV_261222.pdf";
@@ -225,6 +226,8 @@ export default function Home() {
 
   return (
     <main className={styles.page}>
+      {/* Loading screen: counts to 100, then slides away (first visit only) */}
+      <Loader />
 
       {/* ---------- Left: name, project list, footer ---------- */}
       <div className={styles.left}>
