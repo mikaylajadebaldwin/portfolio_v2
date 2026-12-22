@@ -316,9 +316,8 @@ export default function Home() {
           <div className={styles.intro}>
             <h2 className={styles.role}>Hey, I&apos;m Mikayla</h2>
             <p className={styles.introText}>
-              I&apos;m a graphic and digital designer from New Zealand, now based in Copenhagen. For 5+ years
-              I&apos;ve turned briefs into brand identities, websites, packaging and social content, and once a card
-              game that ended up in 500 schools across NZ. A real typography geek with an eye for the small details.
+              Graphic and digital designer from New Zealand, based in Copenhagen. Away from the screen I am a
+              jewellery maker and love to illustrate. I bring the same love of craft and detail to every project.
             </p>
           </div>
         </div>
