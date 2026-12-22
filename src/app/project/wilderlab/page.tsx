@@ -13,7 +13,9 @@ const project: Project = {
   tags: ["Junior Designer & Social Media Assistant", "2021 – 2023", "Wellington, New Zealand"],
   accent: "#1d5a8c",
   folder: "/images/wilderlab",
-  headerImage: "01.jpg",
+  headerImage: "logo.png",
+  headerImageWidth: 200,
+  headerCaption: "The Wilderlab logo was already designed when I joined. I built the wider brand identity and guidelines around it.",
   sections: [
     {
       heading: "Packaging",
@@ -34,7 +36,7 @@ const project: Project = {
     {
       heading: "Brand Guidelines",
       text: [
-        "Brand identity and guidelines covering colour, typography and specifications, keeping every touchpoint consistent.",
+        "Brand guidelines covering colour, typography and specifications, keeping every touchpoint consistent. The logo existed before I joined, so I developed the rest of the identity to work with it.",
       ],
       tags: ["Brand identity", "Guidelines"],
       rows: [["05.jpg"], ["06.jpg"], ["07.jpg"], ["08.jpg"], ["09.jpg"]],

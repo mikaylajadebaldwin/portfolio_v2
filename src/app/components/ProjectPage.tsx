@@ -22,6 +22,7 @@ export type Project = {
   accent?: string; // project colour, e.g. "#1d5a8c"
   folder: string; // where the images are, e.g. "/images/wilderlab"
   headerImage: string;
+  headerImageWidth?: number; // in pixels, default 120 (wider for long logos)
   headerCaption?: string;
   sections: ProjectSection[];
 };
@@ -34,7 +35,12 @@ export function ProjectPage({ project }: { project: Project }) {
       {/* ---------- Header ---------- */}
       <header className={styles.header}>
         <div className={styles.headerLeft}>
-          <img className={styles.headerImage} src={src(project.headerImage)} alt="" />
+          <img
+            className={styles.headerImage}
+            src={src(project.headerImage)}
+            alt=""
+            style={project.headerImageWidth ? { width: project.headerImageWidth } : undefined}
+          />
           {project.headerCaption && <p className={styles.headerCaption}>{project.headerCaption}</p>}
         </div>
         <div className={styles.headerRight}>
