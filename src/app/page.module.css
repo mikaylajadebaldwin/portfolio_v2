@@ -158,6 +158,15 @@
   color: #a3a3a3;
 }
 
+/* One-sentence project summary under the categories */
+.summary {
+  margin-top: 8px;
+  max-width: 28rem;
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  color: #a3a3a3;
+}
+
 .bottomRow {
   align-self: end;
   display: flex;

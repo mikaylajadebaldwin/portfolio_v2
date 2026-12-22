@@ -11,12 +11,14 @@ const LINKEDIN = "https://www.linkedin.com/in/mikaylabaldwin/";
 // The projects. To add a project, copy one { ... } block and change it.
 // subtitle: shown on the right when the project is selected
 // categories: shown on the right when the project is in the middle of the screen
+// summary: one short sentence, shown in small grey text under the categories
 // focus: which part of the image to show when it is cropped, e.g. "center", "top", "center 30%"
 const projects = [
   {
     title: "A Catalogue of Words",
     subtitle: "ISTD Editorial Project",
     categories: "Editorial Design / Typography",
+    summary: "A short book for young adults about Roget\u2019s Thesaurus, laid out like the thesaurus itself.",
     link: "/project/a-catalogue-of-words",
     image: "/images/home/catalogue-cover.jpg",
     focus: "center",
@@ -25,6 +27,7 @@ const projects = [
     title: "Twenty Typefaces",
     subtitle: "University Editorial Project",
     categories: "Book Design / Typography",
+    summary: "An editorial book on twenty typefaces and their stories, ending with a fold-out specimen poster.",
     link: "/project/twenty-typefaces",
     image: "/images/home/twenty-typefaces.jpg",
     focus: "center",
@@ -33,6 +36,7 @@ const projects = [
     title: "Wilderlab",
     subtitle: "Junior Designer",
     categories: "Packaging / Brand Identity / Infographics",
+    summary: "Packaging, brand and infographics for an eDNA lab, turning complex science into clear, friendly visuals.",
     link: "/project/wilderlab",
     image: "/images/home/wilderlab.jpg",
     focus: "center",
@@ -41,6 +45,7 @@ const projects = [
     title: "Kayla Jewellery",
     subtitle: "My Own Jewellery Brand",
     categories: "Brand Identity / Photography / Social Media",
+    summary: "My own handmade jewellery brand. I created everything around it, from the logo to the photography and market stall.",
     link: "/project/kayla-jewellery",
     image: "/images/home/jewellery.jpg",
     focus: "center",
@@ -49,6 +54,7 @@ const projects = [
     title: "a:gain ApS",
     subtitle: "Graphic Designer",
     categories: "Visual Identity / Web Design",
+    summary: "Visual identity, website, photography and marketing material for a small company in Copenhagen.",
     link: "/project/again",
     image: "/images/home/again-pattern.svg",
     focus: "center 85%",
@@ -57,6 +63,7 @@ const projects = [
     title: "eRangers",
     subtitle: "Final Bachelors Project",
     categories: "Illustration / Game Design",
+    summary: "A card game that teaches kids about New Zealand\u2019s freshwater species, now used in schools.",
     link: "/project/erangers",
     image: "/images/erangers/93.jpg", // the packaged game box
     focus: "center",
@@ -326,6 +333,7 @@ export default function Home() {
           <a href={current.link} className={styles.currentInfo}>
             <span>{current.subtitle}</span>
             <span className={styles.categories}>{current.categories}</span>
+            <span className={styles.summary}>{current.summary}</span>
           </a>
         </div>
 
