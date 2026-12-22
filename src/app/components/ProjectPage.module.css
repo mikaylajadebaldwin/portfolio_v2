@@ -81,6 +81,8 @@
   font-size: 1rem;
   line-height: 1.5rem;
   color: #a3a3a3;
+  border-top: 1px solid #e5e5e5; /* thin line between the description and the info row */
+  padding-top: 1rem;
 }
 
 .infoLine > span:not(:first-child)::before {

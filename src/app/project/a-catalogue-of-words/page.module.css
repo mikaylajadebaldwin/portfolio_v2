@@ -2500,3 +2500,8 @@ a.image:hover {
   color: #000000;
   font-weight: 500;
 }
+/* Thin line between the description and the info row */
+.box3 {
+  border-top: 1px solid #e5e5e5;
+  padding-top: 1rem;
+}
