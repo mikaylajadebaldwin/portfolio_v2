@@ -3,7 +3,7 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --nav-height: 150px; /* height of the navbar at the top */
+  --nav-height: 140px; /* height of the navbar at the top */
 }
 
 @media (max-width: 900px) {
