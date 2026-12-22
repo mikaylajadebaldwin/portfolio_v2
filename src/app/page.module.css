@@ -331,4 +331,8 @@
   .left .smallPrint {
     color: #8a8a8a;
   }
+  /* small white gap between the black column and the images, same as the gap between images */
+  .center {
+    padding-left: 12px;
+  }
 }
