@@ -77,15 +77,11 @@ const START = 0;
 const COPIES = 5;
 const looped = Array.from({ length: COPIES }, (_, copy) => projects.map((project) => ({ project, copy }))).flat();
 
-// The "selected" line: where the middle of the second image sits when the page opens.
+// The "selected" line: the vertical middle of the image column (the middle of the screen).
 // The image crossing this line is the selected one.
 function selectedLine(column: HTMLElement) {
   const box = column.getBoundingClientRect();
-  const first = column.children[0] as HTMLElement | undefined;
-  const second = column.children[1] as HTMLElement | undefined;
-  if (!first || !second) return box.top + box.height / 2;
-  const step = second.offsetTop - first.offsetTop;
-  return box.top + step + first.offsetHeight / 2;
+  return box.top + box.height / 2;
 }
 
 export default function Home() {
@@ -107,12 +103,13 @@ export default function Home() {
       return first && next ? next.offsetTop - first.offsetTop : 0;
     }
 
-    // Start with the project before the landing one at the top, so the landing project sits in the middle
+    // Start with the landing project in the middle of the screen
     function placeAtStart() {
       if (!column) return;
-      const startItem = items.current[projects.length + START - 1];
+      const startItem = items.current[projects.length + START];
       if (!startItem) return;
-      column.scrollTop += startItem.getBoundingClientRect().top - column.getBoundingClientRect().top;
+      const r = startItem.getBoundingClientRect();
+      column.scrollTop += r.top + r.height / 2 - selectedLine(column);
     }
 
     // Find the image closest to the "selected" line
