@@ -275,10 +275,13 @@ export default function Home() {
             <span>{current.subtitle}</span>
             <span className={styles.categories}>{current.categories}</span>
           </a>
-          <span className={styles.number}>{String(active + 1).padStart(2, "0")}</span>
         </div>
 
-        <p className={`${styles.smallPrint} ${styles.alignRight}`}>Copenhagen, Denmark</p>
+        {/* Bottom row: location, and the big project number in the corner */}
+        <div className={styles.bottomRow}>
+          <p className={styles.smallPrint}>Copenhagen, Denmark</p>
+          <span className={styles.number}>{String(active + 1).padStart(2, "0")}</span>
+        </div>
       </div>
     </main>
   );
