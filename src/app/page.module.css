@@ -88,7 +88,7 @@
   object-fit: cover;
 }
 
-/* Title bar on top of the image, with a soft dark shade so the white text is readable */
+/* Title bar on top of the image: a dark band so the white text is always readable */
 .cardHeader {
   position: absolute;
   top: 0;
@@ -98,11 +98,12 @@
   justify-content: space-between;
   align-items: center;
   gap: 20px;
-  padding: 20px 40px 40px 24px;
+  padding: 12px 40px 12px 24px;
   font-size: 0.875rem;
   line-height: 1.25rem;
   color: #ffffff;
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0));
+  background-color: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(6px);
 }
 
 .cardTitle {
@@ -121,7 +122,7 @@
 
 .cardSubtitle {
   text-align: right;
-  opacity: 0.8;
+  opacity: 0.75;
 }
 
 /* Hover: black and white, fading to colour when you point at a project.
@@ -158,6 +159,6 @@
     aspect-ratio: 3 / 2;
   }
   .cardHeader {
-    padding: 14px 16px 32px;
+    padding: 10px 16px;
   }
 }

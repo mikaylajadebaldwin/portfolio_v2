@@ -11,8 +11,8 @@ const projects = [
     title: "a:gain ApS",
     subtitle: "Digital & Graphic Designer",
     link: "/project/again",
-    image: "/images/home/again.jpg",
-    focus: "center",
+    image: "/images/home/again-pattern.svg",
+    focus: "center 85%",
   },
   {
     title: "eRangers",
