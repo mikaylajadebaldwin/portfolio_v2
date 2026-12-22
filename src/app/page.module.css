@@ -1,0 +1,221 @@
+/* Screen sizes: tablet = up to 1279px wide, mobile = up to 767px wide */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  height: auto;
+  margin-bottom: 100px;
+}
+
+/* ---------- Header ---------- */
+.header {
+  position: relative;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 70%;
+  align-self: center;
+  margin-top: 80px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 180px;
+  height: 300px;
+}
+
+.headerSpacer {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  height: auto;
+  width: auto;
+  flex-grow: 0;
+  align-self: stretch;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.portrait {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  min-width: 250px;
+  overflow: hidden;
+  height: auto;
+  align-self: stretch;
+  max-width: 300px;
+}
+
+.intro {
+  flex-direction: column;
+  box-sizing: border-box;
+  height: auto;
+  align-self: center;
+  display: flex;
+  gap: 30px;
+}
+
+.role {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  height: auto;
+  flex-shrink: 0;
+  flex-direction: column;
+  line-height: 28px;
+  font-size: 20px;
+  font-family: Anonymous Pro, sans-serif;
+  font-weight: 600;
+}
+
+.introText {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  height: auto;
+  flex-shrink: 0;
+  flex-direction: column;
+  line-height: 22px;
+  font-size: 16px;
+  font-family: Anonymous Pro, sans-serif;
+}
+
+.tags {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-direction: row;
+  flex-wrap: wrap;
+  column-gap: 0.625rem;
+  row-gap: 0.625rem;
+}
+
+.tag,
+.tagDark {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  height: auto;
+  width: auto;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-direction: column;
+  align-self: flex-start;
+  overflow: hidden;
+  border-radius: 100px;
+  border-width: 1px;
+  padding: 0.25rem 1rem;
+  background-color: #fff;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.tagDark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* ---------- Project cards ---------- */
+.projects {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0px, 1fr));
+  row-gap: 30px;
+  column-gap: 30px;
+  max-width: 1728px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  column-gap: 0.625rem;
+  row-gap: 0.625rem;
+  cursor: pointer;
+}
+
+.cardHeader {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.cardTitle {
+  position: relative;
+  margin-top: auto;
+  margin-bottom: auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: row;
+  column-gap: 1.25rem;
+}
+
+.square {
+  position: relative;
+  margin-top: auto;
+  margin-bottom: auto;
+  display: flex;
+  height: 0.5rem;
+  width: 0.5rem;
+  flex-shrink: 0;
+  background-color: rgb(0, 0, 0);
+}
+
+.cardName {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  color: rgb(0, 0, 0);
+}
+
+.cardSubtitle {
+  margin-left: auto;
+  text-align: right;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  opacity: 0.5;
+}
+
+.cardImages {
+  position: relative;
+  width: 100%;
+}
+
+.cardImage {
+  width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 1279px) {
+  .header {
+    margin-top: 40px;
+    width: 80%;
+  }
+  .introText {
+    font-size: 14px;
+    line-height: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
+    flex-grow: 0;
+  }
+}

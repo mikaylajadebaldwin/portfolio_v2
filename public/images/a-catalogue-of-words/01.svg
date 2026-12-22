@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205" height="205" viewBox="0 0 205 205">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_5355" data-name="Rectangle 5355" width="205" height="205" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_2439" data-name="Group 2439" transform="translate(0 0)">
+    <path id="Path_2248" data-name="Path 2248" d="M0,0V168.048H36.969V36.969H168.048V0Z" fill="#384048"/>
+    <path id="Path_2249" data-name="Path 2249" d="M177.6,177.832H58.554l-.443-.45H46.77V46.77H177.832V126.3l-.229.545Z" transform="translate(-9.801 -9.801)" fill="#8999a6"/>
+    <path id="Path_2250" data-name="Path 2250" d="M121.12,212.6l36.968,36.969h3.384L124.5,212.6Z" transform="translate(-25.392 -44.569)" fill="#8999a6"/>
+    <path id="Path_2251" data-name="Path 2251" d="M136,212.6l36.969,36.969h3.391L139.383,212.6Z" transform="translate(-28.511 -44.569)" fill="#8999a6"/>
+    <path id="Path_2252" data-name="Path 2252" d="M91.35,212.6l36.977,36.969h3.383L94.741,212.6Z" transform="translate(-19.151 -44.569)" fill="#8999a6"/>
+    <path id="Path_2253" data-name="Path 2253" d="M106.24,212.6l36.969,36.969h3.384L109.623,212.6Z" transform="translate(-22.272 -44.569)" fill="#8999a6"/>
+    <path id="Path_2254" data-name="Path 2254" d="M180.65,212.6l36.969,36.969H221L184.033,212.6Z" transform="translate(-37.874 -44.569)" fill="#8999a6"/>
+    <path id="Path_2255" data-name="Path 2255" d="M165.77,212.6l36.969,36.969h3.383L169.152,212.6Z" transform="translate(-34.752 -44.569)" fill="#8999a6"/>
+    <path id="Path_2256" data-name="Path 2256" d="M150.88,212.6l36.977,36.969h3.384L154.271,212.6Z" transform="translate(-31.63 -44.569)" fill="#8999a6"/>
+    <path id="Path_2257" data-name="Path 2257" d="M46.77,241.533l13.39,13.39h3.391L46.77,238.15Z" transform="translate(-9.804 -49.923)" fill="#8999a6"/>
+    <path id="Path_2258" data-name="Path 2258" d="M61.68,212.6l36.969,36.969h3.384L65.063,212.6Z" transform="translate(-12.931 -44.569)" fill="#8999a6"/>
+    <path id="Path_2259" data-name="Path 2259" d="M212.141,212.16H210.41l36.977,36.969h1.723v-1.659L212.141,210.5Z" transform="translate(-44.11 -44.129)" fill="#8999a6"/>
+    <path id="Path_2260" data-name="Path 2260" d="M46.77,256.413l1.628,1.628h3.383l-5.011-5.011Z" transform="translate(-9.804 -53.042)" fill="#8999a6"/>
+    <path id="Path_2261" data-name="Path 2261" d="M195.53,212.6,232.5,249.569h3.392L198.913,212.6Z" transform="translate(-40.992 -44.569)" fill="#8999a6"/>
+    <path id="Path_2262" data-name="Path 2262" d="M46.77,226.651,71.922,251.8h3.391L46.77,223.261Z" transform="translate(-9.805 -46.803)" fill="#8999a6"/>
+    <path id="Path_2263" data-name="Path 2263" d="M46.77,212.6v.047l36.921,36.921h3.383L50.106,212.6Z" transform="translate(-9.805 -44.569)" fill="#8999a6"/>
+    <path id="Path_2264" data-name="Path 2264" d="M76.47,212.6l36.968,36.969h3.392L79.853,212.6Z" transform="translate(-16.031 -44.569)" fill="#8999a6"/>
+    <path id="Path_2265" data-name="Path 2265" d="M212.6,65.063l36.969,36.969V98.649L212.6,61.68Z" transform="translate(-44.569 -12.931)" fill="#8999a6"/>
+    <path id="Path_2266" data-name="Path 2266" d="M212.6,199l36.969,36.969v-3.383L212.6,195.621Z" transform="translate(-44.569 -41.011)" fill="#8999a6"/>
+    <path id="Path_2267" data-name="Path 2267" d="M212.6,50.181l36.969,36.968v-3.39L212.6,46.79Z" transform="translate(-44.569 -9.809)" fill="#8999a6"/>
+    <path id="Path_2268" data-name="Path 2268" d="M212.6,79.943l36.969,36.969v-3.383L212.6,76.561Z" transform="translate(-44.569 -16.05)" fill="#8999a6"/>
+    <path id="Path_2269" data-name="Path 2269" d="M223.18,46.77l28.606,28.614V71.993L226.563,46.77Z" transform="translate(-46.786 -9.805)" fill="#8999a6"/>
+    <path id="Path_2270" data-name="Path 2270" d="M252.94,46.77l5.083,5.083V48.47l-1.7-1.7Z" transform="translate(-53.023 -9.804)" fill="#8999a6"/>
+    <path id="Path_2271" data-name="Path 2271" d="M238.06,46.77,254.9,63.614V60.231L241.443,46.77Z" transform="translate(-49.904 -9.804)" fill="#8999a6"/>
+    <path id="Path_2272" data-name="Path 2272" d="M212.6,94.823,249.569,131.8v-3.39L212.6,91.44Z" transform="translate(-44.569 -19.17)" fill="#8999a6"/>
+    <path id="Path_2273" data-name="Path 2273" d="M212.6,169.241l36.969,36.968v-3.382L212.6,165.85Z" transform="translate(-44.569 -34.769)" fill="#8999a6"/>
+    <path id="Path_2274" data-name="Path 2274" d="M212.6,184.123l36.969,36.969v-3.383L212.6,180.74Z" transform="translate(-44.569 -37.893)" fill="#8999a6"/>
+    <path id="Path_2275" data-name="Path 2275" d="M212.6,154.353l36.969,36.977v-3.391L212.6,150.971Z" transform="translate(-44.569 -31.649)" fill="#8999a6"/>
+    <path id="Path_2276" data-name="Path 2276" d="M212.6,109.711l36.969,36.969v-3.391L212.6,106.32Z" transform="translate(-44.569 -22.289)" fill="#8999a6"/>
+    <path id="Path_2277" data-name="Path 2277" d="M212.6,124.593l36.969,36.969v-3.382L212.6,121.211Z" transform="translate(-44.569 -25.411)" fill="#8999a6"/>
+    <path id="Path_2278" data-name="Path 2278" d="M212.6,139.473l36.969,36.968v-3.382L212.6,136.09Z" transform="translate(-44.569 -28.53)" fill="#8999a6"/>
+    <g id="Group_2427" data-name="Group 2427" transform="translate(0 0)">
+      <g id="Group_2426" data-name="Group 2426" clip-path="url(#clip-path)">
+        <path id="Path_2279" data-name="Path 2279" d="M58.393,198.052H46.6v-38.1H58.385ZM46,151.033v-1.9c0-3.509,2.561-5.928,6.442-5.928s6.513,2.419,6.513,5.928v1.9c0,3.58-2.632,5.928-6.513,5.928S46,154.589,46,151.033m33.2,22.178c-1.17-.142-1.684-.514-1.684-1.32V170.8c0-.585.079-.956.956-1.581a8.288,8.288,0,0,1,4.537-1.249c1.462,0,2.561.885,9.951,4.908l5.122-5.272c-3.288-5.272-8.125-8.694-15.072-8.694-9.366,0-16.6,5.857-16.6,13.76,0,4.466,1.581,9.145,8.852,10.322l10.393,1.581c1.249.221,1.834.443,1.834,1.391v1.249c0,.656-.15,1.02-.956,1.581a8.166,8.166,0,0,1-4.608,1.32c-1.462,0-3.659-1.533-11.342-5.533L65.238,190a18.968,18.968,0,0,0,16.685,9.295c9.658,0,17.2-5.849,17.2-13.832,0-4.458-1.976-9.366-8.694-10.465Zm31.125-3.881v15.515c0,7.69,5.635,14.416,14.709,14.416a14.869,14.869,0,0,0,13.436-7.825l-5.05-5.122c-7.169,2.632-7.532,2.853-8.338,2.853a3.669,3.669,0,0,1-2.49-1.32c-.514-.585-.514-1.1-.514-2.371V169.33H135.51v-9.366H122.074v-9.437H110.3v9.437h-7.026v9.366Zm55.587,3c-4.094-2.371-5.533-3.367-7.113-3.367a4.215,4.215,0,0,0-3.075,1.462,2.886,2.886,0,0,0-.585,2.126V185.58a2.867,2.867,0,0,0,.585,2.118,4.323,4.323,0,0,0,3.075,1.47c1.533,0,3-.956,7.113-3.3Zm1.17,21.735a13.673,13.673,0,0,1-10.757,5.193,12.2,12.2,0,0,1-9.366-3.952c-2.268-2.371-3.659-5.485-3.659-10.093V172.989a14.1,14.1,0,0,1,3.659-10.172,12.479,12.479,0,0,1,9.366-3.952,13.483,13.483,0,0,1,9.587,3.952V146.5h11.856v51.667H167.489Z" transform="translate(-9.643 -30.018)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>
