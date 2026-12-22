@@ -57,6 +57,13 @@
   opacity: 0.6;
 }
 
+/* On big screens these links sit at the top of the page instead (in the navbar) */
+@media (min-width: 901px) {
+  .links {
+    display: none;
+  }
+}
+
 .heading {
   font-size: 1.125rem;
   font-weight: 600;
