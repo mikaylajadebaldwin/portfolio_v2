@@ -120,29 +120,24 @@
 .currentInfo {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  font-size: 1.125rem;
-  line-height: 1.6rem;
+  gap: 4px;
+  font-size: 1.375rem; /* same size as the project names on the left */
+  line-height: 1.9rem;
+}
+
+.currentInfo:hover {
+  opacity: 0.6;
 }
 
 .categories {
+  font-size: 0.9375rem;
+  line-height: 1.4rem;
   color: #737373;
-}
-
-.viewProject {
-  font-size: 0.8125rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #737373;
-}
-
-.currentInfo:hover .viewProject {
-  color: #000000;
 }
 
 .number {
-  font-size: 1.125rem;
-  line-height: 1.6rem;
+  font-size: 1.375rem;
+  line-height: 1.9rem;
 }
 
 /* ---------- Middle: scrolling images ---------- */

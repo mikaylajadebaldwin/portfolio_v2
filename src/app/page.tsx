@@ -274,7 +274,6 @@ export default function Home() {
           <a href={current.link} className={styles.currentInfo}>
             <span>{current.subtitle}</span>
             <span className={styles.categories}>{current.categories}</span>
-            <span className={styles.viewProject}>View project →</span>
           </a>
           <span className={styles.number}>{String(active + 1).padStart(2, "0")}</span>
         </div>
