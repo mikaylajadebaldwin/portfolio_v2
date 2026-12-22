@@ -5,6 +5,7 @@ import styles from "./page.module.css";
 
 const EMAIL = "mikaylajadebaldwin@gmail.com";
 const CV = "/Mikayla_Baldwin_CV_261222.pdf";
+const LINKEDIN = "https://www.linkedin.com/in/mikaylabaldwin/";
 
 // The projects. To add a project, copy one { ... } block and change it.
 // subtitle: shown on the right when the project is selected
@@ -13,7 +14,7 @@ const CV = "/Mikayla_Baldwin_CV_261222.pdf";
 const projects = [
   {
     title: "a:gain ApS",
-    subtitle: "Digital & Graphic Designer",
+    subtitle: "In-house Graphic Designer",
     categories: "Visual Identity / Web Design",
     link: "/project/again",
     image: "/images/home/again-pattern.svg",
@@ -32,7 +33,7 @@ const projects = [
     subtitle: "ISTD Editorial Project",
     categories: "Editorial Design / Typography",
     link: "/project/a-catalogue-of-words",
-    image: "/images/home/catalogue.jpg",
+    image: "/images/home/catalogue-cover.jpg",
     focus: "center",
   },
 ];
@@ -250,18 +251,18 @@ export default function Home() {
       <div className={styles.right}>
         <div>
           <nav className={styles.links}>
-            {/* No About page yet, so this points to the intro text below */}
-            <a href="#about">/ About</a>
+            <a href="/about">/ About</a>
             <a href={CV} target="_blank" rel="noopener noreferrer">
               / View CV
             </a>
-            {/* Contact sits on the far right */}
-            <a href={`mailto:${EMAIL}`} className={styles.contactLink}>
-              / Contact
+            {/* LinkedIn and Contact sit on the far right */}
+            <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
+              / LinkedIn
             </a>
+            <a href={`mailto:${EMAIL}`}>/ Contact</a>
           </nav>
 
-          <div className={styles.intro} id="about">
+          <div className={styles.intro}>
             <h2 className={styles.role}>Graphic Designer</h2>
             <p className={styles.introText}>
               Hey, I&apos;m Mikayla, a New Zealand born creative based in Copenhagen, with a focus on typography, UX
