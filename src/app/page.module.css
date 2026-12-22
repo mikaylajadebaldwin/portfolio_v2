@@ -68,19 +68,20 @@
 .projects {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 28px;
   margin-right: -40px; /* run into the page margin, right to the screen edge */
 }
 
-/* Each project: image about 40% of the screen tall, so you see two and a half on arrival */
+/* Each project: image about a third of the screen tall, so you see two and a half on arrival */
 .card {
   display: flex;
   flex-direction: column;
+  gap: 12px;
 }
 
 .cardImage {
-  height: 38vh;
-  min-height: 220px;
+  height: 34vh;
+  min-height: 200px;
   overflow: hidden;
   background-color: #f2f2f2;
 }
@@ -91,67 +92,38 @@
   object-fit: cover;
 }
 
-/* The caption is closed (zero height) and opens smoothly on hover,
-   pushing the projects below down. */
+/* Small caption, always visible */
 .cardCaption {
-  display: grid;
-  grid-template-rows: 0fr;
-  transition: grid-template-rows 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.cardCaptionInner {
-  overflow: hidden;
-  min-height: 0;
   display: flex;
   align-items: baseline;
-  gap: 16px;
+  gap: 12px;
   padding-right: 40px; /* keep text off the screen edge */
+  font-size: 0.875rem;
+  line-height: 1.25rem;
 }
 
 .cardTitle {
-  padding-top: 16px;
-  padding-bottom: 20px;
-  font-size: 1rem;
-  line-height: 1.5rem;
   font-weight: 600;
   color: #000000;
 }
 
 .cardSubtitle {
-  font-size: 0.875rem;
-  line-height: 1.25rem;
   color: #737373;
 }
 
-.cardMore {
-  margin-left: auto;
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #000000;
-  white-space: nowrap;
-}
-
-/* Hover (devices with a mouse): black and white image fades to colour, caption opens */
+/* Hover (devices with a mouse): black and white image slowly fades to colour
+   and zooms in a little inside its frame */
 @media (hover: hover) {
   .cardImage img {
     filter: grayscale(1);
-    transition: filter 0.6s ease;
+    transition:
+      filter 0.8s ease,
+      transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .card:hover .cardImage img,
   .card:focus-visible .cardImage img {
     filter: grayscale(0);
-  }
-  .card:hover .cardCaption,
-  .card:focus-visible .cardCaption {
-    grid-template-rows: 1fr;
-  }
-}
-
-/* Touch screens (no hover): caption is always shown */
-@media (hover: none) {
-  .cardCaption {
-    grid-template-rows: 1fr;
+    transform: scale(1.05);
   }
 }
 
@@ -175,7 +147,7 @@
     min-height: 0;
     aspect-ratio: 3 / 2;
   }
-  .cardCaptionInner {
+  .cardCaption {
     padding-right: 0;
   }
 }
