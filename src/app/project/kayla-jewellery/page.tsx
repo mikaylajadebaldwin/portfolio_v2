@@ -41,7 +41,7 @@ const project: Project = {
       rows: [
         ["photo-pearl-worn.jpg"],
         ["photo-glasses-flatlay.jpg", "photo-glasses-orange.jpg"],
-        ["photo-glasses-portrait.jpg", "photo-glasses-worn.jpg", "photo-necklace-worn.jpg"],
+        ["photo-glasses-collar.jpg", "photo-glasses-profile.jpg", "photo-necklace-worn.jpg"],
       ],
     },
     {
