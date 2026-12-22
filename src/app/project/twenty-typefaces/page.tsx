@@ -29,6 +29,10 @@ const project: Project = {
     },
     {
       heading: "Typeface Spreads",
+      text: [
+        "The inside spreads follow the same design system, so each typeface is introduced the same way. Every spread opens with the year and name in blue, a short tagline, and the typeface's first letter set large in a pale tint.",
+        "A small table gives the key facts: category, country, originator and examples. The story of the typeface follows in a narrow text column, leaving plenty of white space so each one has room to breathe.",
+      ],
       tags: ["Typography", "Detailing"],
       rows: [
         ["08.jpg", "09.jpg"],
