@@ -69,6 +69,9 @@ function followMouse(e: React.MouseEvent<HTMLElement>) {
   e.currentTarget.style.setProperty("--y", `${e.clientY - box.top}px`);
 }
 
+// Which project is selected when the page opens (0 = first in the list above, 2 = A Catalogue of Words)
+const START = 2;
+
 // The image column repeats the projects this many times so it can loop forever
 const COPIES = 5;
 const looped = Array.from({ length: COPIES }, (_, copy) => projects.map((project) => ({ project, copy }))).flat();
@@ -86,7 +89,7 @@ function selectedLine(column: HTMLElement) {
 
 export default function Home() {
   // Which image is in the middle of the screen (counts every copy in the loop)
-  const [activeImage, setActiveImage] = useState(projects.length + 1);
+  const [activeImage, setActiveImage] = useState(projects.length + START);
   const active = activeImage % projects.length;
   const scroller = useRef<HTMLDivElement>(null);
   const items = useRef<(HTMLAnchorElement | null)[]>([]);
@@ -103,10 +106,10 @@ export default function Home() {
       return first && next ? next.offsetTop - first.offsetTop : 0;
     }
 
-    // Start with a:gain at the top, so eRangers sits in the middle
+    // Start with the project before the landing one at the top, so the landing project sits in the middle
     function placeAtStart() {
       if (!column) return;
-      const startItem = items.current[projects.length];
+      const startItem = items.current[projects.length + START - 1];
       if (!startItem) return;
       column.scrollTop += startItem.getBoundingClientRect().top - column.getBoundingClientRect().top;
     }
