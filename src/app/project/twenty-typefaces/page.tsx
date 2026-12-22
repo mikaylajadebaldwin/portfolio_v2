@@ -47,6 +47,11 @@ const project: Project = {
     },
     {
       heading: "Typeface and Image Exploration",
+      text: [
+        "Early on I explored how type and image could work together. I paired modernist design objects, like a door handle, a chair and a set of nesting tables, with bold, simple letterforms, using shape and colour to connect the two.",
+        "From there I tried cover ideas built from large, cropped letters, with the twenty typeface names set small alongside. This exploration shaped the bold, colourful look of the finished book.",
+      ],
+      tags: ["Concept development", "Cover design", "Colour"],
       rows: [
         ["16.jpg", "17.jpg"],
         ["18.jpg", "19.jpg"],
