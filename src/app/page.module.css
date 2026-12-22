@@ -106,8 +106,8 @@
 }
 
 .introText {
-  font-size: 0.875rem; /* same size as the menu links */
-  line-height: 1.4rem;
+  font-size: 1rem;
+  line-height: 1.55rem;
   color: #1a1a1a;
 }
 
