@@ -12,13 +12,13 @@ export function Footer() {
     <footer
       style={{
         width: "100%",
-        color: "#171717",
+        // same small grey text as the homepage footer
+        color: "#a3a3a3",
         display: "flex",
         justifyContent: "space-between",
         gap: "40px",
-        padding: "40px 40px",
-        fontSize: "0.875rem",
-        letterSpacing: "0.05em",
+        padding: "40px 40px 30px",
+        fontSize: "0.75rem",
         marginTop: "auto", // keeps the footer at the bottom on short pages
       }}
     >
