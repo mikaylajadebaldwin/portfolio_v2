@@ -6,11 +6,11 @@ import styles from "./Navbar.module.css";
 // If you reorder the projects on the homepage, reorder this list too.
 const PROJECT_ORDER = [
   "/project/again",
+  "/project/erangers",
   "/project/a-catalogue-of-words",
   "/project/twenty-typefaces",
   "/project/wilderlab",
   "/project/kayla-jewellery",
-  "/project/erangers",
 ];
 
 // Links shown at the top of the About page, in the same spot as on the homepage

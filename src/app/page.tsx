@@ -22,6 +22,14 @@ const projects = [
     focus: "center 85%",
   },
   {
+    title: "eRangers",
+    subtitle: "Final Bachelors Project",
+    categories: "Illustration / Game Design",
+    link: "/project/erangers",
+    image: "/images/erangers/93.jpg", // the packaged game box
+    focus: "center",
+  },
+  {
     title: "A Catalogue of Words",
     subtitle: "ISTD Editorial Project",
     categories: "Editorial Design / Typography",
@@ -51,14 +59,6 @@ const projects = [
     categories: "Brand Identity / Photography / Social Media",
     link: "/project/kayla-jewellery",
     image: "/images/home/jewellery.jpg",
-    focus: "center",
-  },
-  {
-    title: "eRangers",
-    subtitle: "Final Bachelors Project",
-    categories: "Illustration / Game Design",
-    link: "/project/erangers",
-    image: "/images/erangers/93.jpg", // the packaged game box
     focus: "center",
   },
 ];
