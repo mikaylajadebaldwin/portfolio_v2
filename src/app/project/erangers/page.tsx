@@ -134,7 +134,7 @@ export default function ErangersPage() {
                         <div className={styles.box14}>
                           <div className={styles.text12}>
                             <div>
-                              <p>MOLLUSCS</p>
+                              <p>Molluscs</p>
                             </div>
                           </div>
                           <div className={styles.box15}>
@@ -180,7 +180,7 @@ export default function ErangersPage() {
                         <div className={styles.box19}>
                           <div className={styles.text15}>
                             <div>
-                              <p>INVERTEBRATE</p>
+                              <p>Invertebrate</p>
                             </div>
                           </div>
                           <div className={styles.box20}>
@@ -265,7 +265,7 @@ export default function ErangersPage() {
                         <div className={styles.box24}>
                           <div className={styles.text18}>
                             <div>
-                              <p>REPTILES &amp; AMPHIBIANS</p>
+                              <p>Reptiles &amp; Amphibians</p>
                             </div>
                           </div>
                           <div className={styles.box25}>
@@ -311,7 +311,7 @@ export default function ErangersPage() {
                         <div className={styles.box29}>
                           <div className={styles.text21}>
                             <div>
-                              <p>ALGAE</p>
+                              <p>Algae</p>
                             </div>
                           </div>
                           <div className={styles.box30}>
@@ -357,7 +357,7 @@ export default function ErangersPage() {
                         <div className={styles.box34}>
                           <div className={styles.text24}>
                             <div>
-                              <p>BIRDS</p>
+                              <p>Birds</p>
                             </div>
                           </div>
                           <div className={styles.box35}>
@@ -412,7 +412,7 @@ export default function ErangersPage() {
                         <div className={styles.box39}>
                           <div className={styles.text27}>
                             <div>
-                              <p>FISH</p>
+                              <p>Fish</p>
                             </div>
                           </div>
                           <div className={styles.box40}>
@@ -479,7 +479,7 @@ export default function ErangersPage() {
                         <div className={styles.box44}>
                           <div className={styles.text30}>
                             <div>
-                              <p>RISKS</p>
+                              <p>Risks</p>
                             </div>
                           </div>
                           <div className={styles.box45}>
@@ -535,7 +535,7 @@ export default function ErangersPage() {
                           {/* Black Risks */}
                           <div className={styles.blackRisks2}>
                             <div>
-                              <p>BLACK RISKS</p>
+                              <p>Black Risks</p>
                             </div>
                           </div>
                         </div>
@@ -559,7 +559,7 @@ export default function ErangersPage() {
                         <div className={styles.box51}>
                           <div className={styles.text33}>
                             <div>
-                              <p>PROTECTIONS</p>
+                              <p>Protections</p>
                             </div>
                           </div>
                           <div className={styles.box52}>
@@ -605,7 +605,7 @@ export default function ErangersPage() {
                         <div className={styles.box56}>
                           <div className={styles.text36}>
                             <div>
-                              <p>ACTIONS</p>
+                              <p>Actions</p>
                             </div>
                           </div>
                           <div className={styles.box57}>

@@ -4388,3 +4388,18 @@
   padding-top: 0.75rem;
   padding-bottom: 0.75rem;
 }
+
+/* Card category labels (Molluscs, Fish, ...): bold and black */
+.text12,
+.text15,
+.text18,
+.text21,
+.text24,
+.text27,
+.text30,
+.blackRisks2,
+.text33,
+.text36 {
+  font-weight: 600;
+  color: #000000;
+}
