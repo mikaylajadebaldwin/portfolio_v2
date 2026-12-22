@@ -4371,9 +4371,9 @@
   font-size: inherit;
   line-height: inherit;
 }
-/* The highlighted first tag: bold black text */
+/* The highlighted first tag: deep red from the eRangers risk cards */
 .box4 {
-  color: #000000;
+  color: #a3262a;
   font-weight: 600;
 }
 
