@@ -2433,7 +2433,7 @@ a.image:hover {
 
 /* Project title: same size and style as the project names on the homepage */
 .text2 {
-  font-size: 2.25rem;
-  line-height: 2.9rem;
+  font-size: 2rem;
+  line-height: 2.6rem;
   font-weight: 400;
 }
