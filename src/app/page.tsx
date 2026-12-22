@@ -206,6 +206,18 @@ export default function Home() {
     column.scrollBy({ top: r.top + r.height / 2 - middle, behavior: "smooth" });
   }
 
+  // Clicking an image above or below the selected one scrolls it into the middle
+  // (on big screens). Clicking the selected image opens the project as normal.
+  function scrollToImage(i: number, e: React.MouseEvent) {
+    const column = scroller.current;
+    const item = items.current[i];
+    if (i === activeImage || !column || !item || !window.matchMedia("(min-width: 901px)").matches) return;
+    e.preventDefault();
+    column.dispatchEvent(new Event("touchstart", { bubbles: true }));
+    const r = item.getBoundingClientRect();
+    column.scrollBy({ top: r.top + r.height / 2 - selectedLine(column), behavior: "smooth" });
+  }
+
   const current = projects[active];
 
   return (
@@ -257,11 +269,22 @@ export default function Home() {
             tabIndex={copy > 0 ? -1 : undefined}
             className={`${styles.image} ${i === activeImage ? styles.imageActive : ""} ${copy > 0 ? styles.repeat : ""}`}
             onMouseMove={followMouse}
+            onClick={(e) => scrollToImage(i, e)}
           >
             <img src={project.image} alt={project.title} style={{ objectPosition: project.focus }} />
-            {/* White box that follows the mouse */}
-            <span className={styles.cursorLabel} aria-hidden="true">
-              View project
+            {/* White box that follows the mouse: "View project" on the selected image,
+                an arrow on the others to show you can scroll up or down to them */}
+            <span
+              className={i === activeImage ? styles.cursorLabel : `${styles.cursorLabel} ${styles.cursorArrow}`}
+              aria-hidden="true"
+            >
+              {i === activeImage ? (
+                "View project"
+              ) : (
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5">
+                  {i < activeImage ? <path d="M7 12V2M2.5 6.5 7 2l4.5 4.5" /> : <path d="M7 2v10M2.5 7.5 7 12l4.5-4.5" />}
+                </svg>
+              )}
             </span>
             {/* Caption: only shown on phones */}
             <span className={styles.caption}>

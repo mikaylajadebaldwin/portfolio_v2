@@ -216,6 +216,16 @@
   }
 }
 
+/* Arrow version of the box: a small white square with a black arrow */
+.cursorArrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+}
+
 .caption {
   display: none;
 }
