@@ -14,15 +14,22 @@
 .intro {
   position: sticky;
   top: 0;
-  padding-top: calc(var(--nav-height) + 40px); /* just below the navbar */
+  padding-top: calc(var(--nav-height) + 32px); /* just below the navbar */
   align-self: start;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 20px;
+}
+
+/* On short screens the left column scrolls normally, so nothing gets cut off */
+@media (max-height: 760px) {
+  .intro {
+    position: static;
+  }
 }
 
 .portrait {
-  width: 180px;
+  width: 140px;
   aspect-ratio: 4 / 5;
   object-fit: cover;
 }
@@ -68,20 +75,68 @@
 .projects {
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 8px;
   margin-right: -40px; /* run into the page margin, right to the screen edge */
 }
 
-/* Each project: image about a third of the screen tall, so you see two and a half on arrival */
-.card {
+/* ---------- Project list (left) ---------- */
+.list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+}
+
+.listItem {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  column-gap: 0.5rem;
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e5e5;
+  transition: color 0.3s ease;
+}
+
+.listNumber {
+  grid-row: span 2;
+  font-size: 0.75rem;
+  line-height: 1.5rem;
+  color: #a3a3a3;
+}
+
+.listTitle {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 600;
+  color: #000000;
+  transition: color 0.3s ease;
+}
+
+.listSubtitle {
+  font-size: 0.8125rem;
+  line-height: 1.125rem;
+  color: #737373;
+  transition: color 0.3s ease;
+}
+
+/* When something is hovered: the matching name stays black and gets underlined,
+   the other names fade to light grey */
+.listItem.isActive .listTitle {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+.listItem.isDimmed .listTitle,
+.listItem.isDimmed .listSubtitle {
+  color: #c4c4c4;
+}
+
+/* ---------- Project images (right) ---------- */
+/* Each image is about 40% of the screen tall, so you see two and a half on arrival */
+.card {
+  display: block;
 }
 
 .cardImage {
-  height: 34vh;
-  min-height: 200px;
+  height: 38vh;
+  min-height: 220px;
   overflow: hidden;
   background-color: #f2f2f2;
 }
@@ -92,12 +147,24 @@
   object-fit: cover;
 }
 
-/* Small caption, always visible */
+/* Hover (devices with a mouse): images are black and white;
+   the hovered project (image or name in the list) fades into colour */
+@media (hover: hover) {
+  .cardImage img {
+    filter: grayscale(1);
+    transition: filter 0.6s ease;
+  }
+  .card.isActive .cardImage img {
+    filter: grayscale(0);
+  }
+}
+
+/* Touch screens only: small caption under each image */
 .cardCaption {
-  display: flex;
+  display: none;
   align-items: baseline;
   gap: 12px;
-  padding-right: 40px; /* keep text off the screen edge */
+  padding: 10px 0 20px;
   font-size: 0.875rem;
   line-height: 1.25rem;
 }
@@ -111,19 +178,9 @@
   color: #737373;
 }
 
-/* Hover (devices with a mouse): black and white image slowly fades to colour
-   and zooms in a little inside its frame */
-@media (hover: hover) {
-  .cardImage img {
-    filter: grayscale(1);
-    transition:
-      filter 0.8s ease,
-      transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-  .card:hover .cardImage img,
-  .card:focus-visible .cardImage img {
-    filter: grayscale(0);
-    transform: scale(1.05);
+@media (hover: none) {
+  .cardCaption {
+    display: flex;
   }
 }
 
