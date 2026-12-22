@@ -217,13 +217,15 @@ export default function Home() {
       <div className={styles.right}>
         <div>
           <nav className={styles.links}>
+            <a href={`mailto:${EMAIL}`}>/ Contact</a>
+            {/* No About page yet, so this points to the intro text below */}
+            <a href="#about">/ About</a>
             <a href={CV} target="_blank" rel="noopener noreferrer">
               / View my CV
             </a>
-            <a href={`mailto:${EMAIL}`}>/ Contact</a>
           </nav>
 
-          <div className={styles.intro}>
+          <div className={styles.intro} id="about">
             <h2 className={styles.role}>Digital &amp; Graphic Designer</h2>
             <p className={styles.introText}>
               Hey, I&apos;m Mikayla, a New Zealand born creative based in Copenhagen, with a focus on typography, UX
