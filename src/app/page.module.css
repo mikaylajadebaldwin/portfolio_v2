@@ -33,7 +33,7 @@
 /* Project list: shows three names at a time, the selected one in the middle.
    The names move with the images as you scroll (set in page.tsx). */
 .listWindow {
-  --row: 28px; /* height of one name */
+  --row: 32px; /* height of one name */
   height: calc(var(--row) * 3);
   overflow: hidden;
 }
@@ -53,8 +53,8 @@
 
 .listName {
   text-align: left;
-  font-size: 1rem;
-  line-height: 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.6rem;
   color: #c4c4c4;
   cursor: pointer;
   transition: color 0.3s ease;
@@ -68,11 +68,14 @@
 .listSubtitle {
   position: absolute;
   top: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
   left: 55%;
   right: 0;
   pointer-events: none;
-  font-size: 1rem;
-  line-height: 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.6rem;
   color: #000000;
   opacity: 0;
   transition: opacity 0.3s ease;
@@ -141,12 +144,12 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: 1rem;
-  line-height: 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.6rem;
 }
 
 .viewProject {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #737373;
@@ -157,8 +160,8 @@
 }
 
 .number {
-  font-size: 1rem;
-  line-height: 1.5rem;
+  font-size: 1.125rem;
+  line-height: 1.6rem;
 }
 
 /* ---------- Middle: scrolling images ---------- */
