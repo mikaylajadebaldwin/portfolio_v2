@@ -89,9 +89,12 @@
 /* Right column */
 .links {
   display: flex;
-  justify-content: space-between;
-  gap: 24px;
+  gap: 28px;
   font-size: 1rem;
+}
+
+.contactLink {
+  margin-left: auto;
 }
 
 .links a:hover,
