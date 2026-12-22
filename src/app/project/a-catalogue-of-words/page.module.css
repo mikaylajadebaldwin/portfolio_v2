@@ -2425,3 +2425,8 @@
   padding-top: 0.75rem;
   padding-bottom: 0.75rem;
 }
+
+/* ISTD logo link: fades slightly on hover */
+a.image:hover {
+  opacity: 0.7;
+}

@@ -10,9 +10,16 @@ export default function CatalogueOfWordsPage() {
         <div className={styles.columns}>
           <div className={styles.columnsRow}>
             <div className={styles.columnsCol1}>
-              <div className={styles.image}>
-                <Picture src="/images/a-catalogue-of-words/01.svg" alt="" aspectRatio={1} />
-              </div>
+              {/* ISTD logo links to the ISTD website */}
+              <a
+                href="https://www.istd.org.uk/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.image}
+                aria-label="International Society of Typographic Designers (opens in a new tab)"
+              >
+                <Picture src="/images/a-catalogue-of-words/01.svg" alt="ISTD logo" aspectRatio={1} />
+              </a>
               <div className={styles.text}>
                 <div>
                   <p>Awarded ISTD membership (MISTD) in the 2022 Student Assessment Scheme, an industry-recognised qualification in typography.</p>
