@@ -253,7 +253,7 @@ export default function Home() {
             {/* No About page yet, so this points to the intro text below */}
             <a href="#about">/ About</a>
             <a href={CV} target="_blank" rel="noopener noreferrer">
-              / View my CV
+              / View CV
             </a>
             {/* Contact sits on the far right */}
             <a href={`mailto:${EMAIL}`} className={styles.contactLink}>

@@ -24,7 +24,7 @@ export function Navbar() {
           rel="noopener noreferrer"
           className={styles.cv}
         >
-          <span>View my CV</span>
+          <span>View CV</span>
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
