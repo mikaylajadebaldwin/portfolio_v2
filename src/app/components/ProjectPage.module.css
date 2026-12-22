@@ -144,15 +144,9 @@
   background-color: #f2f2f2;
 }
 
-/* Framed images: light grey background with space around each image */
+/* Framed images: thin light border so white pages stand out from the white background */
 .framed img {
-  background-color: transparent;
-}
-.framed .rowOne,
-.framed .rowTwo,
-.framed .rowThree {
-  background-color: #f2f2f2;
-  padding: 48px;
+  border: 1px solid #e5e5e5;
 }
 
 /* ---------- Smaller screens: one column ---------- */
@@ -180,11 +174,6 @@
   .rowTwo,
   .rowThree {
     grid-template-columns: minmax(0, 1fr);
-  }
-  .framed .rowOne,
-  .framed .rowTwo,
-  .framed .rowThree {
-    padding: 16px;
   }
   .headerLeft {
     align-items: flex-start;
