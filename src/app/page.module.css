@@ -73,17 +73,13 @@
 
 /* ---------- Right: projects ---------- */
 .projects {
-  /* Mosaic that fills the screen height, so all projects show without scrolling:
-     first project across the top, the next two side by side underneath */
+  /* One stacked column. Each project is a third of the screen tall,
+     so all three show without scrolling. */
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-auto-rows: calc((100vh - 8px) / 2);
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: calc((100vh - 16px) / 3);
   gap: 8px;
   margin-right: -40px; /* run into the page margin, right to the screen edge */
-}
-
-.projects > :first-child {
-  grid-column: span 2;
 }
 
 /* ---------- Smaller screens: one column ---------- */
@@ -100,10 +96,6 @@
   }
   .projects {
     margin-right: 0;
-    grid-template-columns: minmax(0, 1fr);
     grid-auto-rows: auto;
-  }
-  .projects > :first-child {
-    grid-column: auto;
   }
 }
