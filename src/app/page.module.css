@@ -316,7 +316,7 @@
 /* ---------- Trial: left column on a black background with light text (big screens only) ---------- */
 @media (min-width: 901px) {
   .left {
-    background-color: #111111;
+    background-color: #1a1a1a;
     color: #f5f5f5;
   }
   .left .listName {
