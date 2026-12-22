@@ -1,4 +1,11 @@
+"use client";
+import { usePathname } from "next/navigation";
+
 export function Footer() {
+  // The homepage has its own footer text, so this footer is hidden there
+  const pathname = usePathname();
+  if (pathname === "/") return null;
+
   const linkStyle = { textDecoration: "none", color: "inherit" };
 
   return (

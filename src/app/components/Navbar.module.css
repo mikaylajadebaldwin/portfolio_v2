@@ -16,11 +16,6 @@
   pointer-events: none; /* clicks pass through the empty right side */
 }
 
-/* Homepage: two equal halves, to match the page */
-.halves {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-}
-
 .inner {
   pointer-events: auto;
   display: flex;
