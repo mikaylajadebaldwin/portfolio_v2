@@ -42,10 +42,9 @@
   position: absolute;
   top: 36px;
   right: 40px;
-  font-size: 3rem;
+  font-size: 2rem; /* same size as the numbers in the homepage list */
   line-height: 0.8;
   font-weight: 400;
-  letter-spacing: -0.02em;
   color: #171717;
 }
 
