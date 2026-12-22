@@ -724,10 +724,8 @@
   overflow: hidden;
 }
 .text16 {
-  font-family: Aptos, sans-serif;
 }
 .text17 {
-  font-family: Aptos, sans-serif;
 }
 .box19 {
   box-sizing: border-box;
@@ -756,11 +754,9 @@
 }
 .text18 {
   color: rgb(249, 247, 240);
-  font-family: Aptos, sans-serif;
 }
 .text19 {
   color: rgb(249, 247, 240);
-  font-family: Aptos, sans-serif;
 }
 .box22 {
   box-sizing: border-box;
@@ -789,11 +785,9 @@
 }
 .text20 {
   color: rgb(2, 47, 32);
-  font-family: Aptos, sans-serif;
 }
 .text21 {
   color: rgb(2, 47, 32);
-  font-family: Aptos, sans-serif;
 }
 .box25 {
   box-sizing: border-box;
@@ -828,10 +822,8 @@
   overflow: hidden;
 }
 .text22 {
-  font-family: Aptos, sans-serif;
 }
 .box27 {
-  font-family: Aptos, sans-serif;
 }
 .box28 {
   box-sizing: border-box;
@@ -862,11 +854,9 @@
   color: rgb(96, 48, 27);
 }
 .text24 {
-  font-family: Aptos, sans-serif;
 }
 .text25 {
   color: rgb(96, 48, 27);
-  font-family: Aptos, sans-serif;
 }
 .box31 {
   box-sizing: border-box;
@@ -895,11 +885,9 @@
 }
 .text26 {
   color: rgb(249, 247, 240);
-  font-family: Aptos, sans-serif;
 }
 .text27 {
   color: rgb(249, 247, 240);
-  font-family: Aptos, sans-serif;
 }
 .box34 {
   box-sizing: border-box;
@@ -930,11 +918,9 @@
   color: rgb(249, 247, 240);
 }
 .text28 {
-  font-family: Aptos, sans-serif;
 }
 .text29 {
   color: rgb(249, 247, 240);
-  font-family: Aptos, sans-serif;
 }
 .tonalDirection {
   display: flex;
@@ -1037,7 +1023,6 @@
 .text32 {
   line-height: 22px;
   color: rgb(249, 247, 240);
-  font-family: Aptos, sans-serif;
 }
 .p2 {
   margin-top: 0px;
@@ -1050,7 +1035,6 @@
   line-height: 22px;
   font-weight: 600;
   color: rgb(249, 247, 240);
-  font-family: Aptos, sans-serif;
 }
 .a {
   margin-top: auto;
@@ -1072,7 +1056,6 @@
 }
 .text34 {
   color: rgb(249, 247, 240);
-  font-family: Aptos, sans-serif;
 }
 .image5 {
   display: flex;
@@ -1164,7 +1147,6 @@
 .text35 {
   color: rgb(249, 247, 240);
   line-height: 22px;
-  font-family: Aptos, sans-serif;
 }
 .p4 {
   margin-top: 0px;
@@ -1177,7 +1159,6 @@
   color: rgb(249, 247, 240);
   line-height: 22px;
   font-weight: 600;
-  font-family: Aptos, sans-serif;
 }
 .a2 {
   margin-top: auto;
@@ -1199,7 +1180,6 @@
 }
 .text37 {
   color: rgb(249, 247, 240);
-  font-family: Aptos, sans-serif;
 }
 .image7 {
   display: flex;
@@ -1246,7 +1226,6 @@
   padding-bottom: 1rem;
   font-size: 16px;
   line-height: 22px;
-  font-family: Anonymous Pro, sans-serif;
 }
 .text38 {
   display: flex;
@@ -1259,7 +1238,6 @@
   font-size: 16px;
   color: #00000080;
   padding-bottom: 40px;
-  font-family: Anonymous Pro, sans-serif;
 }
 .box43 {
   display: grid;
@@ -1293,7 +1271,6 @@
   line-height: 120px;
 }
 .text39 {
-  font-family: Aptos, sans-serif;
 }
 .box45 {
   font-size: 1.125rem;
@@ -1303,17 +1280,14 @@
   font-weight: 400;
 }
 .text40 {
-  font-family: Aptos, sans-serif;
 }
 .box47 {
   font-weight: 600;
 }
 .text41 {
-  font-family: Aptos, sans-serif;
 }
 .box48 {
   font-weight: 700;
-  font-family: Aptos, sans-serif;
 }
 .box49 {
   display: flex;
@@ -1342,7 +1316,6 @@
   line-height: 44px;
 }
 .text43 {
-  font-family: Aptos, sans-serif;
 }
 .span7 {
   white-space-collapse: collapse;
@@ -1352,7 +1325,6 @@
   color: rgb(107, 107, 107);
 }
 .text44 {
-  font-family: Anonymous Pro, sans-serif;
 }
 .box51 {
   display: flex;
@@ -1375,7 +1347,6 @@
   line-height: 38px;
 }
 .text45 {
-  font-family: Aptos, sans-serif;
 }
 .span9 {
   white-space-collapse: collapse;
@@ -1385,7 +1356,6 @@
   color: rgb(107, 107, 107);
 }
 .text46 {
-  font-family: Anonymous Pro, sans-serif;
 }
 .box52 {
   display: flex;
@@ -1408,7 +1378,6 @@
   line-height: 30px;
 }
 .text47 {
-  font-family: Aptos, sans-serif;
 }
 .span11 {
   white-space-collapse: collapse;
@@ -1418,7 +1387,6 @@
   color: rgb(107, 107, 107);
 }
 .text48 {
-  font-family: Anonymous Pro, sans-serif;
 }
 .box53 {
   display: flex;
@@ -1441,7 +1409,6 @@
   line-height: 1.5rem;
 }
 .text49 {
-  font-family: Aptos, sans-serif;
 }
 .span13 {
   white-space-collapse: collapse;
@@ -1451,7 +1418,6 @@
   color: rgb(107, 107, 107);
 }
 .text50 {
-  font-family: Anonymous Pro, sans-serif;
 }
 .box54 {
   display: flex;
@@ -1474,7 +1440,6 @@
   line-height: 22px;
 }
 .text51 {
-  font-family: Aptos, sans-serif;
 }
 .span15 {
   white-space-collapse: collapse;
@@ -1484,7 +1449,6 @@
   color: rgb(107, 107, 107);
 }
 .text52 {
-  font-family: Anonymous Pro, sans-serif;
 }
 .box55 {
   display: flex;
@@ -1508,7 +1472,6 @@
   line-height: 18px;
 }
 .text53 {
-  font-family: Aptos, sans-serif;
 }
 .span17 {
   white-space-collapse: collapse;
@@ -1518,7 +1481,6 @@
   color: rgb(107, 107, 107);
 }
 .text54 {
-  font-family: Anonymous Pro, sans-serif;
 }
 .box56 {
   display: flex;
@@ -1542,7 +1504,6 @@
   line-height: 1rem;
 }
 .text55 {
-  font-family: Aptos, sans-serif;
 }
 .span19 {
   white-space-collapse: collapse;
@@ -1552,7 +1513,6 @@
   color: rgb(107, 107, 107);
 }
 .text56 {
-  font-family: Anonymous Pro, sans-serif;
 }
 .p5 {
   margin-top: 0.625rem;
@@ -1564,7 +1524,6 @@
   color: rgb(107, 107, 107);
 }
 .text57 {
-  font-family: Anonymous Pro, sans-serif;
 }
 .website {
   display: flex;
@@ -1925,7 +1884,6 @@
   color: rgb(82, 82, 82);
 }
 .text64 {
-  font-family: Aptos, sans-serif;
 }
 .box69 {
   position: relative;
@@ -1977,7 +1935,6 @@
   font-size: 16px;
   color: #00000080;
   padding-bottom: 40px;
-  font-family: Anonymous Pro, sans-serif;
 }
 .image10 {
   display: flex;
@@ -2022,7 +1979,6 @@
   font-size: 16px;
   color: #00000080;
   padding-bottom: 40px;
-  font-family: Anonymous Pro, sans-serif;
 }
 .sections {
   overflow: hidden;
@@ -2049,18 +2005,14 @@
 .text69 {
   font-size: 16px;
   line-height: 22px;
-  font-family: Aptos, sans-serif;
 }
 .p6 {
-  font-family: Aptos, sans-serif;
 }
 .text70 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text71 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2069,12 +2021,10 @@
   padding-top: 15px;
 }
 .text72 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text73 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2083,12 +2033,10 @@
   padding-top: 15px;
 }
 .text74 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text75 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2097,12 +2045,10 @@
   padding-top: 15px;
 }
 .text76 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text77 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2111,7 +2057,6 @@
   padding-top: 15px;
 }
 .text78 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2126,12 +2071,10 @@
   margin-bottom: 30px;
 }
 .text79 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text80 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2139,7 +2082,6 @@
   margin-bottom: 0px;
 }
 .text81 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2148,17 +2090,14 @@
   padding-top: 15px;
 }
 .text82 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text83 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text84 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2167,23 +2106,19 @@
   padding-top: 15px;
 }
 .text85 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
   margin-top: 20px;
 }
 .text86 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text87 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text88 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2192,12 +2127,10 @@
   padding-top: 15px;
 }
 .text89 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text90 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2212,7 +2145,6 @@
   margin-bottom: 30px;
 }
 .text91 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2220,7 +2152,6 @@
   margin-bottom: 0px;
 }
 .text92 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2229,17 +2160,14 @@
   padding-top: 15px;
 }
 .text93 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text94 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text95 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2248,22 +2176,18 @@
   padding-top: 15px;
 }
 .text96 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text97 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text98 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text99 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2272,12 +2196,10 @@
   padding-top: 15px;
 }
 .text100 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text101 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2292,28 +2214,23 @@
   margin-bottom: 30px;
 }
 .box102 {
-  font-family: Aptos, sans-serif;
   line-height: 22px;
   margin-bottom: 20px;
 }
 .text102 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
   font-weight: 600;
 }
 .text103 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text104 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text105 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2321,7 +2238,6 @@
   background-color: #efddc8;
 }
 .text106 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
@@ -2331,13 +2247,11 @@
   padding-top: 15px;
 }
 .text107 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
 }
 .text108 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
@@ -2347,12 +2261,10 @@
   padding-top: 15px;
 }
 .text109 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text110 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
@@ -2362,12 +2274,10 @@
   padding-top: 15px;
 }
 .text111 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text112 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
   color: #70442f;
@@ -2377,7 +2287,6 @@
   padding-top: 15px;
 }
 .text113 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2391,12 +2300,10 @@
   flex-grow: 0;
 }
 .text114 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text115 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2405,12 +2312,10 @@
   padding-top: 15px;
 }
 .text116 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text117 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2419,12 +2324,10 @@
   padding-top: 15px;
 }
 .text118 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text119 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2433,12 +2336,10 @@
   padding-top: 15px;
 }
 .text120 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
 .text121 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2447,7 +2348,6 @@
   padding-top: 15px;
 }
 .text122 {
-  font-family: Aptos, sans-serif;
   font-size: 16px;
   line-height: 22px;
 }
@@ -2483,7 +2383,6 @@
   font-size: 16px;
   color: #00000080;
   padding-bottom: 40px;
-  font-family: Anonymous Pro, sans-serif;
 }
 .sterbrogadeReference {
   padding-top: 0px;

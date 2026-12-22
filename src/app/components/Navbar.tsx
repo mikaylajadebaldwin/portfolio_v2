@@ -8,7 +8,6 @@ export function Navbar() {
         alignItems: "center",
         justifyContent: "space-between",
         padding: "40px 40px",
-        fontFamily: '"Anonymous Pro", monospace',
         position: "sticky",
         top: 0,
         backgroundColor: "white",

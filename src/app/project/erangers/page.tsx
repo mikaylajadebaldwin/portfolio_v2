@@ -646,7 +646,7 @@ export default function ErangersPage() {
                     </div>
                   </div>
                   {/* Typography: Box */}
-                  <div className={styles.typography} style={{ fontFamily: "Aptos, 'Segoe UI', Figtree, sans-serif" }}>
+                  <div className={styles.typography} style={{  }}>
                     <p className={styles.p}></p>
                   </div>
                 </div>
@@ -746,7 +746,7 @@ export default function ErangersPage() {
                     </div>
                   </div>
                   {/* Typography: Box */}
-                  <div className={styles.typography2} style={{ fontFamily: "Aptos, 'Segoe UI', Figtree, sans-serif" }}>
+                  <div className={styles.typography2} style={{  }}>
                     <p className={styles.p2}></p>
                   </div>
                 </div>
@@ -828,7 +828,7 @@ export default function ErangersPage() {
                     </div>
                   </div>
                   {/* Typography: Box */}
-                  <div className={styles.typography3} style={{ fontFamily: "Aptos, 'Segoe UI', Figtree, sans-serif" }}>
+                  <div className={styles.typography3} style={{  }}>
                     <p className={styles.p3}></p>
                   </div>
                 </div>

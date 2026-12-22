@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
+import { Inter_Tight } from "next/font/google";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import "./globals.css";
+
+// The website font. Change it here to use a different Google Font.
+const interTight = Inter_Tight({
+  subsets: ["latin"],
+  variable: "--font-inter-tight",
+});
 
 export const metadata: Metadata = {
   title: "Mikayla's Portfolio",
@@ -16,7 +23,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`h-full antialiased`}
+      className={`${interTight.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <Navbar />

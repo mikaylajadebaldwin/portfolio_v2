@@ -5,39 +5,9 @@
   --foreground: #171717;
 }
 
-@font-face {
-  font-family: "Anonymous Pro";
-  src: url("/fonts/anonymous-pro/AnonymousPro-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-  font-family: "Anonymous Pro";
-  src: url("/fonts/anonymous-pro/AnonymousPro-Italic.ttf") format("truetype");
-  font-weight: 400;
-  font-style: italic;
-}
-@font-face {
-  font-family: "Anonymous Pro";
-  src: url("/fonts/anonymous-pro/AnonymousPro-Bold.ttf") format("truetype");
-  font-weight: 700;
-  font-style: normal;
-}
-@font-face {
-  font-family: "Anonymous Pro";
-  src: url("/fonts/anonymous-pro/AnonymousPro-BoldItalic.ttf") format("truetype");
-  font-weight: 700;
-  font-style: italic;
-}
-@font-face {
-  font-family: "Aptos";
-  src: url("/fonts/aptos/Aptos-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-}
-
+/* The font for the whole site is set here (Inter Tight is loaded in layout.tsx) */
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: "Anonymous Pro", monospace;
+  font-family: var(--font-inter-tight), sans-serif;
 }

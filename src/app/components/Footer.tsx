@@ -10,7 +10,6 @@ export function Footer() {
         justifyContent: "space-between",
         gap: "40px",
         padding: "40px 40px",
-        fontFamily: '"Anonymous Pro", monospace',
         fontSize: "0.875rem",
         letterSpacing: "0.05em",
         marginTop: "auto", // keeps the footer at the bottom on short pages
