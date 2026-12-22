@@ -37,11 +37,26 @@
   opacity: 0.6;
 }
 
+/* Project number in the top right corner, level with the name. Scrolls away with the page. */
+.number {
+  position: absolute;
+  top: 36px;
+  right: 40px;
+  font-size: 1.5rem;
+  line-height: 1;
+  font-weight: 400;
+  color: #171717;
+}
+
 /* Smaller screens: one column */
 @media (max-width: 900px) {
   .nav {
     grid-template-columns: minmax(0, 1fr);
     padding: 0 20px;
+  }
+  .number {
+    top: 24px;
+    right: 20px;
   }
   .inner {
     margin: 0 -20px;
