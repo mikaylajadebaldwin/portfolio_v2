@@ -14,7 +14,7 @@ const LINKEDIN = "https://www.linkedin.com/in/mikaylabaldwin/";
 const projects = [
   {
     title: "a:gain ApS",
-    subtitle: "In-house Graphic Designer",
+    subtitle: "Graphic Designer",
     categories: "Visual Identity / Web Design",
     link: "/project/again",
     image: "/images/home/again-pattern.svg",
@@ -51,6 +51,14 @@ const projects = [
     link: "/project/wilderlab",
     image: "/images/home/wilderlab.jpg",
     focus: "center",
+  },
+  {
+    title: "Kayla Jewellery",
+    subtitle: "My Own Jewellery Brand",
+    categories: "Brand Identity / Photography / Social Media",
+    link: "/project/kayla-jewellery",
+    image: "/images/home/jewellery.jpg",
+    focus: "center 30%",
   },
 ];
 
