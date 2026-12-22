@@ -33,7 +33,7 @@
 /* Project list: shows three names at a time, the selected one in the middle.
    The names move with the images as you scroll (set in page.tsx). */
 .listWindow {
-  --row: 38px; /* height of one name */
+  --row: 46px; /* height of one name */
   height: calc(var(--row) * 3);
   overflow: hidden;
 }
@@ -52,8 +52,8 @@
 
 .listName {
   text-align: left;
-  font-size: 1.375rem;
-  line-height: 1.9rem;
+  font-size: 1.75rem;
+  line-height: 2.3rem;
   color: #c4c4c4;
   cursor: pointer;
 }
