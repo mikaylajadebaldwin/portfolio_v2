@@ -313,20 +313,22 @@
   }
 }
 
-/* ---------- Trial: right column on a black background with light text (big screens only) ---------- */
+/* ---------- Trial: left column on a black background with light text (big screens only) ---------- */
 @media (min-width: 901px) {
-  .right {
+  .left {
     background-color: #111111;
     color: #f5f5f5;
   }
-  .right .introText {
-    color: #d4d4d4;
+  .left .listName {
+    color: #4a4a4a;
   }
-  .right .categories,
-  .right .smallPrint {
+  .left .listName:hover {
     color: #8a8a8a;
   }
-  .right .emailLink:hover {
+  .left .listActive .listName {
     color: #ffffff;
+  }
+  .left .smallPrint {
+    color: #8a8a8a;
   }
 }
