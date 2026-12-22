@@ -179,9 +179,9 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  /* images that aren't selected are softly faded, but keep some colour */
+  /* images that aren't selected are black and white and softly faded (white tint) */
   opacity: 0.55;
-  filter: grayscale(0.25);
+  filter: grayscale(1);
   transition:
     opacity 0.5s ease,
     filter 0.5s ease;
