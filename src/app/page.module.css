@@ -312,3 +312,21 @@
     margin-right: 8px;
   }
 }
+
+/* ---------- Trial: right column on a black background with light text (big screens only) ---------- */
+@media (min-width: 901px) {
+  .right {
+    background-color: #111111;
+    color: #f5f5f5;
+  }
+  .right .introText {
+    color: #d4d4d4;
+  }
+  .right .categories,
+  .right .smallPrint {
+    color: #8a8a8a;
+  }
+  .right .emailLink:hover {
+    color: #ffffff;
+  }
+}
