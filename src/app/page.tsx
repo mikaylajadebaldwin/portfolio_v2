@@ -314,9 +314,9 @@ export default function Home() {
           </nav>
 
           <div className={styles.intro}>
-            <h2 className={styles.role}>Graphic Designer</h2>
+            <h2 className={styles.role}>Hey, I&apos;m Mikayla</h2>
             <p className={styles.introText}>
-              Hey, I&apos;m Mikayla, a New Zealand born creative based in Copenhagen, with a focus on typography, UX
+              I&apos;m a New Zealand born creative based in Copenhagen, with a focus on typography, UX
               &amp; UI design, and a passion for thoughtful visual communication and attention to detail.
             </p>
           </div>
