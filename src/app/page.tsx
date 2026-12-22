@@ -54,14 +54,16 @@ export default function Home() {
       <div className={styles.projects}>
         {projects.map((project) => (
           <a key={project.link} href={project.link} className={styles.card}>
-            {/* Text underneath, revealed when the image slides aside on hover */}
-            <div className={styles.cardText}>
-              <span className={styles.cardTitle}>{project.title}</span>
-              <span className={styles.cardSubtitle}>{project.subtitle}</span>
-              <span className={styles.cardMore}>View project →</span>
-            </div>
             <div className={styles.cardImage}>
               <img src={project.image} alt={project.title} style={{ objectPosition: project.focus }} />
+            </div>
+            {/* Caption: opens underneath the image on hover */}
+            <div className={styles.cardCaption}>
+              <div className={styles.cardCaptionInner}>
+                <span className={styles.cardTitle}>{project.title}</span>
+                <span className={styles.cardSubtitle}>{project.subtitle}</span>
+                <span className={styles.cardMore}>View project →</span>
+              </div>
             </div>
           </a>
         ))}

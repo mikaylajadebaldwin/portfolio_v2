@@ -72,20 +72,17 @@
   margin-right: -40px; /* run into the page margin, right to the screen edge */
 }
 
-/* Each project: about 40% of the screen tall, so you see two and a half on arrival */
+/* Each project: image about 40% of the screen tall, so you see two and a half on arrival */
 .card {
-  position: relative;
-  display: block;
-  height: 38vh;
-  min-height: 220px;
-  overflow: hidden;
-  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
 }
 
 .cardImage {
-  position: absolute;
-  inset: 0;
-  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  height: 38vh;
+  min-height: 220px;
+  overflow: hidden;
+  background-color: #f2f2f2;
 }
 
 .cardImage img {
@@ -94,29 +91,28 @@
   object-fit: cover;
 }
 
-/* The text sits behind the image, on the side that gets revealed.
-   Odd projects (1st, 3rd...) reveal text on the right; even ones on the left. */
-.cardText {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  right: 0;
-  width: 35%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 6px;
-  padding: 0 40px;
+/* The caption is closed (zero height) and opens smoothly on hover,
+   pushing the projects below down. */
+.cardCaption {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.card:nth-child(even) .cardText {
-  right: auto;
-  left: 0;
+.cardCaptionInner {
+  overflow: hidden;
+  min-height: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding-right: 40px; /* keep text off the screen edge */
 }
 
 .cardTitle {
-  font-size: 1.25rem;
-  line-height: 1.75rem;
+  padding-top: 16px;
+  padding-bottom: 20px;
+  font-size: 1rem;
+  line-height: 1.5rem;
   font-weight: 600;
   color: #000000;
 }
@@ -128,15 +124,15 @@
 }
 
 .cardMore {
-  margin-top: 14px;
+  margin-left: auto;
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #000000;
+  white-space: nowrap;
 }
 
-/* Hover (devices with a mouse): image is black and white, then slides aside
-   and fades into colour. */
+/* Hover (devices with a mouse): black and white image fades to colour, caption opens */
 @media (hover: hover) {
   .cardImage img {
     filter: grayscale(1);
@@ -146,34 +142,16 @@
   .card:focus-visible .cardImage img {
     filter: grayscale(0);
   }
-  .card:hover .cardImage,
-  .card:focus-visible .cardImage {
-    transform: translateX(-35%);
-  }
-  .card:nth-child(even):hover .cardImage,
-  .card:nth-child(even):focus-visible .cardImage {
-    transform: translateX(35%);
+  .card:hover .cardCaption,
+  .card:focus-visible .cardCaption {
+    grid-template-rows: 1fr;
   }
 }
 
-/* Touch screens (no hover): show the title under each image instead */
+/* Touch screens (no hover): caption is always shown */
 @media (hover: none) {
-  .card {
-    height: auto;
-    min-height: 0;
-  }
-  .cardImage {
-    position: relative;
-    aspect-ratio: 3 / 2;
-  }
-  .cardText,
-  .card:nth-child(even) .cardText {
-    position: static;
-    width: auto;
-    padding: 12px 0 0;
-  }
-  .cardMore {
-    display: none;
+  .cardCaption {
+    grid-template-rows: 1fr;
   }
 }
 
@@ -192,25 +170,12 @@
   .projects {
     margin-right: 0;
   }
-  .card {
+  .cardImage {
     height: auto;
     min-height: 0;
-  }
-  .cardImage {
-    position: relative;
     aspect-ratio: 3 / 2;
   }
-  .card:hover .cardImage,
-  .card:nth-child(even):hover .cardImage {
-    transform: none; /* no sliding on narrow screens; colour fade only */
-  }
-  .cardText,
-  .card:nth-child(even) .cardText {
-    position: static;
-    width: auto;
-    padding: 12px 0 0;
-  }
-  .cardMore {
-    display: none;
+  .cardCaptionInner {
+    padding-right: 0;
   }
 }
