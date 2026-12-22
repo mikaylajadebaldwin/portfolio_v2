@@ -60,18 +60,20 @@
   margin-bottom: 16px;
 }
 
-/* Tag row: plain text with thin lines above and below */
+/* Skill tags under each section: one grey line separated by "/", thin line above (same as the info row) */
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 24px;
-  padding: 12px 0;
+  padding-top: 1rem;
   border-top: 1px solid #e5e5e5;
-  border-bottom: 1px solid #e5e5e5;
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #737373;
+  font-size: 0.9375rem;
+  line-height: 1.5rem;
+  color: #a3a3a3;
+}
+
+.tags > span:not(:first-child)::before {
+  content: "/";
+  margin: 0 0.4em;
 }
 
 /* Info row under the description: one line, separated by "/" like the menu */

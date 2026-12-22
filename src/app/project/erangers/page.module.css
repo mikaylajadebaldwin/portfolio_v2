@@ -4478,3 +4478,38 @@
   border-top: 1px solid #e5e5e5;
   padding-top: 1rem;
 }
+
+/* Skill tags under each section: one grey line separated by "/", thin line above (same as the info row) */
+.box10, .box63, .box73, .box81 {
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 0;
+  padding-top: 1rem;
+  padding-bottom: 0;
+  gap: 0;
+}
+.box10 > div, .box63 > div, .box73 > div, .box81 > div {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  flex-direction: row;
+  font-size: 0.9375rem;
+  line-height: 1.5rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  color: #a3a3a3;
+}
+.box10 > div:not(:first-child)::before, .box63 > div:not(:first-child)::before, .box73 > div:not(:first-child)::before, .box81 > div:not(:first-child)::before {
+  content: "/";
+  margin: 0 0.4em;
+}
+.box10 > div *, .box63 > div *, .box73 > div *, .box81 > div * {
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  text-transform: none;
+}
