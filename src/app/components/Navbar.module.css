@@ -32,6 +32,31 @@
   font-weight: 400;
 }
 
+/* Two corners of a box around the name, like a little stamp (top left and bottom right) */
+.name {
+  position: relative;
+}
+.name::before,
+.name::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border: 0 solid currentColor;
+}
+.name::before {
+  top: -8px;
+  left: -10px;
+  border-top-width: 1px;
+  border-left-width: 1px;
+}
+.name::after {
+  bottom: -8px;
+  right: -10px;
+  border-bottom-width: 1px;
+  border-right-width: 1px;
+}
+
 .name:hover {
   opacity: 0.6;
 }
