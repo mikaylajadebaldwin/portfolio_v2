@@ -251,6 +251,7 @@ export default function Home() {
                   onClick={() => goTo(i % projects.length)}
                   tabIndex={copy === 1 ? undefined : -1}
                 >
+                  <span className={styles.listNumber}>{String((i % projects.length) + 1).padStart(2, "0")}</span>
                   {project.title}
                 </button>
               </li>
@@ -331,10 +332,9 @@ export default function Home() {
           </a>
         </div>
 
-        {/* Bottom row: location, and the big project number in the corner */}
+        {/* Bottom row: location */}
         <div className={styles.bottomRow}>
           <p className={styles.smallPrint}>Copenhagen, Denmark</p>
-          <span className={styles.number}>{String(active + 1).padStart(2, "0")}</span>
         </div>
       </div>
     </main>

@@ -66,6 +66,19 @@
   color: #737373;
 }
 
+/* Project number to the left of each name, in bold */
+.listName {
+  display: flex;
+  align-items: baseline;
+}
+
+.listNumber {
+  flex-shrink: 0;
+  width: 3.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
 .listActive .listName {
   color: #000000;
 }
