@@ -24,7 +24,7 @@
 
 .name {
   align-self: start;
-  font-size: 2rem;
+  font-size: 1.75rem;
   line-height: 1;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -33,7 +33,7 @@
 /* Project list: shows three names at a time, the selected one in the middle.
    The names move with the images as you scroll (set in page.tsx). */
 .listWindow {
-  --row: 46px; /* height of one name */
+  --row: 58px; /* height of one name */
   height: calc(var(--row) * 3);
   overflow: hidden;
 }
@@ -52,8 +52,8 @@
 
 .listName {
   text-align: left;
-  font-size: 1.75rem;
-  line-height: 2.3rem;
+  font-size: 2.25rem;
+  line-height: 2.9rem;
   color: #c4c4c4;
   cursor: pointer;
 }

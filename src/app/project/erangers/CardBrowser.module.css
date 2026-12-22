@@ -1,29 +1,30 @@
-/* eRangers card browser: category tabs, then a grid of that category's cards */
+/* eRangers card browser: category tabs, then the cards fanned out like a hand */
 .browser {
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 24px;
   width: 100%;
 }
 
-/* Tabs: plain text, the chosen one black and underlined */
+/* Tabs: small plain text on one line, the chosen one black and underlined */
 .tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 24px;
-  padding-bottom: 14px;
+  gap: 8px 18px;
+  padding-bottom: 12px;
   border-bottom: 1px solid #e5e5e5;
 }
 
 .tab {
   display: inline-flex;
   align-items: baseline;
-  gap: 6px;
-  font-size: 0.9375rem;
+  gap: 4px;
+  font-size: 0.8125rem;
   color: #8a8a8a;
   cursor: pointer;
   padding-bottom: 2px;
   border-bottom: 1px solid transparent;
+  white-space: nowrap;
   transition: color 0.2s ease;
 }
 
@@ -39,50 +40,80 @@
 
 /* Small number showing how many cards are in the category */
 .count {
-  font-size: 0.6875rem;
+  font-size: 0.625rem;
   font-weight: 400;
   color: #a3a3a3;
 }
 
-/* Cards: five across, all visible at once */
-.grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 16px;
-  animation: fadeIn 0.35s ease;
+/* ---------- The hand ---------- */
+.hand {
+  position: relative;
+  width: 100%;
+}
+
+/* Each card is turned around a shared point below the hand (set in the component) */
+.slot {
+  position: absolute;
+  animation: dealIn 0.4s ease both;
 }
 
 .card {
-  width: 100%;
-  height: auto;
   display: block;
-  border-radius: 8px;
-  transition: transform 0.25s ease;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: -3px 3px 12px rgba(0, 0, 0, 0.14);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
-.card:hover {
-  transform: translateY(-4px);
+/* Hovered card slides up out of the hand and comes to the front */
+.slot:hover {
+  z-index: 100 !important;
 }
 
-@keyframes fadeIn {
+.slot:hover .card {
+  transform: translateY(var(--lift));
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
+}
+
+@keyframes dealIn {
   from {
     opacity: 0;
-    transform: translateY(6px);
   }
   to {
     opacity: 1;
-    transform: none;
   }
 }
 
-/* Smaller screens: three across, then two */
-@media (max-width: 900px) {
-  .grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+/* White name box that follows the pointer (same look as the homepage "View project" box) */
+.cursorLabel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 200;
+  transform: translate(calc(var(--x, 0px) + 16px), calc(var(--y, 0px) + 16px));
+  padding: 8px 12px;
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
 }
-@media (max-width: 500px) {
-  .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+.cursorLabelShow {
+  opacity: 1;
+}
+
+/* Phones: no pointer, so no name box */
+@media (hover: none) {
+  .cursorLabel {
+    display: none;
   }
 }
