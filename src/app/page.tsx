@@ -262,7 +262,7 @@ export default function Home() {
           </nav>
 
           <div className={styles.intro} id="about">
-            <h2 className={styles.role}>Digital &amp; Graphic Designer</h2>
+            <h2 className={styles.role}>Graphic &amp; Digital Designer</h2>
             <p className={styles.introText}>
               Hey, I&apos;m Mikayla, a New Zealand born creative based in Copenhagen, with a focus on typography, UX
               &amp; UI design, and a passion for thoughtful visual communication and attention to detail.
