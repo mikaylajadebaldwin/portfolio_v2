@@ -35,11 +35,11 @@
 .listWindow {
   --row: 58px; /* height of one name */
   /* the selected name in the middle, one name either side, and half of the next ones */
-  height: calc(var(--row) * 4);
+  height: calc(var(--row) * 4.6);
   overflow: hidden;
   /* the names above and below the selected one fade out towards the top and bottom */
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 40%, #000 60%, transparent);
-  mask-image: linear-gradient(to bottom, transparent, #000 40%, #000 60%, transparent);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 38%, #000 62%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 38%, #000 62%, transparent);
 }
 
 .list {
