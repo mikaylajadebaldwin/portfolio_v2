@@ -19,7 +19,7 @@ export default function AgainPage() {
                 <div className={styles.box2}>
                   <div className={styles.text}>
                     <div>
-                      <p>Graphic &amp; Web Designer</p>
+                      <p>a:gain ApS</p>
                     </div>
                   </div>
                 </div>
@@ -34,7 +34,7 @@ export default function AgainPage() {
                     <div className={styles.box4}>
                       <div className={styles.text3}>
                         <div>
-                          <p>a:gain ApS</p>
+                          <p>Graphic &amp; Web Designer</p>
                         </div>
                       </div>
                     </div>
@@ -55,7 +55,7 @@ export default function AgainPage() {
                     <div className={styles.box7}>
                       <div className={styles.text6}>
                         <div>
-                          <p><a href="www.again.dk" rel="noopener noreferrer">again.dk</a></p>
+                          <p><a href="https://www.again.dk/" rel="noopener noreferrer" target="_blank">again.dk</a></p>
                         </div>
                       </div>
                     </div>
