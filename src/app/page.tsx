@@ -58,7 +58,7 @@ const projects = [
     subtitle: "Final Bachelors Project",
     categories: "Illustration / Game Design",
     link: "/project/erangers",
-    image: "/images/home/erangers.jpg",
+    image: "/images/erangers/93.jpg", // the packaged game box
     focus: "center",
   },
 ];
