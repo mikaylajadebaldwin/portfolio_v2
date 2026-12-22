@@ -18,7 +18,7 @@ const projects = [
     categories: "Visual Identity / Web Design",
     link: "/project/again",
     image: "/images/home/again.jpg",
-    focus: "center",
+    focus: "left center",
   },
   {
     title: "eRangers",
