@@ -48,7 +48,7 @@ const project: Project = {
         "Brochures, flyers, business cards and conference booths, so the brand looked the same in print and in person as it did online.",
       ],
       tags: ["Print", "Event material"],
-      rows: [["13.jpg", "14.jpg"]],
+      rows: [["events-materials.jpg"], ["events-booth.jpg"], ["events-box.jpg", "events-brochure.jpg", "events-rack.jpg"]],
     },
   ],
 };
