@@ -31,18 +31,16 @@
 }
 
 /* Project list: shows three names at a time, the selected one in the middle.
-   The names move with the images as you scroll (set in page.tsx). */
+   When a new project is selected the names jump up or down one place (set in page.tsx). */
 .listWindow {
-  --row: 32px; /* height of one name */
+  --row: 38px; /* height of one name */
   height: calc(var(--row) * 3);
   overflow: hidden;
-  margin-right: -30px; /* a little extra room on the right for the subtitle */
 }
 
 .list {
   display: flex;
   flex-direction: column;
-  will-change: transform;
 }
 
 .list li {
@@ -54,40 +52,18 @@
 
 .listName {
   text-align: left;
-  font-size: 1.125rem;
-  line-height: 1.6rem;
+  font-size: 1.375rem;
+  line-height: 1.9rem;
   color: #c4c4c4;
   cursor: pointer;
-  transition: color 0.3s ease;
 }
 
 .listName:hover {
   color: #737373;
 }
 
-/* The subtitle sits to the right of the names without moving them */
-.listSubtitle {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  display: flex;
-  align-items: center;
-  left: 62%;
-  right: 0;
-  pointer-events: none;
-  font-size: 1.125rem;
-  line-height: 1.6rem;
-  color: #000000;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
 .listActive .listName {
   color: #000000;
-}
-
-.listActive .listSubtitle {
-  opacity: 1;
 }
 
 .smallPrint {
@@ -147,6 +123,10 @@
   gap: 6px;
   font-size: 1.125rem;
   line-height: 1.6rem;
+}
+
+.categories {
+  color: #737373;
 }
 
 .viewProject {

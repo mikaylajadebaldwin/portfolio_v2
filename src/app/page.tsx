@@ -7,7 +7,7 @@ const EMAIL = "mikaylajadebaldwin@gmail.com";
 const CV = "/Mikayla_Baldwin_CV_261222.pdf";
 
 // The projects. To add a project, copy one { ... } block and change it.
-// subtitle: shown next to the name in the list on the left
+// subtitle: shown on the right when the project is selected
 // categories: shown on the right when the project is in the middle of the screen
 // focus: which part of the image to show when it is cropped, e.g. "center", "top", "center 30%"
 const projects = [
@@ -65,7 +65,6 @@ export default function Home() {
   const active = activeImage % projects.length;
   const scroller = useRef<HTMLDivElement>(null);
   const items = useRef<(HTMLAnchorElement | null)[]>([]);
-  const list = useRef<HTMLOListElement>(null);
 
   useEffect(() => {
     const column = scroller.current;
@@ -103,15 +102,6 @@ export default function Home() {
       });
       setActiveImage(best);
 
-      // Move the list of names along with the images, so the selected name stays in the middle
-      const first = items.current[0];
-      const next = items.current[1];
-      if (first && next && list.current) {
-        const step = next.offsetTop - first.offsetTop;
-        const r = first.getBoundingClientRect();
-        const position = (middle - (r.top + r.height / 2)) / step;
-        list.current.style.transform = `translateY(calc((1 - ${position}) * var(--row)))`;
-      }
     }
 
     // When you get near either end, jump back by one full loop (you can't see the jump)
@@ -197,9 +187,13 @@ export default function Home() {
           </a>
         </h1>
 
-        {/* The names loop like the images, and scroll with them */}
+        {/* The names loop like the images; the selected one is always in the middle */}
         <div className={styles.listWindow}>
-          <ol className={styles.list} ref={list}>
+          <ol
+            className={styles.list}
+            // Jump so the selected name sits in the middle row
+            style={{ transform: `translateY(calc(${1 - activeImage} * var(--row)))` }}
+          >
             {looped.map(({ project, copy }, i) => (
               <li key={`${copy}-${project.link}`} className={i === activeImage ? styles.listActive : undefined}>
                 <button
@@ -210,7 +204,6 @@ export default function Home() {
                 >
                   {project.title}
                 </button>
-                <span className={styles.listSubtitle}>{project.subtitle}</span>
               </li>
             ))}
           </ol>
@@ -273,7 +266,8 @@ export default function Home() {
 
         <div className={styles.current}>
           <a href={current.link} className={styles.currentInfo}>
-            <span>{current.categories}</span>
+            <span>{current.subtitle}</span>
+            <span className={styles.categories}>{current.categories}</span>
             <span className={styles.viewProject}>View project →</span>
           </a>
           <span className={styles.number}>{String(active + 1).padStart(2, "0")}</span>
