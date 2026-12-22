@@ -1,0 +1,88 @@
+/* eRangers card browser: category tabs, then a grid of that category's cards */
+.browser {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 100%;
+}
+
+/* Tabs: plain text, the chosen one black and underlined */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 0.9375rem;
+  color: #8a8a8a;
+  cursor: pointer;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease;
+}
+
+.tab:hover {
+  color: #000000;
+}
+
+.tabActive {
+  color: #000000;
+  font-weight: 600;
+  border-bottom-color: #000000;
+}
+
+/* Small number showing how many cards are in the category */
+.count {
+  font-size: 0.6875rem;
+  font-weight: 400;
+  color: #a3a3a3;
+}
+
+/* Cards: five across, all visible at once */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  animation: fadeIn 0.35s ease;
+}
+
+.card {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Smaller screens: three across, then two */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
