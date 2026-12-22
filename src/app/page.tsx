@@ -220,11 +220,11 @@ export default function Home() {
       <div className={styles.right}>
         <div>
           <nav className={styles.links}>
-            <a href={`mailto:${EMAIL}`}>Contact</a>
+            <a href={`mailto:${EMAIL}`}>/ Contact</a>
             {/* No About page yet, so this points to the intro text below */}
-            <a href="#about">About</a>
+            <a href="#about">/ About</a>
             <a href={CV} target="_blank" rel="noopener noreferrer">
-              View my CV
+              / View my CV
             </a>
           </nav>
 
