@@ -4410,3 +4410,20 @@
   line-height: 2.6rem;
   font-weight: 400;
 }
+
+/* Section headings: a "/" instead of the black square, same size as the homepage subtitle */
+.box9, .box62, .box72, .box80 {
+  width: auto;
+  height: auto;
+  background-color: transparent;
+  font-size: 1.125rem;
+  line-height: 1.6rem;
+  font-weight: 600;
+}
+.box9::before, .box62::before, .box72::before, .box80::before {
+  content: "/";
+}
+.text7, .text39, .text44, .text49 {
+  font-size: 1.125rem;
+  line-height: 1.6rem;
+}

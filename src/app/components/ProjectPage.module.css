@@ -99,16 +99,14 @@
   display: flex;
   align-items: center;
   gap: 16px;
-  font-size: 1rem;
+  font-size: 1.125rem;
+  line-height: 1.6rem;
   font-weight: 600;
 }
 
-/* Small black square in front of each section heading */
+/* A "/" in front of each section heading */
 .sectionHeading::before {
-  content: "";
-  width: 9px;
-  height: 9px;
-  background-color: #000000;
+  content: "/";
 }
 
 .sectionBody {

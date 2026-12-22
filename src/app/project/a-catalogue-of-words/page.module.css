@@ -2437,3 +2437,20 @@ a.image:hover {
   line-height: 2.6rem;
   font-weight: 400;
 }
+
+/* Section headings: a "/" instead of the black square, same size as the homepage subtitle */
+.box16, .box24, .box30, .box36 {
+  width: auto;
+  height: auto;
+  background-color: transparent;
+  font-size: 1.125rem;
+  line-height: 1.6rem;
+  font-weight: 600;
+}
+.box16::before, .box24::before, .box30::before, .box36::before {
+  content: "/";
+}
+.text15, .text20, .text25, .text30 {
+  font-size: 1.125rem;
+  line-height: 1.6rem;
+}
