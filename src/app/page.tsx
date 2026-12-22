@@ -58,7 +58,7 @@ const projects = [
     categories: "Brand Identity / Photography / Social Media",
     link: "/project/kayla-jewellery",
     image: "/images/home/jewellery.jpg",
-    focus: "center 30%",
+    focus: "center",
   },
 ];
 

@@ -39,9 +39,9 @@ const project: Project = {
       ],
       tags: ["Photography", "Art direction"],
       rows: [
-        ["photo-glasses-portrait.jpg"],
+        ["photo-pearl-worn.jpg"],
         ["photo-glasses-flatlay.jpg", "photo-glasses-orange.jpg"],
-        ["photo-necklace-worn.jpg", "photo-glasses-worn.jpg", "photo-glasses-coat.jpg"],
+        ["photo-glasses-portrait.jpg", "photo-glasses-worn.jpg", "photo-necklace-worn.jpg"],
       ],
     },
     {
