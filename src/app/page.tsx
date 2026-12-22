@@ -17,8 +17,8 @@ const projects = [
     subtitle: "In-house Graphic Designer",
     categories: "Visual Identity / Web Design",
     link: "/project/again",
-    image: "/images/home/again.jpg",
-    focus: "left center",
+    image: "/images/home/again-pattern.svg",
+    focus: "center 85%",
   },
   {
     title: "eRangers",
