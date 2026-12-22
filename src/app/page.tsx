@@ -5,24 +5,28 @@ import styles from "./page.module.css";
 const tags = ["a:gain ApS", "Copenhagen, Denmark", "Jan 2024 - Present", "Full-time Graphic Designer"];
 
 // The projects on the right. To add a project, copy one { ... } block and change it.
+// focus: which part of the image to show when it is cropped, e.g. "center", "top", "bottom", "center 30%".
 const projects = [
   {
     title: "a:gain ApS",
     subtitle: "Digital & Graphic Designer",
     link: "/project/again",
     image: "/images/home/again.jpg",
+    focus: "center",
   },
   {
     title: "eRangers",
     subtitle: "Final Bachelors Project",
     link: "/project/erangers",
     image: "/images/home/erangers.jpg",
+    focus: "center",
   },
   {
     title: "A Catalogue of Words",
     subtitle: "ISTD Editorial Project",
     link: "/project/a-catalogue-of-words",
     image: "/images/home/catalogue.jpg",
+    focus: "center",
   },
 ];
 
@@ -50,15 +54,14 @@ export default function Home() {
       <div className={styles.projects}>
         {projects.map((project) => (
           <a key={project.link} href={project.link} className={styles.card}>
+            <img src={project.image} alt={project.title} style={{ objectPosition: project.focus }} />
+            {/* Title and subtitle sit on top of the image */}
             <div className={styles.cardHeader}>
               <span className={styles.cardTitle}>
                 <span className={styles.square} />
                 {project.title}
               </span>
               <span className={styles.cardSubtitle}>{project.subtitle}</span>
-            </div>
-            <div className={styles.cardImage}>
-              <img src={project.image} alt={project.title} />
             </div>
           </a>
         ))}
