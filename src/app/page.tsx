@@ -65,6 +65,7 @@ export default function Home() {
   const active = activeImage % projects.length;
   const scroller = useRef<HTMLDivElement>(null);
   const items = useRef<(HTMLAnchorElement | null)[]>([]);
+  const list = useRef<HTMLOListElement>(null);
 
   useEffect(() => {
     const column = scroller.current;
@@ -102,6 +103,15 @@ export default function Home() {
       });
       setActiveImage(best);
 
+      // Move the list of names along with the images, so the selected name stays in the middle
+      const first = items.current[0];
+      const next = items.current[1];
+      if (first && next && list.current) {
+        const step = next.offsetTop - first.offsetTop;
+        const r = first.getBoundingClientRect();
+        const position = (middle - (r.top + r.height / 2)) / step;
+        list.current.style.transform = `translateY(calc((1 - ${position}) * var(--row)))`;
+      }
     }
 
     // When you get near either end, jump back by one full loop (you can't see the jump)
@@ -187,13 +197,9 @@ export default function Home() {
           </a>
         </h1>
 
-        {/* The names loop like the images; the selected one is always in the middle */}
+        {/* The names loop like the images, and scroll with them */}
         <div className={styles.listWindow}>
-          <ol
-            className={styles.list}
-            // Jump so the selected name sits in the middle row
-            style={{ transform: `translateY(calc(${1 - activeImage} * var(--row)))` }}
-          >
+          <ol className={styles.list} ref={list}>
             {looped.map(({ project, copy }, i) => (
               <li key={`${copy}-${project.link}`} className={i === activeImage ? styles.listActive : undefined}>
                 <button

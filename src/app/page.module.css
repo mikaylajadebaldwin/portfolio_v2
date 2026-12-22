@@ -31,7 +31,7 @@
 }
 
 /* Project list: shows three names at a time, the selected one in the middle.
-   When a new project is selected the names jump up or down one place (set in page.tsx). */
+   The names move with the images as you scroll (set in page.tsx). */
 .listWindow {
   --row: 38px; /* height of one name */
   height: calc(var(--row) * 3);
