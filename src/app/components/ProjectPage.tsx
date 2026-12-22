@@ -1,0 +1,85 @@
+/* eslint-disable @next/next/no-img-element */
+import styles from "./ProjectPage.module.css";
+
+// Shared layout for project pages: a header, then sections with text on the left and images on the right.
+// Each project page (e.g. project/wilderlab/page.tsx) just fills in the details below.
+
+export type ProjectSection = {
+  heading: string;
+  text?: string[];
+  tags?: string[];
+  // Each row is a list of image file names. 1 image = full width, 2 = side by side, 3 = three across.
+  rows: string[][];
+};
+
+export type Project = {
+  title: string;
+  description: string;
+  tags: string[]; // the first tag is shown bold, in the accent colour
+  accent?: string; // project colour, e.g. "#1d5a8c"
+  folder: string; // where the images are, e.g. "/images/wilderlab"
+  headerImage: string;
+  headerCaption?: string;
+  sections: ProjectSection[];
+};
+
+export function ProjectPage({ project }: { project: Project }) {
+  const src = (file: string) => `${project.folder}/${file}`;
+
+  return (
+    <main className={styles.page} style={{ "--accent": project.accent } as React.CSSProperties}>
+      {/* ---------- Header ---------- */}
+      <header className={styles.header}>
+        <div className={styles.headerLeft}>
+          <img className={styles.headerImage} src={src(project.headerImage)} alt="" />
+          {project.headerCaption && <p className={styles.headerCaption}>{project.headerCaption}</p>}
+        </div>
+        <div className={styles.headerRight}>
+          <h1 className={styles.title}>{project.title}</h1>
+          <p className={styles.description}>{project.description}</p>
+          <div className={styles.tags}>
+            {project.tags.map((tag, i) => (
+              <span key={tag} className={i === 0 ? styles.tagHighlight : undefined}>
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+      </header>
+
+      {/* ---------- Sections ---------- */}
+      {project.sections.map((section) => (
+        <section key={section.heading} className={styles.section}>
+          <div className={styles.sectionText}>
+            <h2 className={styles.sectionHeading}>{section.heading}</h2>
+            {section.text?.map((t) => (
+              <p key={t} className={styles.sectionBody}>
+                {t}
+              </p>
+            ))}
+            {section.tags && (
+              <div className={styles.tags}>
+                {section.tags.map((tag) => (
+                  <span key={tag}>{tag}</span>
+                ))}
+              </div>
+            )}
+          </div>
+
+          <div className={styles.images}>
+            {section.rows.map((row) => (
+              <div
+                key={row.join("-")}
+                className={row.length === 1 ? styles.rowOne : row.length === 2 ? styles.rowTwo : styles.rowThree}
+              >
+                {row.map((file) => (
+                  <img key={file} src={src(file)} alt="" loading="lazy" />
+                ))}
+              </div>
+            ))}
+          </div>
+        </section>
+      ))}
+    </main>
+  );
+}

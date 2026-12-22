@@ -1,4 +1,4 @@
-/* Twenty Typefaces project page.
+/* Shared layout for the newer project pages (Twenty Typefaces, Wilderlab).
    Same layout as the other project pages: left column 1/3 (text), right column 2/3 (images). */
 .page {
   padding: 40px 40px 120px;
@@ -25,6 +25,20 @@
 .headerImage {
   width: 120px;
   height: auto;
+}
+
+.headerCaption {
+  max-width: 180px;
+  margin-top: 12px;
+  font-size: 0.75rem;
+  line-height: 1.1rem;
+  color: #8a8a8a;
+  text-align: right;
+}
+
+.headerLeft {
+  flex-direction: column;
+  align-items: flex-end;
 }
 
 .headerRight {
@@ -58,9 +72,10 @@
   color: #737373;
 }
 
+/* First tag: bold, in the project's colour (set with "accent" in the page file) */
 .tagHighlight {
   font-weight: 600;
-  color: #000000;
+  color: var(--accent, #000000);
 }
 
 /* ---------- Sections ---------- */
@@ -107,13 +122,18 @@
 }
 
 .rowOne,
-.rowTwo {
+.rowTwo,
+.rowThree {
   display: grid;
   gap: 20px;
 }
 
 .rowTwo {
   grid-template-columns: 1fr 1fr;
+}
+
+.rowThree {
+  grid-template-columns: 1fr 1fr 1fr;
 }
 
 .images img {
@@ -146,7 +166,14 @@
   .sectionText {
     position: static;
   }
-  .rowTwo {
+  .rowTwo,
+  .rowThree {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .headerLeft {
+    align-items: flex-start;
+  }
+  .headerCaption {
+    text-align: left;
   }
 }

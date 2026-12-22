@@ -44,6 +44,14 @@ const projects = [
     image: "/images/home/twenty-typefaces.jpg",
     focus: "center",
   },
+  {
+    title: "Wilderlab",
+    subtitle: "Junior Designer",
+    categories: "Packaging / Brand Identity / Infographics",
+    link: "/project/wilderlab",
+    image: "/images/home/wilderlab.jpg",
+    focus: "center",
+  },
 ];
 
 // Moves the "View project" box to where the mouse is over an image
