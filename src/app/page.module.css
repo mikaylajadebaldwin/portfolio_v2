@@ -94,7 +94,7 @@
   flex-grow: 0;
   flex-direction: row;
   flex-wrap: wrap;
-  column-gap: 0.625rem;
+  column-gap: 1.5rem;
   row-gap: 0.625rem;
 }
 
@@ -110,17 +110,18 @@
   flex-direction: column;
   align-self: flex-start;
   overflow: hidden;
-  border-radius: 100px;
-  border-width: 1px;
-  padding: 0.25rem 1rem;
-  background-color: #fff;
-  font-size: 0.875rem;
-  line-height: 1.25rem;
+  /* Plain text labels (not buttons) */
+  color: #737373;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
+/* The highlighted first tag */
 .tagDark {
-  background-color: #000000;
-  color: #ffffff;
+  color: #000000;
+  font-weight: 600;
 }
 
 /* ---------- Project cards ---------- */
