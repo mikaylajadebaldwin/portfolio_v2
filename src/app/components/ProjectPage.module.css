@@ -74,7 +74,7 @@
 
 /* First tag: bold, in the project's colour (set with "accent" in the page file) */
 .tagHighlight {
-  font-weight: 600;
+  font-weight: 700;
   color: var(--accent, #000000);
 }
 
