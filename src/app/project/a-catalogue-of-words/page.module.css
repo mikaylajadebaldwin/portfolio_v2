@@ -2494,3 +2494,9 @@ a.image:hover {
   letter-spacing: inherit;
   text-transform: none;
 }
+/* First item: black and medium weight on every project */
+.box3 > div:first-child,
+.box3 > div:first-child * {
+  color: #000000;
+  font-weight: 500;
+}
