@@ -44,9 +44,9 @@ export default function AboutPage() {
       {/* Right: text */}
       <div className={styles.text}>
         <section className={styles.intro}>
-          <h1 className={styles.title}>Graphic Designer</h1>
+          <h1 className={styles.title}>Hello, I&apos;m Mikayla</h1>
           <p>
-            Hello, I&apos;m Mikayla, a graphic designer from New Zealand, based in Copenhagen. For 5+ years I&apos;ve
+            I&apos;m a graphic designer from New Zealand, based in Copenhagen. For 5+ years I&apos;ve
             made brand and marketing content for social media, websites and presentations, taking each project from
             brief to final files. I have experience in photography and simple motion and video editing, and I&apos;m a
             real geek for typography with a strong eye for detail.
