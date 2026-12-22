@@ -29,32 +29,7 @@
 .name {
   font-size: 1.5rem;
   line-height: 1;
-  font-weight: 400;
-}
-
-/* Two corners of a box around the name, like a little stamp (top left and bottom right) */
-.name {
-  position: relative;
-}
-.name::before,
-.name::after {
-  content: "";
-  position: absolute;
-  width: 13px;
-  height: 13px;
-  border: 0 solid currentColor;
-}
-.name::before {
-  top: -7px;
-  left: -9px;
-  border-top-width: 1px;
-  border-left-width: 1px;
-}
-.name::after {
-  bottom: -7px;
-  right: -9px;
-  border-bottom-width: 1px;
-  border-right-width: 1px;
+  font-weight: 500;
 }
 
 .name:hover {

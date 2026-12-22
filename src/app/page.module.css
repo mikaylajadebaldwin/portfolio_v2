@@ -26,33 +26,7 @@
   align-self: start;
   font-size: 1.5rem;
   line-height: 1;
-  font-weight: 400;
-}
-
-/* Two corners of a box around the name, like a little stamp (same as the navbar) */
-.name a {
-  position: relative;
-  display: inline-block;
-}
-.name a::before,
-.name a::after {
-  content: "";
-  position: absolute;
-  width: 13px;
-  height: 13px;
-  border: 0 solid currentColor;
-}
-.name a::before {
-  top: -7px;
-  left: -9px;
-  border-top-width: 1px;
-  border-left-width: 1px;
-}
-.name a::after {
-  bottom: -7px;
-  right: -9px;
-  border-bottom-width: 1px;
-  border-right-width: 1px;
+  font-weight: 500;
 }
 
 /* Project list: shows three names at a time, the selected one in the middle.
