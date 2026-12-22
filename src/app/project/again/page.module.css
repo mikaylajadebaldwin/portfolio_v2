@@ -3430,7 +3430,8 @@
   background-color: transparent;
   font-size: 1.125rem;
   line-height: 1.6rem;
-  font-weight: 600;
+  font-weight: 400;
+  margin-right: calc(0.3em - 20px); /* "/" sits close to the text, like the homepage menu */
 }
 .box9::before, .box58::before, .box127::before, .box136::before {
   content: "/";
@@ -3438,4 +3439,5 @@
 .text7, .text58, .text125, .text130 {
   font-size: 1.125rem;
   line-height: 1.6rem;
+  font-weight: 400;
 }

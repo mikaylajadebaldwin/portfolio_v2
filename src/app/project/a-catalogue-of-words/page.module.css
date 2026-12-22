@@ -2445,7 +2445,8 @@ a.image:hover {
   background-color: transparent;
   font-size: 1.125rem;
   line-height: 1.6rem;
-  font-weight: 600;
+  font-weight: 400;
+  margin-right: calc(0.3em - 20px); /* "/" sits close to the text, like the homepage menu */
 }
 .box16::before, .box24::before, .box30::before, .box36::before {
   content: "/";
@@ -2453,4 +2454,5 @@ a.image:hover {
 .text15, .text20, .text25, .text30 {
   font-size: 1.125rem;
   line-height: 1.6rem;
+  font-weight: 400;
 }
