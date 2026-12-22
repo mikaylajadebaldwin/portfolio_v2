@@ -147,6 +147,11 @@
   line-height: 1.6rem;
 }
 
+/* Selected project's heading (e.g. "ISTD Editorial Project"): semi bold */
+.currentInfo > span:first-child {
+  font-weight: 600;
+}
+
 .currentInfo:hover {
   opacity: 0.6;
 }
