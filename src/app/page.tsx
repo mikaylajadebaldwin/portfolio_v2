@@ -13,7 +13,7 @@ const projects = [
     subtitle: "Digital & Graphic Designer",
     link: "/project/again",
     image: "/images/home/again-pattern.svg",
-    focus: "25% center",
+    focus: "center 85%",
   },
   {
     title: "eRangers",

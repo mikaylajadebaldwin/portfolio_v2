@@ -1,8 +1,13 @@
+"use client";
+import { usePathname } from "next/navigation";
 import styles from "./Navbar.module.css";
 
 export function Navbar() {
+  // The homepage is split into two equal halves; other pages use thirds
+  const isHome = usePathname() === "/";
+
   return (
-    <nav className={styles.nav}>
+    <nav className={`${styles.nav} ${isHome ? styles.halves : ""}`}>
       {/* Name and CV link sit in the left column, lined up with the page content */}
       <div className={styles.inner}>
         {/* Always goes to the home page */}

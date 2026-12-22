@@ -1,12 +1,13 @@
 .card {
   position: relative;
   display: block;
+  height: 100%;
   overflow: hidden; /* keeps the label inside the image */
 }
 
-/* Image: square */
+/* Image fills its tile on the homepage grid */
 .image {
-  aspect-ratio: 1 / 1;
+  height: 100%;
   overflow: hidden;
   background-color: #f2f2f2;
 }
@@ -83,3 +84,14 @@
   }
 }
 
+
+/* Narrow screens: one column, images a little wider than tall (4:3) */
+@media (max-width: 900px) {
+  .card {
+    height: auto;
+  }
+  .image {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+}
