@@ -4371,9 +4371,9 @@
   font-size: inherit;
   line-height: inherit;
 }
-/* The highlighted first tag: brand colour text */
+/* The highlighted first tag: bold black text */
 .box4 {
-  color: #3DBFB7;
+  color: #000000;
   font-weight: 600;
 }
 
