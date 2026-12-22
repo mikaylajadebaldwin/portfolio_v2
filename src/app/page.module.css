@@ -11,42 +11,6 @@
   background-color: #ffffff;
 }
 
-/* ---------- Corner marks ---------- */
-.corner {
-  position: absolute;
-  width: 18px;
-  height: 18px;
-  border-color: #000000;
-  border-style: solid;
-  border-width: 0;
-  pointer-events: none;
-  z-index: 2;
-}
-.topLeft {
-  top: 28px;
-  left: 28px;
-  border-top-width: 1.5px;
-  border-left-width: 1.5px;
-}
-.topRight {
-  top: 28px;
-  right: 28px;
-  border-top-width: 1.5px;
-  border-right-width: 1.5px;
-}
-.bottomLeft {
-  bottom: 28px;
-  left: 28px;
-  border-bottom-width: 1.5px;
-  border-left-width: 1.5px;
-}
-.bottomRight {
-  bottom: 28px;
-  right: 28px;
-  border-bottom-width: 1.5px;
-  border-right-width: 1.5px;
-}
-
 /* ---------- Left and right columns ----------
    Three rows: top, middle, bottom. The middle rows of both columns
    line up in the vertical centre of the screen. */
@@ -201,8 +165,8 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  /* space above and below so the first and last image can reach the middle */
-  padding: 30vh 0;
+  /* the images repeat, so the column loops forever */
+  padding: 0;
 }
 
 .center::-webkit-scrollbar {
@@ -270,7 +234,6 @@
     gap: 40px;
     padding: 24px 20px 40px;
   }
-  .corner,
   .list,
   .current,
   .cursorLabel {
@@ -302,6 +265,10 @@
   }
   .image {
     height: auto;
+  }
+  /* phones: no loop, show each project once */
+  .repeat {
+    display: none;
   }
   .image img {
     aspect-ratio: 4 / 3;

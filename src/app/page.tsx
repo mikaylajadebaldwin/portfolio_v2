@@ -44,15 +44,35 @@ function followMouse(e: React.MouseEvent<HTMLElement>) {
   e.currentTarget.style.setProperty("--y", `${e.clientY - box.top}px`);
 }
 
+// The image column repeats the projects this many times so it can loop forever
+const COPIES = 5;
+const looped = Array.from({ length: COPIES }, (_, copy) => projects.map((project) => ({ project, copy }))).flat();
+
 export default function Home() {
-  // Which project is in the middle of the screen
-  const [active, setActive] = useState(0);
+  // Which image is in the middle of the screen (counts every copy in the loop)
+  const [activeImage, setActiveImage] = useState(projects.length + 1);
+  const active = activeImage % projects.length;
   const scroller = useRef<HTMLDivElement>(null);
   const items = useRef<(HTMLAnchorElement | null)[]>([]);
 
   useEffect(() => {
     const column = scroller.current;
     if (!column) return;
+
+    // Distance from one a:gain image to the next one in the loop
+    function loopHeight() {
+      const first = items.current[0];
+      const next = items.current[projects.length];
+      return first && next ? next.offsetTop - first.offsetTop : 0;
+    }
+
+    // Start with a:gain at the top, so eRangers sits in the middle
+    function placeAtStart() {
+      if (!column) return;
+      const startItem = items.current[projects.length];
+      if (!startItem) return;
+      column.scrollTop += startItem.getBoundingClientRect().top - column.getBoundingClientRect().top;
+    }
 
     // Find the image closest to the middle of the screen
     function updateActive() {
@@ -70,7 +90,18 @@ export default function Home() {
           best = i;
         }
       });
-      setActive(best);
+      setActiveImage(best);
+    }
+
+    // When you get near either end, jump back by one full loop (you can't see the jump)
+    function onScroll() {
+      if (!column) return;
+      const h = loopHeight();
+      if (h > 0 && column.scrollHeight > column.clientHeight) {
+        if (column.scrollTop < h) column.scrollTop += h;
+        else if (column.scrollTop > h * (COPIES - 2)) column.scrollTop -= h;
+      }
+      updateActive();
     }
 
     // Scrolling anywhere on the page moves the middle column
@@ -80,31 +111,57 @@ export default function Home() {
       column.scrollBy({ top: e.deltaY });
     }
 
+    // If the window changes size before you scroll, keep the starting frame
+    let touched = false;
+    const markTouched = () => (touched = true);
+    function onResize() {
+      if (!touched) placeAtStart();
+      updateActive();
+    }
+
+    placeAtStart();
     updateActive();
-    column.addEventListener("scroll", updateActive, { passive: true });
-    window.addEventListener("resize", updateActive);
+    column.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onResize);
+    window.addEventListener("wheel", markTouched, { passive: true });
+    window.addEventListener("touchstart", markTouched, { passive: true });
+    window.addEventListener("keydown", markTouched);
     window.addEventListener("wheel", onWheel, { passive: true });
     return () => {
-      column.removeEventListener("scroll", updateActive);
-      window.removeEventListener("resize", updateActive);
+      column.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onResize);
+      window.removeEventListener("wheel", markTouched);
+      window.removeEventListener("touchstart", markTouched);
+      window.removeEventListener("keydown", markTouched);
       window.removeEventListener("wheel", onWheel);
     };
   }, []);
 
-  // Clicking a name in the list scrolls its image to the middle
+  // Clicking a name in the list scrolls the nearest copy of its image to the middle
   function goTo(i: number) {
-    items.current[i]?.scrollIntoView({ behavior: "smooth", block: "center" });
+    const column = scroller.current;
+    column?.dispatchEvent(new Event("touchstart", { bubbles: true }));
+    if (!column) return;
+    const box = column.getBoundingClientRect();
+    const middle = box.top + box.height / 2;
+    let target: HTMLAnchorElement | null = null;
+    let bestDistance = Infinity;
+    items.current.forEach((item, index) => {
+      if (!item || index % projects.length !== i) return;
+      const r = item.getBoundingClientRect();
+      const distance = Math.abs(r.top + r.height / 2 - middle);
+      if (distance < bestDistance) {
+        bestDistance = distance;
+        target = item;
+      }
+    });
+    (target as HTMLAnchorElement | null)?.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
   const current = projects[active];
 
   return (
     <main className={styles.page}>
-      {/* Corner marks */}
-      <span className={`${styles.corner} ${styles.topLeft}`} />
-      <span className={`${styles.corner} ${styles.topRight}`} />
-      <span className={`${styles.corner} ${styles.bottomLeft}`} />
-      <span className={`${styles.corner} ${styles.bottomRight}`} />
 
       {/* ---------- Left: name, project list, footer ---------- */}
       <div className={styles.left}>
@@ -130,14 +187,17 @@ export default function Home() {
 
       {/* ---------- Middle: scrolling column of images ---------- */}
       <div className={styles.center} ref={scroller}>
-        {projects.map((project, i) => (
+        {looped.map(({ project, copy }, i) => (
           <a
-            key={project.link}
+            key={`${copy}-${project.link}`}
             href={project.link}
             ref={(el) => {
               items.current[i] = el;
             }}
-            className={`${styles.image} ${i === active ? styles.imageActive : ""}`}
+            // Repeated copies are hidden from screen readers and on phones
+            aria-hidden={copy > 0 || undefined}
+            tabIndex={copy > 0 ? -1 : undefined}
+            className={`${styles.image} ${i === activeImage ? styles.imageActive : ""} ${copy > 0 ? styles.repeat : ""}`}
             onMouseMove={followMouse}
           >
             <img src={project.image} alt={project.title} style={{ objectPosition: project.focus }} />
