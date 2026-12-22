@@ -138,7 +138,7 @@ export default function Home() {
         const step = next.offsetTop - first.offsetTop;
         const r = first.getBoundingClientRect();
         const position = (middle - (r.top + r.height / 2)) / step;
-        list.current.style.transform = `translateY(calc((1 - ${position}) * var(--row)))`;
+        list.current.style.transform = `translateY(calc((1.5 - ${position}) * var(--row)))`;
       }
     }
 

@@ -34,11 +34,12 @@
    The names move with the images as you scroll (set in page.tsx). */
 .listWindow {
   --row: 58px; /* height of one name */
-  height: calc(var(--row) * 3);
+  /* the selected name in the middle, one name either side, and half of the next ones */
+  height: calc(var(--row) * 4);
   overflow: hidden;
   /* the names above and below the selected one fade out towards the top and bottom */
-  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), #000 40%, #000 60%, rgba(0, 0, 0, 0.1));
-  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), #000 40%, #000 60%, rgba(0, 0, 0, 0.1));
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 40%, #000 60%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 40%, #000 60%, transparent);
 }
 
 .list {
