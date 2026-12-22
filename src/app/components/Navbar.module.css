@@ -25,12 +25,11 @@
   padding: 36px 40px 16px; /* name sits in the same spot as on the home page */
 }
 
-/* Same big name as on the home page */
+/* Name: stacked, regular weight, same size as the project number on the right */
 .name {
-  font-size: 1.5rem;
+  font-size: 2rem;
   line-height: 1;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-weight: 400;
 }
 
 .name:hover {
@@ -43,7 +42,7 @@
   top: 36px;
   right: 40px;
   font-size: 2rem; /* same size as the numbers in the homepage list */
-  line-height: 0.8;
+  line-height: 1;
   font-weight: 400;
   color: #171717;
 }
