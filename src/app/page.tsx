@@ -36,6 +36,14 @@ const projects = [
     image: "/images/home/catalogue-cover.jpg",
     focus: "center",
   },
+  {
+    title: "Twenty Typefaces",
+    subtitle: "University Editorial Project",
+    categories: "Book Design / Typography",
+    link: "/project/twenty-typefaces",
+    image: "/images/home/twenty-typefaces.jpg",
+    focus: "center",
+  },
 ];
 
 // Moves the "View project" box to where the mouse is over an image
