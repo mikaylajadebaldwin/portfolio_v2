@@ -4429,3 +4429,41 @@
   line-height: 1.6rem;
   font-weight: 400;
 }
+
+/* Info row under the description: one line, separated by "/" like the menu.
+   First item keeps its colour; the rest are grey. */
+.box3 {
+  border: 0;
+  padding: 0;
+  gap: 0;
+}
+.box3 > div {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.box3 > div:not(:first-child) {
+  color: #a3a3a3;
+  font-weight: 400;
+}
+.box3 > div:not(:first-child)::before {
+  content: "/";
+  margin: 0 0.4em;
+}
+.box3 > div,
+.box3 > div:not(:first-child) {
+  flex-direction: row;
+}
+.box3 > div * {
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  text-transform: none;
+}

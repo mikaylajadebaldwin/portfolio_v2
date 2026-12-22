@@ -46,7 +46,7 @@ export function ProjectPage({ project }: { project: Project }) {
         <div className={styles.headerRight}>
           <h1 className={styles.title}>{project.title}</h1>
           <p className={styles.description}>{project.description}</p>
-          <div className={styles.tags}>
+          <div className={styles.infoLine}>
             {project.tags.map((tag, i) => (
               <span key={tag} className={i === 0 ? styles.tagHighlight : undefined}>
                 {tag}

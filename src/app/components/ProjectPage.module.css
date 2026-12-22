@@ -74,6 +74,20 @@
   color: #737373;
 }
 
+/* Info row under the description: one line, separated by "/" like the menu */
+.infoLine {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: #a3a3a3;
+}
+
+.infoLine > span:not(:first-child)::before {
+  content: "/";
+  margin: 0 0.4em;
+}
+
 /* First tag: bold, in the project's colour (set with "accent" in the page file) */
 .tagHighlight {
   font-weight: 700;
