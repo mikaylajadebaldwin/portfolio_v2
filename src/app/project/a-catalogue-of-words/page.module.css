@@ -2410,7 +2410,7 @@
 }
 /* The highlighted first tag: brand colour text */
 .box4 {
-  color: #000000;
+  color: #b08a00; /* darker yellow so it reads on white */
   font-weight: 700;
 }
 
