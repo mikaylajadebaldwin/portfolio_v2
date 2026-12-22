@@ -136,7 +136,7 @@
   justify-content: space-between;
   align-items: flex-start;
   gap: 20px;
-  border-top: 1px solid #404040; /* thin line between the intro and the selected project */
+  border-top: 1px solid #737373; /* thin line between the intro and the selected project */
   padding-top: 1rem;
   /* nudge down so the heading itself sits exactly in the middle of the screen,
      level with the selected project name on the left */
