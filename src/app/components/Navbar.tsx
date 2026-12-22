@@ -5,11 +5,11 @@ import styles from "./Navbar.module.css";
 // Project pages in the same order as the homepage list, so each page shows its homepage number.
 // If you reorder the projects on the homepage, reorder this list too.
 const PROJECT_ORDER = [
+  "/project/again",
   "/project/a-catalogue-of-words",
   "/project/twenty-typefaces",
   "/project/wilderlab",
   "/project/kayla-jewellery",
-  "/project/again",
   "/project/erangers",
 ];
 

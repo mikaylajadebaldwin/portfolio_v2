@@ -14,6 +14,14 @@ const LINKEDIN = "https://www.linkedin.com/in/mikaylabaldwin/";
 // focus: which part of the image to show when it is cropped, e.g. "center", "top", "center 30%"
 const projects = [
   {
+    title: "a:gain ApS",
+    subtitle: "Graphic Designer",
+    categories: "Visual Identity / Web Design",
+    link: "/project/again",
+    image: "/images/home/again-pattern.svg",
+    focus: "center 85%",
+  },
+  {
     title: "A Catalogue of Words",
     subtitle: "ISTD Editorial Project",
     categories: "Editorial Design / Typography",
@@ -44,14 +52,6 @@ const projects = [
     link: "/project/kayla-jewellery",
     image: "/images/home/jewellery.jpg",
     focus: "center",
-  },
-  {
-    title: "a:gain ApS",
-    subtitle: "Graphic Designer",
-    categories: "Visual Identity / Web Design",
-    link: "/project/again",
-    image: "/images/home/again-pattern.svg",
-    focus: "center 85%",
   },
   {
     title: "eRangers",
