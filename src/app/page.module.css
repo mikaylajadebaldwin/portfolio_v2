@@ -102,8 +102,8 @@
 }
 .links a::before {
   content: "";
-  width: 7px;
-  height: 7px;
+  width: 9px;
+  height: 9px;
   background-color: currentColor;
 }
 
