@@ -4,10 +4,9 @@
   overflow: hidden; /* keeps the label inside the image */
 }
 
-/* Image: about 40% of the screen tall, so you see two and a half on arrival */
+/* Image: square */
 .image {
-  height: 38vh;
-  min-height: 220px;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   background-color: #f2f2f2;
 }
@@ -84,11 +83,3 @@
   }
 }
 
-/* Narrow screens: images keep a landscape shape */
-@media (max-width: 900px) {
-  .image {
-    height: auto;
-    min-height: 0;
-    aspect-ratio: 3 / 2;
-  }
-}

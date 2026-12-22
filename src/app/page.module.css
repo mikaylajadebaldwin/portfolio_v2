@@ -73,9 +73,11 @@
 
 /* ---------- Right: projects ---------- */
 .projects {
-  display: flex;
-  flex-direction: column;
+  /* two columns of square tiles */
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
+  align-content: start;
   margin-right: -40px; /* run into the page margin, right to the screen edge */
 }
 
@@ -93,5 +95,12 @@
   }
   .projects {
     margin-right: 0;
+  }
+}
+
+/* Phones: one column of squares */
+@media (max-width: 600px) {
+  .projects {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
