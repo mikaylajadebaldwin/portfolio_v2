@@ -135,6 +135,8 @@
   justify-content: space-between;
   align-items: flex-start;
   gap: 20px;
+  border-top: 1px solid #e5e5e5; /* thin line between the intro and the selected project */
+  padding-top: 1rem;
 }
 
 .currentInfo {
