@@ -4403,3 +4403,10 @@
   font-weight: 600;
   color: #000000;
 }
+
+/* Project title: same size and style as the project names on the homepage */
+.text {
+  font-size: 2.25rem;
+  line-height: 2.9rem;
+  font-weight: 400;
+}
