@@ -20,8 +20,31 @@
 .name {
   font-size: 1.5rem;
   line-height: 1;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-weight: 400;
+  position: relative;
+  align-self: flex-start;
+}
+
+/* Two corners of a box around the name, like a little stamp (same as the homepage) */
+.name::before,
+.name::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 0 solid currentColor;
+}
+.name::before {
+  top: -7px;
+  left: -9px;
+  border-top-width: 1px;
+  border-left-width: 1px;
+}
+.name::after {
+  bottom: -7px;
+  right: -9px;
+  border-bottom-width: 1px;
+  border-right-width: 1px;
 }
 
 /* Big bold counter, in the spot where the project number sits */

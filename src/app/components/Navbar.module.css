@@ -25,9 +25,9 @@
   padding: 36px 40px 16px; /* name sits in the same spot as on the home page */
 }
 
-/* Name: stacked, regular weight, same size as the project number on the right */
+/* Name: stacked, regular weight (same style on the homepage) */
 .name {
-  font-size: 2rem;
+  font-size: 1.5rem;
   line-height: 1;
   font-weight: 400;
 }
@@ -40,19 +40,19 @@
 .name::after {
   content: "";
   position: absolute;
-  width: 12px;
-  height: 12px;
+  width: 16px;
+  height: 16px;
   border: 0 solid currentColor;
 }
 .name::before {
-  top: -8px;
-  left: -10px;
+  top: -7px;
+  left: -9px;
   border-top-width: 1px;
   border-left-width: 1px;
 }
 .name::after {
-  bottom: -8px;
-  right: -10px;
+  bottom: -7px;
+  right: -9px;
   border-bottom-width: 1px;
   border-right-width: 1px;
 }
