@@ -48,12 +48,24 @@ function followMouse(e: React.MouseEvent<HTMLElement>) {
 const COPIES = 5;
 const looped = Array.from({ length: COPIES }, (_, copy) => projects.map((project) => ({ project, copy }))).flat();
 
+// The "selected" line: where the middle of the second image sits when the page opens.
+// The image crossing this line is the selected one.
+function selectedLine(column: HTMLElement) {
+  const box = column.getBoundingClientRect();
+  const first = column.children[0] as HTMLElement | undefined;
+  const second = column.children[1] as HTMLElement | undefined;
+  if (!first || !second) return box.top + box.height / 2;
+  const step = second.offsetTop - first.offsetTop;
+  return box.top + step + first.offsetHeight / 2;
+}
+
 export default function Home() {
   // Which image is in the middle of the screen (counts every copy in the loop)
   const [activeImage, setActiveImage] = useState(projects.length + 1);
   const active = activeImage % projects.length;
   const scroller = useRef<HTMLDivElement>(null);
   const items = useRef<(HTMLAnchorElement | null)[]>([]);
+  const list = useRef<HTMLOListElement>(null);
 
   useEffect(() => {
     const column = scroller.current;
@@ -74,11 +86,10 @@ export default function Home() {
       column.scrollTop += startItem.getBoundingClientRect().top - column.getBoundingClientRect().top;
     }
 
-    // Find the image closest to the middle of the screen
+    // Find the image closest to the "selected" line
     function updateActive() {
       if (!column) return;
-      const box = column.getBoundingClientRect();
-      const middle = box.top + box.height / 2;
+      const middle = selectedLine(column);
       let best = 0;
       let bestDistance = Infinity;
       items.current.forEach((item, i) => {
@@ -91,6 +102,16 @@ export default function Home() {
         }
       });
       setActiveImage(best);
+
+      // Move the list of names along with the images, so the selected name stays in the middle
+      const first = items.current[0];
+      const next = items.current[1];
+      if (first && next && list.current) {
+        const step = next.offsetTop - first.offsetTop;
+        const r = first.getBoundingClientRect();
+        const position = (middle - (r.top + r.height / 2)) / step;
+        list.current.style.transform = `translateY(calc((1 - ${position}) * var(--row)))`;
+      }
     }
 
     // When you get near either end, jump back by one full loop (you can't see the jump)
@@ -137,13 +158,12 @@ export default function Home() {
     };
   }, []);
 
-  // Clicking a name in the list scrolls the nearest copy of its image to the middle
+  // Clicking a name in the list scrolls the nearest copy of its image to the selected line
   function goTo(i: number) {
     const column = scroller.current;
     column?.dispatchEvent(new Event("touchstart", { bubbles: true }));
     if (!column) return;
-    const box = column.getBoundingClientRect();
-    const middle = box.top + box.height / 2;
+    const middle = selectedLine(column);
     let target: HTMLAnchorElement | null = null;
     let bestDistance = Infinity;
     items.current.forEach((item, index) => {
@@ -155,7 +175,10 @@ export default function Home() {
         target = item;
       }
     });
-    (target as HTMLAnchorElement | null)?.scrollIntoView({ behavior: "smooth", block: "center" });
+    const found = target as HTMLAnchorElement | null;
+    if (!found) return;
+    const r = found.getBoundingClientRect();
+    column.scrollBy({ top: r.top + r.height / 2 - middle, behavior: "smooth" });
   }
 
   const current = projects[active];
@@ -174,16 +197,24 @@ export default function Home() {
           </a>
         </h1>
 
-        <ol className={styles.list}>
-          {projects.map((project, i) => (
-            <li key={project.link} className={i === active ? styles.listActive : undefined}>
-              <button type="button" className={styles.listName} onClick={() => goTo(i)}>
-                {project.title}
-              </button>
-              <span className={styles.listSubtitle}>{project.subtitle}</span>
-            </li>
-          ))}
-        </ol>
+        {/* The names loop like the images, and scroll with them */}
+        <div className={styles.listWindow}>
+          <ol className={styles.list} ref={list}>
+            {looped.map(({ project, copy }, i) => (
+              <li key={`${copy}-${project.link}`} className={i === activeImage ? styles.listActive : undefined}>
+                <button
+                  type="button"
+                  className={styles.listName}
+                  onClick={() => goTo(i % projects.length)}
+                  tabIndex={copy === 1 ? undefined : -1}
+                >
+                  {project.title}
+                </button>
+                <span className={styles.listSubtitle}>{project.subtitle}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
 
         <p className={styles.smallPrint}>© {new Date().getFullYear()} Mikayla Baldwin</p>
       </div>

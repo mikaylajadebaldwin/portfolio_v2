@@ -30,15 +30,25 @@
   letter-spacing: -0.02em;
 }
 
-/* Project list */
+/* Project list: shows three names at a time, the selected one in the middle.
+   The names move with the images as you scroll (set in page.tsx). */
+.listWindow {
+  --row: 28px; /* height of one name */
+  height: calc(var(--row) * 3);
+  overflow: hidden;
+}
+
 .list {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  will-change: transform;
 }
 
 .list li {
   position: relative;
+  height: var(--row);
+  display: flex;
+  align-items: center;
 }
 
 .listName {
@@ -234,7 +244,7 @@
     gap: 40px;
     padding: 24px 20px 40px;
   }
-  .list,
+  .listWindow,
   .current,
   .cursorLabel {
     display: none;
