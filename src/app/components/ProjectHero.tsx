@@ -11,6 +11,7 @@ export function ProjectHero({
   description,
   note,
   image,
+  badge,
   padded = false,
 }: {
   slug: string; // e.g. "wilderlab", used for the project number
@@ -19,6 +20,8 @@ export function ProjectHero({
   description: string;
   note?: string; // optional small extra line under the description
   image: string; // full path, e.g. "/images/home/wilderlab.jpg"
+  // optional logo in the top right corner of the image, e.g. the ISTD logo, linking to a website
+  badge?: { src: string; alt: string; href: string };
   padded?: boolean; // true when the page around it has 40px padding (the shared project layout)
 }) {
   return (
@@ -41,7 +44,14 @@ export function ProjectHero({
           {note && <p className={styles.note}>{note}</p>}
         </div>
       </div>
-      <img className={styles.image} src={image} alt="" />
+      <div className={styles.imageWrap}>
+        <img className={styles.image} src={image} alt="" />
+        {badge && (
+          <a className={styles.badge} href={badge.href} target="_blank" rel="noopener noreferrer" aria-label={`${badge.alt} (opens in a new tab)`}>
+            <img src={badge.src} alt={badge.alt} />
+          </a>
+        )}
+      </div>
     </header>
   );
 }
