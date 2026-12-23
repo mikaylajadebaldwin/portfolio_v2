@@ -44,7 +44,8 @@ export function Navbar() {
     )}
     <nav className={styles.nav}>
       {/* The name sits in the left column, lined up with the page content */}
-      <div className={styles.inner}>
+      {/* On the About page the photo fills the left side, so the name sits on it with no white box */}
+      <div className={pathname.startsWith("/about") ? `${styles.inner} ${styles.innerClear}` : styles.inner}>
         {/* Always goes to the home page */}
         <a href="/" className={styles.name}>
           Mikayla

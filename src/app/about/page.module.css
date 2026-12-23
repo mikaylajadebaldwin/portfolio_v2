@@ -115,6 +115,31 @@
   }
 }
 
+/* Big screens: the portrait fills the whole left third of the screen, from the very top and left edge
+   (the same width as the dark column on the homepage) and stays put while the text scrolls */
+@media (min-width: 901px) {
+  .page {
+    grid-template-columns: calc(33.333vw - 40px) minmax(0, 1fr);
+  }
+  .photoColumn {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 33.333vw;
+    height: 100vh;
+    z-index: 0;
+  }
+  .photo {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  /* the text stays in the right-hand column */
+  .text {
+    grid-column: 2;
+  }
+}
+
 /* Contact buttons under the intro: thin outline, fill black on hover */
 .buttons {
   display: flex;

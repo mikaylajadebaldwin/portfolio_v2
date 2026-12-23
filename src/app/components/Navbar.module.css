@@ -25,6 +25,11 @@
   padding: 36px 40px 16px; /* name sits in the same spot as on the home page */
 }
 
+/* About page: no white box behind the name (it sits on the photo) */
+.innerClear {
+  background-color: transparent;
+}
+
 /* Name: stacked, regular weight (same style on the homepage) */
 .name {
   font-size: 1.5rem;
