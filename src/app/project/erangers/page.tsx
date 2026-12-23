@@ -1,4 +1,5 @@
 import { Picture } from "../../components/Picture";
+import { ProjectHero } from "../../components/ProjectHero";
 import styles from "./page.module.css";
 import { CardBrowser } from "./CardBrowser";
 
@@ -6,67 +7,14 @@ import { CardBrowser } from "./CardBrowser";
 export default function ErangersPage() {
   return (
     <main className={styles.page}>
-      {/* Header: Box */}
-      <div className={styles.header}>
-        <div className={styles.columns}>
-          <div className={styles.columnsRow}>
-            <div className={styles.columnsCol1}>
-              <div className={styles.image}>
-                <Picture src="/images/erangers/01.png" alt="" aspectRatio={0.603} />
-              </div>
-            </div>
-            <div className={styles.columnsCol2}>
-              <div className={styles.box}>
-                <div className={styles.box2}>
-                  <div className={styles.text}>
-                    <div>
-                      <p>Environmental Rangers (eRangers)</p>
-                    </div>
-                  </div>
-                </div>
-                {/* Description: Box */}
-                <div className={styles.description}>
-                  <div className={styles.text2}>
-                    <div>
-                      <p>eRangers is a card game that teaches kids about New Zealand's freshwater species and how to protect them. Players use environmental DNA to discover species, build their own ecosystem and defend it from the risks they meet. I designed everything, from the gameplay and illustrations to the packaging and rules. It's now sold and given to schools as an educational resource.</p>
-                    </div>
-                  </div>
-                  <div className={styles.box3}>
-                    <div className={styles.box4}>
-                      <div className={styles.text3}>
-                        <div>
-                          <p>Final Bachelor Project</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className={styles.box5}>
-                      <div className={styles.text4}>
-                        <div>
-                          <p>Massey University </p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className={styles.box6}>
-                      <div className={styles.text5}>
-                        <div>
-                          <p>Wellington, New Zealand</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className={styles.box7}>
-                      <div className={styles.text6}>
-                        <div>
-                          <p>2022</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      {/* Full-screen top: dark panel + big image (same as the other project pages) */}
+      <ProjectHero
+        slug="erangers"
+        title="Environmental Rangers (eRangers)"
+        tags={["Final Bachelor Project", "Massey University", "Wellington, New Zealand", "2022"]}
+        description="eRangers is a card game that teaches kids about New Zealand's freshwater species and how to protect them. Players use environmental DNA to discover species, build their own ecosystem and defend it from the risks they meet. I designed everything, from the gameplay and illustrations to the packaging and rules. It's now sold and given to schools as an educational resource."
+        image="/images/erangers/93.jpg"
+      />
       {/* Content: Box */}
       <div className={styles.content}>
         {/* Brand & Visual Identity: Box */}

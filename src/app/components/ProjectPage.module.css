@@ -201,108 +201,11 @@
   }
 }
 
-/* ---------- Full-screen hero (trial) ----------
-   Left third: dark panel like the homepage, with the number, title, info and description.
-   Right two-thirds: one big image, edge to edge. Fills the whole first screen. */
-.hero {
-  display: grid;
-  grid-template-columns: 33.333vw minmax(0, 1fr);
-  height: 100vh;
-  /* pull out of the page padding and the navbar space so it starts at the very top and edges */
-  margin: calc(-40px - var(--nav-height)) -40px 160px;
-}
-
-.heroPanel {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end; /* info and description sit at the bottom */
-  padding: 140px 40px 40px;
-  background-color: #1a1a1a;
-  color: #f5f5f5;
-}
-
-/* Number + title: exactly like the selected project on the homepage
-   (same size, number column width and left edge), in the vertical middle of the screen */
-.heroTitle {
-  position: absolute;
-  top: 50%;
-  left: 40px;
-  right: 40px;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: baseline;
-  font-size: 2rem;
-  line-height: 2.6rem;
-  font-weight: 400;
-  color: #ffffff;
-}
-
-.heroNumber {
-  flex-shrink: 0;
-  width: 3.4rem;
-}
-
-.heroInfo {
-  display: flex;
-  flex-wrap: wrap;
-  padding-top: 1rem;
-  border-top: 1px solid #3a3a3a;
-  font-size: 1rem;
-  line-height: 1.5rem;
-  color: #8a8a8a;
-}
-
-.heroInfo > span:not(:first-child)::before {
-  content: "/";
-  margin: 0 0.4em;
-}
-
-.heroInfoFirst {
-  color: #ffffff;
-  font-weight: 500;
-}
-
-.heroDescription {
-  margin-top: 24px;
-  font-size: 0.9375rem;
-  line-height: 1.5rem;
-  color: #b5b5b5;
-}
-
-.heroImage {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 /* Pages with the hero (big screens): the sections use the same left column as the dark panel,
    so the text and lines below end exactly where the panel's text ends, and images start
    the same distance from the panel's edge */
 @media (min-width: 901px) {
   .withHero .section {
     grid-template-columns: calc(33.333vw - 80px) minmax(0, 1fr);
-  }
-}
-
-/* Phones: image on top, then the dark panel underneath */
-@media (max-width: 900px) {
-  .hero {
-    grid-template-columns: minmax(0, 1fr);
-    height: auto;
-    margin: 0 -20px 80px;
-  }
-  .heroImage {
-    order: -1;
-    aspect-ratio: 4 / 3;
-    height: auto;
-  }
-  .heroPanel {
-    padding: 32px 20px;
-    gap: 32px;
-  }
-  .heroTitle {
-    position: static;
-    transform: none;
   }
 }

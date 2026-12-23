@@ -1,0 +1,115 @@
+/* ---------- Full-screen hero (trial) ----------
+   Left third: dark panel like the homepage, with the number, title, info and description.
+   Right two-thirds: one big image, edge to edge. Fills the whole first screen. */
+.hero {
+  display: grid;
+  grid-template-columns: 33.333vw minmax(0, 1fr);
+  height: 100vh;
+  /* pull up into the navbar space so it starts at the very top of the screen */
+  margin: calc(-1 * var(--nav-height)) 0 160px;
+}
+
+/* inside the shared project layout, also pull out of its 40px padding */
+.padded {
+  margin: calc(-40px - var(--nav-height)) -40px 160px;
+}
+
+.panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* info and description sit at the bottom */
+  padding: 140px 40px 40px;
+  background-color: #1a1a1a;
+  color: #f5f5f5;
+}
+
+/* Number + title: exactly like the selected project on the homepage
+   (same size, number column width and left edge), in the vertical middle of the screen */
+.title {
+  position: absolute;
+  top: 50%;
+  left: 40px;
+  right: 40px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: baseline;
+  font-size: 2rem;
+  line-height: 2.6rem;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+.number {
+  flex-shrink: 0;
+  width: 3.4rem;
+}
+
+.info {
+  display: flex;
+  flex-wrap: wrap;
+  padding-top: 1rem;
+  border-top: 1px solid #3a3a3a;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: #8a8a8a;
+}
+
+.info > span:not(:first-child)::before {
+  content: "/";
+  margin: 0 0.4em;
+}
+
+.infoFirst {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.description {
+  margin-top: 24px;
+  font-size: 0.9375rem;
+  line-height: 1.5rem;
+  color: #b5b5b5;
+}
+
+.note {
+  margin-top: 16px;
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  color: #8a8a8a;
+}
+
+.info a:hover {
+  color: #ffffff;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Phones: image on top, then the dark panel underneath */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+    margin: 0 0 80px;
+  }
+  .padded {
+    margin: 0 -20px 80px;
+  }
+  .image {
+    order: -1;
+    aspect-ratio: 4 / 3;
+    height: auto;
+  }
+  .panel {
+    padding: 32px 20px;
+    gap: 32px;
+  }
+  .title {
+    position: static;
+    transform: none;
+  }
+}

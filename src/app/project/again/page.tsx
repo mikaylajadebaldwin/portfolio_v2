@@ -1,71 +1,19 @@
 import { Picture } from "../../components/Picture";
+import { ProjectHero } from "../../components/ProjectHero";
 import styles from "./page.module.css";
 
 // "again" project page (copied from Builder.io)
 export default function AgainPage() {
   return (
     <main className={styles.page}>
-      {/* Header: Box */}
-      <div className={styles.header}>
-        <div className={styles.columns}>
-          <div className={styles.columnsRow}>
-            <div className={styles.columnsCol1}>
-              <div className={styles.image}>
-                <Picture src="/images/again/01.svg" alt="" aspectRatio={1} fit="contain" />
-              </div>
-            </div>
-            <div className={styles.columnsCol2}>
-              <div className={styles.box}>
-                <div className={styles.box2}>
-                  <div className={styles.text}>
-                    <div>
-                      <p>a:gain ApS</p>
-                    </div>
-                  </div>
-                </div>
-                {/* Description: Box */}
-                <div className={styles.description}>
-                  <div className={styles.text2}>
-                    <div>
-                      <p>As a small company, we all take on many roles. At again I developed the full visual identity, designed and built the website, photographed our projects and produced the marketing material. Everything is designed to support sales and to make again look the same wherever customers meet it.</p>
-                    </div>
-                  </div>
-                  <div className={styles.box3}>
-                    <div className={styles.box4}>
-                      <div className={styles.text3}>
-                        <div>
-                          <p>Graphic &amp; Web Designer</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className={styles.box5}>
-                      <div className={styles.text4}>
-                        <div>
-                          <p>August 2023 - Present</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className={styles.box6}>
-                      <div className={styles.text5}>
-                        <div>
-                          <p>Copenhagen, Denmark</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className={styles.box7}>
-                      <div className={styles.text6}>
-                        <div>
-                          <p><a href="https://www.again.dk/" rel="noopener noreferrer" target="_blank">again.dk</a></p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      {/* Full-screen top: dark panel + big image (same as the other project pages) */}
+      <ProjectHero
+        slug="again"
+        title="a:gain ApS"
+        tags={["Graphic & Web Designer", "August 2023 - Present", "Copenhagen, Denmark", <a key="web" href="https://www.again.dk/" rel="noopener noreferrer" target="_blank">again.dk</a>]}
+        description="As a small company, we all take on many roles. At again I developed the full visual identity, designed and built the website, photographed our projects and produced the marketing material. Everything is designed to support sales and to make again look the same wherever customers meet it."
+        image="/images/home/again-pattern.svg"
+      />
       {/* Content: Box */}
       <div className={styles.content}>
         {/* Brand & Visual Identity: Box */}

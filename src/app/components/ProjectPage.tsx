@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import styles from "./ProjectPage.module.css";
-import { projectNumber } from "../projectOrder";
+import { ProjectHero } from "./ProjectHero";
 
 // Shared layout for project pages: a header, then sections with text on the left and images on the right.
 // Each project page (e.g. project/wilderlab/page.tsx) just fills in the details below.
@@ -39,26 +39,14 @@ export function ProjectPage({ project }: { project: Project }) {
     <main className={project.heroImage ? `${styles.page} ${styles.withHero}` : styles.page} style={{ "--accent": project.accent } as React.CSSProperties}>
       {/* ---------- Header ---------- */}
       {project.heroImage ? (
-        <header className={styles.hero}>
-          <div className={styles.heroPanel}>
-            {/* Number + title: same size and spot as the selected project on the homepage */}
-            <h1 className={styles.heroTitle}>
-              <span className={styles.heroNumber}>{project.slug ? projectNumber(`/project/${project.slug}`) : null}</span>
-              <span>{project.title}</span>
-            </h1>
-            <div>
-              <div className={styles.heroInfo}>
-                {project.tags.map((tag, i) => (
-                  <span key={tag} className={i === 0 ? styles.heroInfoFirst : undefined}>
-                    {tag}
-                  </span>
-                ))}
-              </div>
-              <p className={styles.heroDescription}>{project.description}</p>
-            </div>
-          </div>
-          <img className={styles.heroImage} src={project.heroImage} alt="" />
-        </header>
+        <ProjectHero
+          padded
+          slug={project.slug ?? ""}
+          title={project.title}
+          tags={project.tags}
+          description={project.description}
+          image={project.heroImage}
+        />
       ) : (
       <header className={styles.header}>
         <div className={styles.headerLeft}>

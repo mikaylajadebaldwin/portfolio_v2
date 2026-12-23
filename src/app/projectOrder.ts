@@ -11,7 +11,7 @@ export const PROJECT_ORDER = [
 
 // Project pages that use the full-screen hero at the top (dark panel + big image).
 // On these the name sits on the dark panel in white, and the number is shown in the panel.
-export const HERO_PAGES = ["/project/twenty-typefaces", "/project/wilderlab", "/project/kayla-jewellery"];
+export const HERO_PAGES = PROJECT_ORDER;
 
 // "01", "02"... for a project page, or null if it isn't in the list
 export function projectNumber(path: string) {

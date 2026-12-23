@@ -1,0 +1,47 @@
+/* eslint-disable @next/next/no-img-element */
+import styles from "./ProjectHero.module.css";
+import { projectNumber } from "../projectOrder";
+
+// Full-screen top of a project page: dark panel on the left (number + title in the middle,
+// info and description at the bottom) and one big image on the right, edge to edge.
+export function ProjectHero({
+  slug,
+  title,
+  tags,
+  description,
+  note,
+  image,
+  padded = false,
+}: {
+  slug: string; // e.g. "wilderlab", used for the project number
+  title: string;
+  tags: React.ReactNode[]; // info row, e.g. role / dates / place. The first one is white.
+  description: string;
+  note?: string; // optional small extra line under the description
+  image: string; // full path, e.g. "/images/home/wilderlab.jpg"
+  padded?: boolean; // true when the page around it has 40px padding (the shared project layout)
+}) {
+  return (
+    <header className={padded ? `${styles.hero} ${styles.padded}` : styles.hero}>
+      <div className={styles.panel}>
+        {/* Number + title: same size and spot as the selected project on the homepage */}
+        <h1 className={styles.title}>
+          <span className={styles.number}>{projectNumber(`/project/${slug}`)}</span>
+          <span>{title}</span>
+        </h1>
+        <div>
+          <div className={styles.info}>
+            {tags.map((tag, i) => (
+              <span key={i} className={i === 0 ? styles.infoFirst : undefined}>
+                {tag}
+              </span>
+            ))}
+          </div>
+          <p className={styles.description}>{description}</p>
+          {note && <p className={styles.note}>{note}</p>}
+        </div>
+      </div>
+      <img className={styles.image} src={image} alt="" />
+    </header>
+  );
+}

@@ -1,83 +1,20 @@
 import { Picture } from "../../components/Picture";
+import { ProjectHero } from "../../components/ProjectHero";
 import styles from "./page.module.css";
 
 // "a catalogue of words" project page (copied from Builder.io)
 export default function CatalogueOfWordsPage() {
   return (
     <main className={styles.page}>
-      {/* Header: Box */}
-      <div className={styles.header}>
-        <div className={styles.columns}>
-          <div className={styles.columnsRow}>
-            <div className={styles.columnsCol1}>
-              {/* ISTD logo links to the ISTD website */}
-              <a
-                href="https://www.istd.org.uk/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.image}
-                aria-label="International Society of Typographic Designers (opens in a new tab)"
-              >
-                <Picture src="/images/a-catalogue-of-words/01.svg" alt="ISTD logo" aspectRatio={1} />
-              </a>
-              <div className={styles.text}>
-                <div>
-                  <p>Awarded ISTD membership (MISTD) in the 2022 Student Assessment Scheme, an industry-recognised qualification in typography.</p>
-                </div>
-              </div>
-            </div>
-            <div className={styles.columnsCol2}>
-              <div className={styles.box}>
-                <div className={styles.box2}>
-                  <div className={styles.text2}>
-                    <div>
-                      <p>A Catalogue of Words</p>
-                    </div>
-                  </div>
-                </div>
-                {/* Description: Box */}
-                <div className={styles.description}>
-                  <div className={styles.text3}>
-                    <div>
-                      <p>A Catalogue of Words is a short book for young adults about Roget’s Thesaurus. It follows Peter Mark Roget, the man who made lists, through his classification of all knowledge, to the thesaurus in the digital world. The layout borrows from the thesaurus listing itself: long lists in black and grey, with yellow only where a word matters.</p>
-                    </div>
-                  </div>
-                  <div className={styles.box3}>
-                    <div className={styles.box4}>
-                      <div className={styles.text4}>
-                        <div>
-                          <p>ISTD Editorial Project</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className={styles.box5}>
-                      <div className={styles.text5}>
-                        <div>
-                          <p>Massey University </p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className={styles.box6}>
-                      <div className={styles.text6}>
-                        <div>
-                          <p>Wellington, New Zealand</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className={styles.box7}>
-                      <div className={styles.text7}>
-                        <div>
-                          <p>2022</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      {/* Full-screen top: dark panel + big image (same as the other project pages) */}
+      <ProjectHero
+        slug="a-catalogue-of-words"
+        title="A Catalogue of Words"
+        tags={["ISTD Editorial Project", "Massey University", "Wellington, New Zealand", "2022"]}
+        description="A Catalogue of Words is a short book for young adults about Roget’s Thesaurus. It follows Peter Mark Roget, the man who made lists, through his classification of all knowledge, to the thesaurus in the digital world. The layout borrows from the thesaurus listing itself: long lists in black and grey, with yellow only where a word matters."
+        note="Awarded ISTD membership (MISTD) in the 2022 Student Assessment Scheme, an industry-recognised qualification in typography."
+        image="/images/home/catalogue-cover.jpg"
+      />
       {/* Skills: Box */}
       <div className={styles.skills}>
         <div className={styles.box8}>
