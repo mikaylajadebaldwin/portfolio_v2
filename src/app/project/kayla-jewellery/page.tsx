@@ -12,6 +12,8 @@ const project: Project = {
     "Kayla is my own jewellery brand. Every piece is handmade in Copenhagen, made slowly and thoughtfully from natural stones, freshwater pearls and glass seed beads. Alongside making the jewellery I created everything around it: the logo and brand identity, the photography, the Instagram and the market stall.",
   tags: ["Founder & Designer", "2026", "Copenhagen, Denmark"],
   accent: "#000000",
+  slug: "kayla-jewellery",
+  heroImage: "/images/home/jewellery.jpg",
   folder: "/images/jewellery",
   headerImage: "logo.png",
   headerImageWidth: 150,

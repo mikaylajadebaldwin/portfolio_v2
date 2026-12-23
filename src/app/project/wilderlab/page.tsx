@@ -12,6 +12,8 @@ const project: Project = {
     "Wilderlab NZ is a commercial environmental DNA (eDNA) lab. They provide sampling kits and analysis for biosecurity, threatened species detection, ecosystem health, environmental impact assessment, human health and science education. As their designer I helped shape the brand identity and visually communicate their services, turning complex science into clear, friendly visuals for the wider community.",
   tags: ["Junior Designer & Social Media Assistant", "2021 – 2023", "Wellington, New Zealand"],
   accent: "#1d5a8c",
+  slug: "wilderlab",
+  heroImage: "/images/home/wilderlab.jpg",
   folder: "/images/wilderlab",
   headerImage: "logo.png",
   headerImageWidth: 140,

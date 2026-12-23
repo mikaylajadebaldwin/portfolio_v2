@@ -34,6 +34,18 @@
   }
 }
 
+/* Project pages with the full-screen hero (big screens): no white box, and the name flips colour
+   automatically: white over the dark panel, black over the white page further down */
+@media (min-width: 901px) {
+  .navHero {
+    mix-blend-mode: difference;
+  }
+  .innerHero {
+    background-color: transparent;
+    color: #ffffff;
+  }
+}
+
 /* Name: stacked, regular weight (same style on the homepage) */
 .name {
   font-size: 1.5rem;

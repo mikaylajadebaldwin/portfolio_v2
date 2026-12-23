@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import styles from "./ProjectPage.module.css";
+import { projectNumber } from "../projectOrder";
 
 // Shared layout for project pages: a header, then sections with text on the left and images on the right.
 // Each project page (e.g. project/wilderlab/page.tsx) just fills in the details below.
@@ -24,6 +25,10 @@ export type Project = {
   headerImage: string;
   headerImageWidth?: number; // in pixels, default 120 (wider for long logos)
   headerCaption?: string;
+  // Full-screen hero at the top: dark panel on the left (number, title, info, description)
+  // and this big image on the right. Leave out to use the old header.
+  slug?: string; // e.g. "wilderlab", used for the project number
+  heroImage?: string; // full path, e.g. "/images/home/wilderlab.jpg"
   sections: ProjectSection[];
 };
 
@@ -33,6 +38,25 @@ export function ProjectPage({ project }: { project: Project }) {
   return (
     <main className={styles.page} style={{ "--accent": project.accent } as React.CSSProperties}>
       {/* ---------- Header ---------- */}
+      {project.heroImage ? (
+        <header className={styles.hero}>
+          <div className={styles.heroPanel}>
+            <p className={styles.heroNumber}>{project.slug ? projectNumber(`/project/${project.slug}`) : null}</p>
+            <div>
+              <h1 className={styles.heroTitle}>{project.title}</h1>
+              <div className={styles.heroInfo}>
+                {project.tags.map((tag, i) => (
+                  <span key={tag} className={i === 0 ? styles.heroInfoFirst : undefined}>
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <p className={styles.heroDescription}>{project.description}</p>
+            </div>
+          </div>
+          <img className={styles.heroImage} src={project.heroImage} alt="" />
+        </header>
+      ) : (
       <header className={styles.header}>
         <div className={styles.headerLeft}>
           <img
@@ -55,6 +79,7 @@ export function ProjectPage({ project }: { project: Project }) {
           </div>
         </div>
       </header>
+      )}
 
       {/* ---------- Sections ---------- */}
       {project.sections.map((section) => (
