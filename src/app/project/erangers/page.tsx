@@ -10,9 +10,9 @@ export default function ErangersPage() {
       {/* Full-screen top: dark panel + big image (same as the other project pages) */}
       <ProjectHero
         slug="erangers"
-        title="Environmental Rangers (eRangers)"
+        title="eRangers"
         tags={["Final Bachelor Project", "Massey University", "Wellington, New Zealand", "2022"]}
-        description="eRangers is a card game that teaches kids about New Zealand's freshwater species and how to protect them. Players use environmental DNA to discover species, build their own ecosystem and defend it from the risks they meet. I designed everything, from the gameplay and illustrations to the packaging and rules. It's now sold and given to schools as an educational resource."
+        description="eRangers (Environmental Rangers) is a card game that teaches kids about New Zealand's freshwater species and how to protect them. Players use environmental DNA to discover species, build their own ecosystem and defend it from the risks they meet. I designed everything, from the gameplay and illustrations to the packaging and rules. It's now sold and given to schools as an educational resource."
         image="/images/erangers/93.jpg"
       />
       {/* Content: Box */}
