@@ -912,19 +912,19 @@ export default function AgainPage() {
                 {/* Marketing Material: Box Right */}
                 <div className={styles.marketingMaterialBoxRight}>
                   <div className={styles.image19}>
-                    <Picture src="/images/again/18.webp" alt="" aspectRatio={0.563} />
+                    <Picture src="/images/again/18.jpg" alt="" aspectRatio={0.563} />
                   </div>
                   <div className={styles.image20}>
-                    <Picture src="/images/again/19.webp" alt="" aspectRatio={0.563} />
+                    <Picture src="/images/again/19.jpg" alt="" aspectRatio={0.563} />
                   </div>
                   <div className={styles.image21}>
-                    <Picture src="/images/again/20.webp" alt="" aspectRatio={0.563} />
+                    <Picture src="/images/again/20.jpg" alt="" aspectRatio={0.563} />
                   </div>
                   <div className={styles.image22}>
-                    <Picture src="/images/again/21.webp" alt="" aspectRatio={0.563} />
+                    <Picture src="/images/again/21.jpg" alt="" aspectRatio={0.563} />
                   </div>
                   <div className={styles.image23}>
-                    <Picture src="/images/again/22.webp" alt="" aspectRatio={0.563} />
+                    <Picture src="/images/again/22.jpg" alt="" aspectRatio={0.563} />
                   </div>
                 </div>
               </div>
