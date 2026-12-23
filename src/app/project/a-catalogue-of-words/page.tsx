@@ -13,7 +13,7 @@ export default function CatalogueOfWordsPage() {
         tags={["ISTD Editorial Project", "Massey University", "Wellington, New Zealand", "2022"]}
         description="A Catalogue of Words is a short book for young adults about Roget’s Thesaurus. It follows Peter Mark Roget, the man who made lists, through his classification of all knowledge, to the thesaurus in the digital world. The layout borrows from the thesaurus listing itself: long lists in black and grey, with yellow only where a word matters."
         note="Awarded ISTD membership (MISTD) in the 2022 Student Assessment Scheme, an industry-recognised qualification in typography."
-        image="/images/home/catalogue-cover.jpg"
+        image="/images/a-catalogue-of-words/16.jpg"
         badge={{ src: "/images/a-catalogue-of-words/01.svg", alt: "ISTD logo", href: "https://www.istd.org.uk/" }}
       />
       {/* Skills: Box */}
