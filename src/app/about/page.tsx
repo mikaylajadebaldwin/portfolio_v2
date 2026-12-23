@@ -67,6 +67,34 @@ export default function AboutPage() {
         </section>
 
         <section>
+          <h2 className={styles.heading}>Contact</h2>
+          <div className={styles.row}>
+            <div>
+              <p className={styles.rowTitle}>Email</p>
+            </div>
+            <div className={styles.rowText}>
+              <p>
+                <a href={`mailto:${EMAIL}`} className={styles.contactLink}>
+                  {EMAIL}
+                </a>
+              </p>
+            </div>
+          </div>
+          <div className={styles.row}>
+            <div>
+              <p className={styles.rowTitle}>LinkedIn</p>
+            </div>
+            <div className={styles.rowText}>
+              <p>
+                <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
+                  linkedin.com/in/mikaylabaldwin
+                </a>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section>
           <h2 className={styles.heading}>Experience</h2>
           {experience.map((job) => (
             <div key={job.role} className={styles.row}>

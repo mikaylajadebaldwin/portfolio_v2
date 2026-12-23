@@ -114,3 +114,13 @@
     gap: 8px;
   }
 }
+
+/* Email and LinkedIn in the Contact section: underlined so they read as links */
+.contactLink {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contactLink:hover {
+  opacity: 0.6;
+}

@@ -242,7 +242,6 @@ export default function Home() {
             <a href={CV} target="_blank" rel="noopener noreferrer">
               / View CV
             </a>
-            <a href={`mailto:${EMAIL}`}>/ Contact</a>
           </nav>
         </div>
 
