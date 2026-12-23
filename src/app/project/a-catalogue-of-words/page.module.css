@@ -2540,3 +2540,13 @@ a.image:hover {
   letter-spacing: inherit;
   text-transform: none;
 }
+
+/* Big screens: the section text ends where the text in the dark top panel ends */
+@media (min-width: 901px) {
+  .brandVisualIdentityBoxLeft,
+  .brandVisualIdentityBoxLeft2,
+  .brandVisualIdentityBoxLeft3,
+  .brandVisualIdentityBoxLeft4 {
+    max-width: calc(33.333vw - 80px);
+  }
+}

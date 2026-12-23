@@ -3547,3 +3547,13 @@
   padding-top: 9px;
   padding-bottom: 9px;
 }
+
+/* Big screens: the section text ends where the text in the dark top panel ends */
+@media (min-width: 901px) {
+  .brandVisualIdentityBoxLeft,
+  .marketingMaterialBoxLeft,
+  .productPhotographyBoxLeft,
+  .websiteBoxLeft {
+    max-width: calc(33.333vw - 80px);
+  }
+}
