@@ -33,7 +33,7 @@ const projects = [
     subtitle: "ISTD Editorial Project",
     categories: "Editorial Design / Typography",
     link: "/project/a-catalogue-of-words",
-    image: "/images/a-catalogue-of-words/16.jpg",
+    image: "/images/home/catalogue-cover.jpg",
     focus: "center",
   },
   {
