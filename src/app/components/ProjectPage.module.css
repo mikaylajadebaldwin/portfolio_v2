@@ -276,6 +276,15 @@
   object-fit: cover;
 }
 
+/* Pages with the hero (big screens): the sections use the same left column as the dark panel,
+   so the text and lines below end exactly where the panel's text ends, and images start
+   the same distance from the panel's edge */
+@media (min-width: 901px) {
+  .withHero .section {
+    grid-template-columns: calc(33.333vw - 80px) minmax(0, 1fr);
+  }
+}
+
 /* Phones: image on top, then the dark panel underneath */
 @media (max-width: 900px) {
   .hero {

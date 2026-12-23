@@ -36,7 +36,7 @@ export function ProjectPage({ project }: { project: Project }) {
   const src = (file: string) => `${project.folder}/${file}`;
 
   return (
-    <main className={styles.page} style={{ "--accent": project.accent } as React.CSSProperties}>
+    <main className={project.heroImage ? `${styles.page} ${styles.withHero}` : styles.page} style={{ "--accent": project.accent } as React.CSSProperties}>
       {/* ---------- Header ---------- */}
       {project.heroImage ? (
         <header className={styles.hero}>
