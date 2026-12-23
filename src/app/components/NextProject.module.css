@@ -24,8 +24,13 @@
   color: #8a8a8a;
 }
 
-/* Number + title: same size as the project titles */
+/* Number + title: same size as the project titles, in the vertical middle of the panel */
 .title {
+  position: absolute;
+  top: 50%;
+  left: 40px;
+  right: 40px;
+  transform: translateY(-50%);
   display: flex;
   align-items: baseline;
   font-size: 2rem;
@@ -39,14 +44,6 @@
   width: 3.4rem;
 }
 
-.go {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 1rem;
-  color: #8a8a8a;
-  transition: color 0.2s;
-}
 
 .imageWrap {
   position: relative;
@@ -62,14 +59,11 @@
   transition: transform 0.8s cubic-bezier(0.2, 0, 0.2, 1);
 }
 
-/* On hover: the image zooms in slightly and "View project" turns white */
+/* On hover: the image zooms in slightly (and the "View project" box follows the mouse) */
 .band:hover .image {
   transform: scale(1.03);
 }
 
-.band:hover .go {
-  color: #ffffff;
-}
 
 /* Phones: image on top, text underneath */
 @media (max-width: 900px) {
@@ -83,6 +77,10 @@
   .imageWrap {
     order: -1;
     aspect-ratio: 4 / 3;
+  }
+  .title {
+    position: static;
+    transform: none;
   }
   .panel {
     padding: 24px 20px 32px;
