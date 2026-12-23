@@ -5,7 +5,7 @@ import { neighbours, projectNumber } from "../projectOrder";
 import { ScrollDown } from "./ScrollDown";
 
 // Projects whose top image is light, so the scroll arrow is black instead of white
-const DARK_ARROW = ["twenty-typefaces", "a-catalogue-of-words", "kayla-jewellery", "erangers"];
+const DARK_ARROW = ["twenty-typefaces", "a-catalogue-of-words", "kayla-jewellery"];
 
 // Full-screen top of a project page: dark panel on the left (number + title in the middle,
 // info and description at the bottom) and one big image on the right, edge to edge.
