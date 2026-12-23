@@ -1,8 +1,8 @@
-/* Homepage loading screen: white, with the name top-left and a big counter bottom-right */
+/* Loading screen (every page): white, with the name top-left and a big counter bottom-right */
 .loader {
   position: fixed;
   inset: 0;
-  z-index: 1000;
+  z-index: 2000; /* above everything, including the menu */
   display: flex;
   flex-direction: column;
   justify-content: space-between;

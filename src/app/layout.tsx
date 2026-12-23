@@ -3,6 +3,7 @@ import { Inter_Tight } from "next/font/google";
 import localFont from "next/font/local";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
+import { Loader } from "./components/Loader";
 import "./globals.css";
 
 // The website font. Change it here to use a different Google Font.
@@ -47,6 +48,7 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Footer />
+        <Loader />
       </body>
     </html>
   );
