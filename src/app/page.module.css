@@ -107,7 +107,7 @@
 .links {
   display: flex;
   gap: 24px;
-  font-size: 0.8125rem;
+  font-size: 1rem;
   margin-top: -4px; /* sits a tiny bit higher */
 }
 
