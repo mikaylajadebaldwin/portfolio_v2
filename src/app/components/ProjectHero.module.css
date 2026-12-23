@@ -161,7 +161,7 @@
   color: #ffffff;
   filter: drop-shadow(0 0 6px rgba(0, 0, 0, 0.45)); /* keeps the white arrow visible on busy photos */
   cursor: pointer;
-  transition: opacity 0.2s;
+  transition: opacity 0.3s;
 }
 
 /* black arrow, for light images */
@@ -172,6 +172,13 @@
 
 .scrollDown:hover {
   opacity: 0.6;
+}
+
+/* gone once you start scrolling */
+.scrollDownHidden,
+.scrollDownHidden:hover {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .scrollDown svg {
