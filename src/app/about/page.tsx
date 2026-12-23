@@ -55,42 +55,18 @@ export default function AboutPage() {
             My favourite project was eRangers, an educational card game for kids. I tested the gameplay, illustrated
             the cards and laid out the rules, and 500 copies went to schools across New Zealand.
           </p>
-          <nav className={styles.links}>
-            <a href={`mailto:${EMAIL}`}>/ Contact</a>
-            <a href={LINKEDIN} target="_blank" rel="noopener noreferrer">
-              / LinkedIn
+{/* Contact buttons */}
+          <div className={styles.buttons}>
+            <a href={`mailto:${EMAIL}`} className={styles.button}>
+              {EMAIL}
             </a>
-            <a href={CV} target="_blank" rel="noopener noreferrer">
-              / View CV
+            <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className={styles.button}>
+              LinkedIn
             </a>
-          </nav>
-        </section>
-
-        <section>
-          <h2 className={styles.heading}>Contact</h2>
-          <div className={styles.row}>
-            <div>
-              <p className={styles.rowTitle}>Email</p>
-            </div>
-            <div className={styles.rowText}>
-              <p>
-                <a href={`mailto:${EMAIL}`} className={styles.contactLink}>
-                  {EMAIL}
-                </a>
-              </p>
-            </div>
-          </div>
-          <div className={styles.row}>
-            <div>
-              <p className={styles.rowTitle}>LinkedIn</p>
-            </div>
-            <div className={styles.rowText}>
-              <p>
-                <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
-                  linkedin.com/in/mikaylabaldwin
-                </a>
-              </p>
-            </div>
+            {/* on phones the CV link isn't at the top of the page, so it's here too */}
+            <a href={CV} target="_blank" rel="noopener noreferrer" className={`${styles.button} ${styles.phoneOnly}`}>
+              View CV
+            </a>
           </div>
         </section>
 

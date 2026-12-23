@@ -115,12 +115,32 @@
   }
 }
 
-/* Email and LinkedIn in the Contact section: underlined so they read as links */
-.contactLink {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+/* Contact buttons under the intro: thin outline, fill black on hover */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
 }
 
-.contactLink:hover {
-  opacity: 0.6;
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid #000000;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #000000;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* The CV button only shows on phones (on big screens View CV is at the top of the page) */
+@media (min-width: 901px) {
+  .phoneOnly {
+    display: none;
+  }
 }
