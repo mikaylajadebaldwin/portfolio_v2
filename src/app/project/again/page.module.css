@@ -3557,3 +3557,13 @@
     max-width: calc(33.333vw - 80px);
   }
 }
+
+/* Tonal direction tiles: square (the photos next to them follow the same row height) */
+.box38,
+.box41 {
+  height: auto;
+  aspect-ratio: 1 / 1;
+  padding: 1.25rem;
+  row-gap: 0.5rem;
+  overflow: visible; /* lets a tile grow taller on small screens instead of cutting off the text */
+}
