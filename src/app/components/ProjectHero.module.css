@@ -147,6 +147,38 @@
   }
 }
 
+/* "← Prev  Next →" links in the top-right corner of the dark panel,
+   level with the middle of the name (same style as the homepage menu) */
+.pager {
+  position: absolute;
+  top: 48px;
+  right: 40px;
+  display: flex;
+  gap: 24px;
+  font-size: 1rem;
+  font-weight: 300;
+  color: #b5b5b5;
+}
+
+.pager a:hover {
+  color: #ffffff;
+}
+
+/* when there's a logo in the corner too, the logo sits under the links */
+.pager ~ .badge {
+  top: 96px;
+}
+
+@media (max-width: 900px) {
+  .pager {
+    position: static;
+    margin: 0 0 24px;
+  }
+  .pager ~ .badge {
+    top: 32px;
+  }
+}
+
 /* Plain down arrow, bottom centre of the screen, gently moving up and down */
 .scrollDown {
   position: absolute;

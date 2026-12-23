@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import styles from "./ProjectHero.module.css";
-import { projectNumber } from "../projectOrder";
+import Link from "next/link";
+import { neighbours, projectNumber } from "../projectOrder";
 import { ScrollDown } from "./ScrollDown";
 
 // Projects whose top image is light, so the scroll arrow is black instead of white
@@ -28,9 +29,22 @@ export function ProjectHero({
   badge?: { src: string; alt: string; href: string };
   padded?: boolean; // true when the page around it has 40px padding (the shared project layout)
 }) {
+  const around = neighbours(`/project/${slug}`);
+
   return (
     <header className={padded ? `${styles.hero} ${styles.padded}` : styles.hero}>
       <div className={styles.panel}>
+        {/* Previous / next project, top-right corner of the dark panel */}
+        {around && (
+          <nav className={styles.pager} aria-label="Other projects">
+            <Link href={around.prev.path} title={around.prev.title}>
+              ← Prev
+            </Link>
+            <Link href={around.next.path} title={around.next.title}>
+              Next →
+            </Link>
+          </nav>
+        )}
         {/* optional logo in the top right corner of the dark panel */}
         {badge && (
           <a className={styles.badge} href={badge.href} target="_blank" rel="noopener noreferrer" aria-label={`${badge.alt} (opens in a new tab)`}>
