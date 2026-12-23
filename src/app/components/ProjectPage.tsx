@@ -41,9 +41,12 @@ export function ProjectPage({ project }: { project: Project }) {
       {project.heroImage ? (
         <header className={styles.hero}>
           <div className={styles.heroPanel}>
-            <p className={styles.heroNumber}>{project.slug ? projectNumber(`/project/${project.slug}`) : null}</p>
+            {/* Number + title: same size and spot as the selected project on the homepage */}
+            <h1 className={styles.heroTitle}>
+              <span className={styles.heroNumber}>{project.slug ? projectNumber(`/project/${project.slug}`) : null}</span>
+              <span>{project.title}</span>
+            </h1>
             <div>
-              <h1 className={styles.heroTitle}>{project.title}</h1>
               <div className={styles.heroInfo}>
                 {project.tags.map((tag, i) => (
                   <span key={tag} className={i === 0 ? styles.heroInfoFirst : undefined}>

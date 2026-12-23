@@ -213,26 +213,34 @@
 }
 
 .heroPanel {
+  position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-end; /* info and description sit at the bottom */
   padding: 140px 40px 40px;
   background-color: #1a1a1a;
   color: #f5f5f5;
 }
 
-/* Big project number, top of the panel */
-.heroNumber {
+/* Number + title: exactly like the selected project on the homepage
+   (same size, number column width and left edge), in the vertical middle of the screen */
+.heroTitle {
+  position: absolute;
+  top: 50%;
+  left: 40px;
+  right: 40px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: baseline;
   font-size: 2rem;
-  line-height: 1;
-  color: #8a8a8a;
+  line-height: 2.6rem;
+  font-weight: 400;
+  color: #ffffff;
 }
 
-.heroTitle {
-  font-size: 2.75rem;
-  line-height: 3.2rem;
-  font-weight: 400;
-  margin-bottom: 20px;
+.heroNumber {
+  flex-shrink: 0;
+  width: 3.4rem;
 }
 
 .heroInfo {
@@ -282,6 +290,10 @@
   }
   .heroPanel {
     padding: 32px 20px;
-    gap: 40px;
+    gap: 32px;
+  }
+  .heroTitle {
+    position: static;
+    transform: none;
   }
 }
