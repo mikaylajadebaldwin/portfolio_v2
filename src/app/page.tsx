@@ -41,7 +41,7 @@ const projects = [
     subtitle: "University Editorial Project",
     categories: "Book Design / Typography",
     link: "/project/twenty-typefaces",
-    image: "/images/twenty-typefaces/pattern-poster.jpg", // Flegrei pattern poster
+    image: "/images/twenty-typefaces/cover-mockup.jpg", // open cover mockup
     focus: "center",
   },
   {
