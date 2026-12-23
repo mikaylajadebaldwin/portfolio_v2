@@ -3531,3 +3531,12 @@
 .text59 p + p {
   margin-top: 12px;
 }
+
+/* Button guide: everything inside shown at about three quarters size so it doesn't dominate */
+.sections {
+  padding: 36px 40px;
+}
+
+.sections > * {
+  zoom: 0.75;
+}
