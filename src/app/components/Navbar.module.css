@@ -25,9 +25,13 @@
   padding: 36px 40px 16px; /* name sits in the same spot as on the home page */
 }
 
-/* About page: no white box behind the name (it sits on the photo) */
-.innerClear {
-  background-color: transparent;
+/* About page on big screens: no white box behind the name, and the name is white on the photo.
+   (On phones the photo isn't behind the name, so it stays dark on white.) */
+@media (min-width: 901px) {
+  .innerClear {
+    background-color: transparent;
+    color: #ffffff;
+  }
 }
 
 /* Name: stacked, regular weight (same style on the homepage) */
