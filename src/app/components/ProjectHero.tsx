@@ -20,13 +20,19 @@ export function ProjectHero({
   description: string;
   note?: string; // optional small extra line under the description
   image: string; // full path, e.g. "/images/home/wilderlab.jpg"
-  // optional logo in the top right corner of the image, e.g. the ISTD logo, linking to a website
+  // optional logo in the top right corner of the dark panel, e.g. the ISTD logo, linking to a website
   badge?: { src: string; alt: string; href: string };
   padded?: boolean; // true when the page around it has 40px padding (the shared project layout)
 }) {
   return (
     <header className={padded ? `${styles.hero} ${styles.padded}` : styles.hero}>
       <div className={styles.panel}>
+        {/* optional logo in the top right corner of the dark panel */}
+        {badge && (
+          <a className={styles.badge} href={badge.href} target="_blank" rel="noopener noreferrer" aria-label={`${badge.alt} (opens in a new tab)`}>
+            <img src={badge.src} alt={badge.alt} />
+          </a>
+        )}
         {/* Number + title: same size and spot as the selected project on the homepage */}
         <h1 className={styles.title}>
           <span className={styles.number}>{projectNumber(`/project/${slug}`)}</span>
@@ -46,11 +52,6 @@ export function ProjectHero({
       </div>
       <div className={styles.imageWrap}>
         <img className={styles.image} src={image} alt="" />
-        {badge && (
-          <a className={styles.badge} href={badge.href} target="_blank" rel="noopener noreferrer" aria-label={`${badge.alt} (opens in a new tab)`}>
-            <img src={badge.src} alt={badge.alt} />
-          </a>
-        )}
       </div>
     </header>
   );

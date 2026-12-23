@@ -96,7 +96,7 @@
   object-fit: cover;
 }
 
-/* Logo in the top right corner of the image (level with the name) */
+/* Logo in the top right corner of the dark panel (level with the name) */
 .badge {
   position: absolute;
   top: 36px;
@@ -128,8 +128,8 @@
     order: -1;
   }
   .badge {
-    top: 16px;
-    right: 16px;
+    top: 32px;
+    right: 20px;
     width: 56px;
   }
   .image {
