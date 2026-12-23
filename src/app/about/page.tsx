@@ -7,6 +7,7 @@ export const metadata: Metadata = {
 };
 
 const EMAIL = "mikaylajadebaldwin@gmail.com";
+const PHONE = "+45 71 32 27 76";
 const CV = "/Mikayla_Baldwin_CV_261222.pdf";
 const LINKEDIN = "https://www.linkedin.com/in/mikaylabaldwin/";
 
@@ -59,6 +60,9 @@ export default function AboutPage() {
           <div className={styles.buttons}>
             <a href={`mailto:${EMAIL}`} className={styles.button}>
               / {EMAIL}
+            </a>
+            <a href={`tel:${PHONE.replace(/ /g, "")}`} className={styles.button}>
+              / {PHONE}
             </a>
             <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className={styles.button}>
               / LinkedIn
