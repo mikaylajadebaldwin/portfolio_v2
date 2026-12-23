@@ -11,9 +11,11 @@ export function SlideLink({
   direction,
   className,
   title,
+  hoverLabel,
   children,
   ...rest
 }: {
+  hoverLabel?: string; // shown in a white box that follows the mouse, like on the homepage
   href: string;
   direction: "next" | "prev";
   className?: string;
@@ -49,9 +51,27 @@ export function SlideLink({
     );
   };
 
+  // Moves the hover box to where the mouse is
+  const followMouse = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.currentTarget.style.setProperty("--x", `${e.clientX}px`);
+    e.currentTarget.style.setProperty("--y", `${e.clientY}px`);
+  };
+
   return (
-    <Link href={href} className={className} title={title} onClick={onClick} {...rest}>
+    <Link
+      href={href}
+      className={hoverLabel ? `${className ?? ""} ${styles.hasLabel}` : className}
+      title={hoverLabel ? undefined : title}
+      onClick={onClick}
+      onMouseMove={hoverLabel ? followMouse : undefined}
+      {...rest}
+    >
       {children}
+      {hoverLabel && (
+        <span className={styles.hoverLabel} aria-hidden="true">
+          {hoverLabel}
+        </span>
+      )}
     </Link>
   );
 }

@@ -3,3 +3,29 @@
   flex-shrink: 0;
   vertical-align: -0.2em;
 }
+
+/* White box that follows the mouse, showing which project the link goes to
+   (same style as the "View project" box on the homepage) */
+.hoverLabel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1500;
+  transform: translate(calc(var(--x, 0px) + 16px), calc(var(--y, 0px) + 16px));
+  padding: 8px 12px;
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  font-weight: 400;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+@media (hover: hover) {
+  .hasLabel:hover .hoverLabel {
+    opacity: 1;
+  }
+}

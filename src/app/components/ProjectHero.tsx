@@ -37,10 +37,10 @@ export function ProjectHero({
         {/* Previous / next project, top-right corner of the dark panel */}
         {around && (
           <nav className={styles.pager} aria-label="Other projects">
-            <SlideLink href={around.prev.path} direction="prev" title={around.prev.title}>
+            <SlideLink href={around.prev.path} direction="prev" hoverLabel={`${around.prev.number} ${around.prev.title}`}>
               <Arrow direction="left" /> Prev
             </SlideLink>
-            <SlideLink href={around.next.path} direction="next" title={around.next.title}>
+            <SlideLink href={around.next.path} direction="next" hoverLabel={`${around.next.number} ${around.next.title}`}>
               Next <Arrow direction="right" />
             </SlideLink>
           </nav>
