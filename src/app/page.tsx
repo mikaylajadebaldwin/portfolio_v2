@@ -6,7 +6,6 @@ import { Loader } from "./components/Loader";
 
 const EMAIL = "mikaylajadebaldwin@gmail.com";
 const CV = "/Mikayla_Baldwin_CV_261222.pdf";
-const LINKEDIN = "https://www.linkedin.com/in/mikaylabaldwin/";
 
 // The projects. To add a project, copy one { ... } block and change it.
 // subtitle: shown on the right when the project is selected
@@ -228,14 +227,24 @@ export default function Home() {
 
       {/* ---------- Left: name, project list, footer ---------- */}
       <div className={styles.left}>
-        <h1 className={styles.name}>
-          {/* Home button: same on every page */}
-          <a href="/">
-            Mikayla
-            <br />
-            Baldwin
-          </a>
-        </h1>
+        {/* Top row: name on the left, menu links on the right (on the dark side) */}
+        <div className={styles.topRow}>
+          <h1 className={styles.name}>
+            {/* Home button: same on every page */}
+            <a href="/">
+              Mikayla
+              <br />
+              Baldwin
+            </a>
+          </h1>
+          <nav className={styles.links}>
+            <a href="/about">/ About</a>
+            <a href={CV} target="_blank" rel="noopener noreferrer">
+              / View CV
+            </a>
+            <a href={`mailto:${EMAIL}`}>/ Contact</a>
+          </nav>
+        </div>
 
         {/* The names loop like the images, and scroll with them */}
         <div className={styles.listWindow}>
@@ -301,17 +310,6 @@ export default function Home() {
       {/* ---------- Right: links, intro, current project ---------- */}
       <div className={styles.right}>
         <div>
-          <nav className={styles.links}>
-            <a href="/about">/ About</a>
-            <a href={CV} target="_blank" rel="noopener noreferrer">
-              / View CV
-            </a>
-            {/* LinkedIn and Contact sit on the far right */}
-            <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
-              / LinkedIn
-            </a>
-            <a href={`mailto:${EMAIL}`}>/ Contact</a>
-          </nav>
 
           <div className={styles.intro}>
             <h2 className={styles.role}>Hey, I&apos;m Mikayla</h2>

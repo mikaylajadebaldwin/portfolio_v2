@@ -22,6 +22,15 @@
   min-height: 0;
 }
 
+/* Left column top row: name on the left, menu links on the right */
+.topRow {
+  align-self: start;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
 .name {
   align-self: start;
   font-size: 1.5rem;
@@ -102,16 +111,12 @@
   margin-top: -4px; /* sits a tiny bit higher */
 }
 
-.contactLink {
-  margin-left: auto;
-}
-
 .links a:hover {
   opacity: 0.6;
 }
 
 .intro {
-  margin-top: 40px;
+  margin-top: 0; /* top of the column, level with the name */
   display: flex;
   flex-direction: column;
   gap: 12px;
