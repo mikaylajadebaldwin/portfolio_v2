@@ -4,6 +4,7 @@
 .hero {
   display: grid;
   grid-template-columns: 33.333vw minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr); /* tall images can't stretch it past the screen */
   height: 100vh;
   /* pull up into the navbar space so it starts at the very top of the screen */
   margin: calc(-1 * var(--nav-height)) 0 160px;

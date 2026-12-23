@@ -12,7 +12,7 @@ const project: Project = {
     "An editorial book about twenty typefaces that changed the world and the stories behind them. Bold, colourful section openers and a clear grid carry the reader through each typeface, ending with a fold-out specimen poster for Flegrei, the twentieth typeface I chose myself. \u201CIt is amazing what you can create from a typeface. You can get carried away with making a work of art.\u201D",
   tags: ["University Editorial Project", "Typography", "Editorial Design"],
   slug: "twenty-typefaces",
-  heroImage: "/images/twenty-typefaces/05.jpg",
+  heroImage: "/images/twenty-typefaces/03.jpg",
   folder: "/images/twenty-typefaces",
   headerImage: "24.jpg",
   sections: [
