@@ -245,14 +245,14 @@ export default function ErangersPage() {
                       <div className={styles.columns7Col1}>
                         <div className={styles.box77}>
                           <div className={styles.image93}>
-                            <Picture src="/images/erangers/97.jpg" alt="" aspectRatio={0.75} />
+                            <Picture src="/images/erangers/93.jpg" alt="" aspectRatio={0.75} />
                           </div>
                         </div>
                       </div>
                       <div className={styles.columns7Col2}>
                         <div className={styles.box78}>
                           <div className={styles.image94}>
-                            <Picture src="/images/erangers/93.jpg" alt="" aspectRatio={0.75} />
+                            <Picture src="/images/erangers/94.jpg" alt="" aspectRatio={0.75} />
                           </div>
                         </div>
                       </div>
