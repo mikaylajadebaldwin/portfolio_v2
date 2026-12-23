@@ -151,6 +151,7 @@
    level with the middle of the name (same style as the homepage menu) */
 .pager {
   position: absolute;
+  z-index: 1001; /* above the (invisible) top menu bar, so the links can be clicked */
   top: 48px;
   right: 40px;
   display: flex;
@@ -158,6 +159,12 @@
   font-size: 1rem;
   font-weight: 300;
   color: #b5b5b5;
+}
+
+.pager a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .pager a:hover {

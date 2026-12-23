@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import styles from "./ProjectHero.module.css";
-import Link from "next/link";
+import { Arrow, SlideLink } from "./SlideLink";
 import { neighbours, projectNumber } from "../projectOrder";
 import { ScrollDown } from "./ScrollDown";
 
@@ -37,12 +37,12 @@ export function ProjectHero({
         {/* Previous / next project, top-right corner of the dark panel */}
         {around && (
           <nav className={styles.pager} aria-label="Other projects">
-            <Link href={around.prev.path} title={around.prev.title}>
-              ← Prev
-            </Link>
-            <Link href={around.next.path} title={around.next.title}>
-              Next →
-            </Link>
+            <SlideLink href={around.prev.path} direction="prev" title={around.prev.title}>
+              <Arrow direction="left" /> Prev
+            </SlideLink>
+            <SlideLink href={around.next.path} direction="next" title={around.next.title}>
+              Next <Arrow direction="right" />
+            </SlideLink>
           </nav>
         )}
         {/* optional logo in the top right corner of the dark panel */}

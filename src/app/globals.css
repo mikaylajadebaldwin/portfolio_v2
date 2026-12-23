@@ -19,3 +19,20 @@ body {
   font-family: var(--font-inter-tight), sans-serif;
   padding-top: var(--nav-height); /* room for the fixed navbar */
 }
+
+/* Sliding between projects ("← Prev" / "Next →"): the old page slides out, the new one slides in */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.7s;
+  animation-timing-function: cubic-bezier(0.7, 0, 0.2, 1);
+  animation-fill-mode: both;
+}
+html[data-slide="next"]::view-transition-old(root) { animation-name: slide-out-left; }
+html[data-slide="next"]::view-transition-new(root) { animation-name: slide-in-right; }
+html[data-slide="prev"]::view-transition-old(root) { animation-name: slide-out-right; }
+html[data-slide="prev"]::view-transition-new(root) { animation-name: slide-in-left; }
+
+@keyframes slide-out-left { to { transform: translateX(-100%); } }
+@keyframes slide-in-right { from { transform: translateX(100%); } }
+@keyframes slide-out-right { to { transform: translateX(100%); } }
+@keyframes slide-in-left { from { transform: translateX(-100%); } }

@@ -1,6 +1,6 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
-import Link from "next/link";
+import { Arrow, SlideLink } from "./SlideLink";
 import { usePathname } from "next/navigation";
 import { neighbours } from "../projectOrder";
 import styles from "./NextProject.module.css";
@@ -14,18 +14,18 @@ export function NextProject() {
   const { next } = around;
 
   return (
-    <Link id="next-project" href={next.path} className={styles.band} aria-label={`Next project: ${next.title}`}>
+    <SlideLink id="next-project" href={next.path} direction="next" className={styles.band} aria-label={`Next project: ${next.title}`}>
       <div className={styles.panel}>
         <p className={styles.label}>/ Next project</p>
         <p className={styles.title}>
           <span className={styles.number}>{next.number}</span>
           <span>{next.title}</span>
         </p>
-        <p className={styles.go}>View project →</p>
+        <p className={styles.go}>View project <Arrow direction="right" /></p>
       </div>
       <div className={styles.imageWrap}>
         <img className={styles.image} src={next.image} alt="" loading="lazy" />
       </div>
-    </Link>
+    </SlideLink>
   );
 }
