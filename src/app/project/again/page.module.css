@@ -3525,3 +3525,9 @@
   letter-spacing: inherit;
   text-transform: none;
 }
+
+/* Space between paragraphs in the left-hand text */
+.text8 p + p,
+.text59 p + p {
+  margin-top: 12px;
+}

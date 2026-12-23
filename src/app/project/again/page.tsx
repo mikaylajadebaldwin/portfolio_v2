@@ -35,6 +35,8 @@ export default function AgainPage() {
                   <div className={styles.text8}>
                     <div>
                       <p>I built a full visual identity around again's existing logo: the colour palette, brand patterns and typography. I also made a brand guidelines website so everyone in the company can keep their work consistent.</p>
+                      <p>The patterns repeat the &ldquo;:&rdquo; from the logo, adding texture without competing with the content. The colours come in two worlds: cool greens and teals for precision and the green transition, and warm browns and oranges for the reclaimed, natural materials behind the products.</p>
+                      <p>For type I chose Aptos. It is clean, professional and easy to read, so the patterns and colours can carry the personality.</p>
                     </div>
                   </div>
                   <div className={styles.box10}>
@@ -73,16 +75,6 @@ export default function AgainPage() {
                   </div>
                   {/* Patterns: Box */}
                   <div className={styles.patterns}>
-                    <div className={styles.text12}>
-                      <div>
-                        <p>Brand Patterns</p>
-                      </div>
-                    </div>
-                    <div className={styles.text13}>
-                      <div>
-                        <p><span style={{ fontSize: "16px" }}>Our patterns are derived from the a:gain logo, using the “:” as a repeating element. They extend the identity in a subtle and structured way, adding texture without competing with content. Patterns follow the same tonal principles as the colour palette and always stay within one colour direction, either cool or warm. </span></p>
-                      </div>
-                    </div>
                     <div className={styles.columns3}>
                       <div className={styles.columns3Row}>
                         <div className={styles.columns3Col1}>
@@ -104,21 +96,6 @@ export default function AgainPage() {
                   </div>
                   {/* Colour Palette: Box */}
                   <div className={styles.colourPalette}>
-                    <div className={styles.text14}>
-                      <div>
-                        <p>Colour Palette</p>
-                      </div>
-                    </div>
-                    <div className={styles.text15}>
-                      <div>
-                        <p><span style={{ fontSize: "16px" }}>a:gain’s brand colours reflect both our material foundation and our professional, forward-looking approach. The palette is built around two complementary worlds.</span></p>
-                        <p><br /></p>
-                        <ul><li><strong style={{ fontSize: "16px" }}>The greens and teals</strong><span style={{ fontSize: "16px" }}> express our role in the built environment, precise, reliable, and rooted in measurable impact. They reflect our contribution to the green transition, where documentation, performance, and responsible solutions are essential.</span></li></ul>
-                        <p><br /></p>
-                        <ul><li><strong style={{ fontSize: "16px" }}>The warmer tones, browns and oranges, </strong><span style={{ fontSize: "16px" }}>bring materiality and warmth. They reference the origin of our products: reclaimed resources, natural materials, and the physical reality of construction.</span></li></ul>
-                        <p><br /></p>
-                      </div>
-                    </div>
                     {/* Swatches: Box */}
                     <div className={styles.swatches}>
                       <div className={styles.box16}>
@@ -209,20 +186,6 @@ export default function AgainPage() {
                   </div>
                   {/* Tonal Direction: Box */}
                   <div className={styles.tonalDirection}>
-                    <div className={styles.text30}>
-                      <div>
-                        <p>Tonal Direction</p>
-                      </div>
-                    </div>
-                    <div className={styles.text31}>
-                      <div>
-                        <p><span style={{ fontSize: "16px" }}>The palette is divided into two distinct colour worlds:</span></p>
-                        <p><br /></p>
-                        <ul><li><strong style={{ fontSize: "16px" }}>Cool tones (greens and neutrals)</strong><span style={{ fontSize: "16px" }}> Used to express professionalism, clarity, and a forward-looking approach.</span></li></ul>
-                        <p><br /></p>
-                        <ul><li><strong style={{ fontSize: "16px" }}>Warm tones (browns and oranges) </strong><span style={{ fontSize: "16px" }}>Used to emphasise materiality, tactility, and the origin of our products.</span></li><li><br /></li></ul>
-                      </div>
-                    </div>
                     <div className={styles.box37}>
                       <div className={styles.box38}>
                         <div className={styles.box39}>
@@ -285,18 +248,6 @@ export default function AgainPage() {
                   {/* Typography: Box */}
                   <div className={styles.typography} style={{ fontFamily: "var(--font-aptos), sans-serif" }}>
                     {/* TONAL DIRECTION... */}
-                    <div className={styles.tonalDirection2}>
-                      <div>
-                        <p>Typography</p>
-                      </div>
-                    </div>
-                    <div className={styles.text38}>
-                      <div>
-                        <p>Aptos is the one typeface we use at a:gain. It's clean, modern and easy to read at small sizes, which keeps everything we publish consistent, from the website to proposals and presentations.</p>
-                        <p><br /></p>
-                        <p>I chose it because it's simple and professional. Too many unique elements in our branding would make us feel overly creative and less like a serious player in the market. A trustworthy, straightforward typeface keeps us grounded and lets the other brand elements, like the patterns and colours, create our uniqueness.</p>
-                      </div>
-                    </div>
                     <div className={styles.box43}>
                       <div className={styles.box44}>
                         <span className={styles.span5}>
@@ -439,6 +390,8 @@ export default function AgainPage() {
                   <div className={styles.text59}>
                     <div>
                       <p>I designed the whole again.dk website and built every page in Builder.io. I structured the data so the site stays dynamic and easy to maintain, and worked closely with our software developer throughout.</p>
+                      <p>Every page works on desktop, tablet and mobile, and I documented every button style so anyone adding a page can pick the right one without guessing.</p>
+                      <p>The site shows more than 50 projects, so I built one data model for them all and used reusable symbols for repeated elements: change one, and it updates on every page.</p>
                     </div>
                   </div>
                   <div className={styles.box59}>
@@ -497,32 +450,12 @@ export default function AgainPage() {
                   </div>
                   {/* Mockup: Box */}
                   <div className={styles.mockup}>
-                    <div className={styles.text65}>
-                      <div>
-                        <p>Mockup</p>
-                      </div>
-                    </div>
-                    <div className={styles.text66}>
-                      <div>
-                        <p>Every page is designed to work on desktop, tablet and mobile. Project references, maps and product details reflow to keep the layout clear on any screen.</p>
-                      </div>
-                    </div>
                     <div className={styles.image10}>
                       <Picture src="/images/again/10.png" alt="" aspectRatio={0.36} />
                     </div>
                   </div>
                   {/* Button Guide: Box */}
                   <div className={styles.buttonGuide}>
-                    <div className={styles.text67}>
-                      <div>
-                        <p>Button Guide</p>
-                      </div>
-                    </div>
-                    <div className={styles.text68}>
-                      <div>
-                        <p>Buttons are the most repeated element on the site, so I documented every state and background. Anyone adding a page can pick the right button without guessing.</p>
-                      </div>
-                    </div>
                     {/* Sections : Box */}
                     <div className={styles.sections}>
                       {/* Default buttons: Box */}
@@ -829,16 +762,6 @@ export default function AgainPage() {
                   </div>
                   {/* Other pages: Box */}
                   <div className={styles.otherPages}>
-                    <div className={styles.text123}>
-                      <div>
-                        <p>Project References</p>
-                      </div>
-                    </div>
-                    <div className={styles.text124}>
-                      <div>
-                        <p>The site showcases more than 50 projects, so I built it to scale. I created one data model for all project information and used Builder.io symbols for the repeated page elements. Symbols work like components: I edit one in a single place and the change appears on every page that uses it.</p>
-                      </div>
-                    </div>
                     {/* Østerbrogade reference: Box */}
                     <div className={styles.sterbrogadeReference}>
                       <div className={styles.box124}>

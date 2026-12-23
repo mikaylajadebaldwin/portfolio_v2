@@ -287,7 +287,7 @@ export default function CatalogueOfWordsPage() {
                     <div className={styles.box30} />
                     <div className={styles.text25}>
                       <div>
-                        <p>Specificaions &amp; Strategy</p>
+                        <p>Specifications &amp; Strategy</p>
                       </div>
                     </div>
                   </div>
