@@ -3532,11 +3532,18 @@
   margin-top: 12px;
 }
 
-/* Button guide: everything inside shown at about three quarters size so it doesn't dominate */
+/* Button guide: no background, and the rows of buttons kept compact
+   (text stays the normal size) */
 .sections {
-  padding: 36px 40px;
+  padding: 0;
+  background-color: transparent;
 }
 
-.sections > * {
-  zoom: 0.75;
+.sections div[style*="grid-template-columns"] {
+  max-width: 560px;
+}
+
+.sections div[style*="border-radius"] {
+  padding-top: 9px;
+  padding-bottom: 9px;
 }
