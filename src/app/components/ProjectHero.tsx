@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import styles from "./ProjectHero.module.css";
 import { projectNumber } from "../projectOrder";
+import { ScrollDown } from "./ScrollDown";
 
 // Full-screen top of a project page: dark panel on the left (number + title in the middle,
 // info and description at the bottom) and one big image on the right, edge to edge.
@@ -53,6 +54,8 @@ export function ProjectHero({
       <div className={styles.imageWrap}>
         <img className={styles.image} src={image} alt="" />
       </div>
+      {/* box with a down arrow, bottom centre, so people know to scroll */}
+      <ScrollDown />
     </header>
   );
 }

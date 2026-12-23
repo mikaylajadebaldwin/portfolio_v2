@@ -2,6 +2,7 @@
    Left third: dark panel like the homepage, with the number, title, info and description.
    Right two-thirds: one big image, edge to edge. Fills the whole first screen. */
 .hero {
+  position: relative;
   display: grid;
   grid-template-columns: 33.333vw minmax(0, 1fr);
   grid-template-rows: minmax(0, 1fr); /* tall images can't stretch it past the screen */
@@ -144,4 +145,47 @@
     position: static;
     transform: none;
   }
+}
+
+/* Box with a down arrow, bottom centre of the screen */
+.scrollDown {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border: 1px solid #1a1a1a;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.scrollDown:hover {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+/* the arrow gently nudges down now and then */
+.scrollDown svg {
+  animation: nudge 2.4s ease-in-out infinite;
+}
+
+@keyframes nudge {
+  0%, 60%, 100% { transform: translateY(0); }
+  75% { transform: translateY(3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scrollDown svg { animation: none; }
+}
+
+/* Phones: the top section isn't full-screen, so no arrow needed */
+@media (max-width: 900px) {
+  .scrollDown { display: none; }
 }
