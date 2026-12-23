@@ -55,17 +55,17 @@ export default function AboutPage() {
             My favourite project was eRangers, an educational card game for kids. I tested the gameplay, illustrated
             the cards and laid out the rules, and 500 copies went to schools across New Zealand.
           </p>
-{/* Contact buttons */}
+{/* Contact links: at the top of the page on big screens, under the intro on phones */}
           <div className={styles.buttons}>
             <a href={`mailto:${EMAIL}`} className={styles.button}>
-              {EMAIL}
+              / {EMAIL}
             </a>
             <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className={styles.button}>
-              LinkedIn
+              / LinkedIn
             </a>
             {/* on phones the CV link isn't at the top of the page, so it's here too */}
             <a href={CV} target="_blank" rel="noopener noreferrer" className={`${styles.button} ${styles.phoneOnly}`}>
-              View CV
+              / View CV
             </a>
           </div>
         </section>
