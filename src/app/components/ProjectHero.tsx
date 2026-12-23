@@ -3,6 +3,9 @@ import styles from "./ProjectHero.module.css";
 import { projectNumber } from "../projectOrder";
 import { ScrollDown } from "./ScrollDown";
 
+// Projects whose top image is light, so the scroll arrow is black instead of white
+const DARK_ARROW = ["twenty-typefaces", "a-catalogue-of-words", "kayla-jewellery", "erangers"];
+
 // Full-screen top of a project page: dark panel on the left (number + title in the middle,
 // info and description at the bottom) and one big image on the right, edge to edge.
 export function ProjectHero({
@@ -54,8 +57,8 @@ export function ProjectHero({
       <div className={styles.imageWrap}>
         <img className={styles.image} src={image} alt="" />
       </div>
-      {/* box with a down arrow, bottom centre, so people know to scroll */}
-      <ScrollDown />
+      {/* down arrow, bottom centre, so people know to scroll */}
+      <ScrollDown dark={DARK_ARROW.includes(slug)} />
     </header>
   );
 }
