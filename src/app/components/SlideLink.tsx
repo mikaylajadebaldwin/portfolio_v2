@@ -3,6 +3,36 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import styles from "./SlideLink.module.css";
 
+type Router = ReturnType<typeof useRouter>;
+
+// Opens a page with an animated transition. direction:
+//   "next" / "prev": slide sideways (between projects)
+//   "up": the new page slides up from the bottom (homepage → project)
+//   "down": the current page slides down and away (project → homepage)
+// Returns false if the browser can't animate it (then the link just opens normally).
+export function navigateWithTransition(router: Router, href: string, direction: "next" | "prev" | "up" | "down") {
+  const doc = document as Document & { startViewTransition?: (cb: () => Promise<void>) => unknown };
+  if (!doc.startViewTransition || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
+  document.documentElement.dataset.slide = direction;
+  doc.startViewTransition(
+    () =>
+      new Promise<void>((resolve) => {
+        router.push(href);
+        const started = Date.now();
+        // wait until the new page is on screen (or give up after 3 seconds)
+        const check = () => {
+          if (window.location.pathname === href || Date.now() - started > 3000) {
+            setTimeout(resolve, 50);
+          } else {
+            setTimeout(check, 16);
+          }
+        };
+        check();
+      })
+  );
+  return true;
+}
+
 // A link to another project that slides the page sideways:
 // "next" slides the new page in from the right, "prev" from the left.
 // Browsers that can't do the slide just open the page normally.
@@ -29,26 +59,7 @@ export function SlideLink({
   const onClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     // let cmd/ctrl-click open a new tab as normal
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
-    const doc = document as Document & { startViewTransition?: (cb: () => Promise<void>) => unknown };
-    if (!doc.startViewTransition || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    e.preventDefault();
-    document.documentElement.dataset.slide = direction;
-    doc.startViewTransition(
-      () =>
-        new Promise<void>((resolve) => {
-          router.push(href);
-          const started = Date.now();
-          // wait until the new page is on screen (or give up after 3 seconds)
-          const check = () => {
-            if (window.location.pathname === href || Date.now() - started > 3000) {
-              setTimeout(resolve, 50);
-            } else {
-              setTimeout(check, 16);
-            }
-          };
-          check();
-        })
-    );
+    if (navigateWithTransition(router, href, direction)) e.preventDefault();
   };
 
   // Moves the hover box to where the mouse is

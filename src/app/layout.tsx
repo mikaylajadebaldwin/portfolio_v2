@@ -4,6 +4,7 @@ import localFont from "next/font/local";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { Loader } from "./components/Loader";
+import { PageTransitions } from "./components/PageTransitions";
 import "./globals.css";
 
 // The website font. Change it here to use a different Google Font.
@@ -49,6 +50,7 @@ export default function RootLayout({
         {children}
         <Footer />
         <Loader />
+        <PageTransitions />
       </body>
     </html>
   );

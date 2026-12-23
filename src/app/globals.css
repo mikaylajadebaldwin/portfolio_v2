@@ -36,3 +36,14 @@ html[data-slide="prev"]::view-transition-new(root) { animation-name: slide-in-le
 @keyframes slide-in-right { from { transform: translateX(100%); } }
 @keyframes slide-out-right { to { transform: translateX(100%); } }
 @keyframes slide-in-left { from { transform: translateX(-100%); } }
+
+/* Homepage ↔ project pages: a project slides up from the bottom, and slides down to go back home */
+html[data-slide="up"]::view-transition-old(root) { animation-name: drift-up; }
+html[data-slide="up"]::view-transition-new(root) { animation-name: slide-in-bottom; }
+html[data-slide="down"]::view-transition-old(root) { animation-name: slide-out-bottom; z-index: 1; }
+html[data-slide="down"]::view-transition-new(root) { animation-name: drift-down; }
+
+@keyframes slide-in-bottom { from { transform: translateY(100%); } }
+@keyframes slide-out-bottom { to { transform: translateY(100%); } }
+@keyframes drift-up { to { transform: translateY(-15%); opacity: 0.6; } }
+@keyframes drift-down { from { transform: translateY(-15%); opacity: 0.6; } }
