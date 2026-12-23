@@ -39,8 +39,10 @@
 }
 
 .title {
-  font-size: 1.75rem;
-  line-height: 2.2rem;
+  /* same size as the homepage "Hey, I'm Mikayla" and the project titles */
+  font-size: 2rem;
+  line-height: 2.6rem;
+  font-weight: 400;
   color: #000000;
   margin-bottom: 8px;
 }
