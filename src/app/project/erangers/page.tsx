@@ -68,9 +68,6 @@ export default function ErangersPage() {
                 <div className={styles.brandVisualIdentityBoxRight}>
                   {/* Logo: Box */}
                   <div className={styles.logo}>
-                    <div className={styles.image2}>
-                      <Picture src="/images/erangers/02.jpg" alt="" aspectRatio={0.59} />
-                    </div>
                     <div className={styles.image3}>
                       <Picture src="/images/erangers/03.png" alt="" aspectRatio={0.707} />
                     </div>
