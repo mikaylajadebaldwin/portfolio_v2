@@ -109,11 +109,12 @@
   gap: 24px;
   font-size: 1rem;
   font-weight: 300; /* a little lighter than the name */
-  margin-right: 24px; /* sits a bit in from the edge of the dark column */
+  margin-right: 8px; /* sits a little in from the edge of the dark column */
+  color: #b5b5b5; /* softer than the white name */
 }
 
 .links a:hover {
-  opacity: 0.6;
+  color: #ffffff;
 }
 
 .intro {
