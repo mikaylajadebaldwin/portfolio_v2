@@ -160,7 +160,7 @@
 @media (min-width: 901px) {
   .buttons {
     position: absolute;
-    top: 32px;
+    top: 47px; /* level with the middle of the name */
     left: calc(33.333vw + 80px);
     z-index: 1001;
     margin-top: 0;
