@@ -56,28 +56,6 @@
   color: #171717;
 }
 
-/* About page menu links: same size and spot as on the homepage (the right third of the screen).
-   Scrolls away with the page. */
-.links {
-  position: absolute;
-  top: 32px;
-  left: calc(66.666% + 40px);
-  right: 40px;
-  z-index: 1001;
-  display: flex;
-  gap: 24px;
-  font-size: 0.8125rem;
-  color: #000000;
-}
-
-.pushRight {
-  margin-left: auto;
-}
-
-.links a:hover {
-  opacity: 0.6;
-}
-
 /* Smaller screens: one column */
 @media (max-width: 900px) {
   .nav {
@@ -87,10 +65,6 @@
   .number {
     top: 24px;
     right: 20px;
-  }
-  /* on phones the links stay in the About page text instead */
-  .links {
-    display: none;
   }
   .inner {
     margin: 0 -20px;

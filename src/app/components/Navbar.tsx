@@ -13,11 +13,6 @@ const PROJECT_ORDER = [
   "/project/kayla-jewellery",
 ];
 
-// Links shown at the top of the About page, in the same spot as on the homepage
-const EMAIL = "mikaylajadebaldwin@gmail.com";
-const CV = "/Mikayla_Baldwin_CV_261222.pdf";
-const LINKEDIN = "https://www.linkedin.com/in/mikaylabaldwin/";
-
 export function Navbar() {
   const pathname = usePathname();
   // The homepage has its own name and links, so the navbar is hidden there
@@ -30,18 +25,6 @@ export function Navbar() {
     <>
     {/* Project number in the top right corner, matching the homepage list */}
     {number && <span className={styles.number}>{number}</span>}
-    {/* About page: menu links at the top right, like the homepage */}
-    {pathname.startsWith("/about") && (
-      <nav className={styles.links}>
-        <a href={CV} target="_blank" rel="noopener noreferrer">
-          / View CV
-        </a>
-        <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className={styles.pushRight}>
-          / LinkedIn
-        </a>
-        <a href={`mailto:${EMAIL}`}>/ Contact</a>
-      </nav>
-    )}
     <nav className={styles.nav}>
       {/* The name sits in the left column, lined up with the page content */}
       {/* On the About page the photo fills the left side, so the name sits on it with no white box */}
