@@ -3,7 +3,7 @@
 // If you reorder or rename the projects on the homepage, change this list too.
 export const PROJECTS = [
   { path: "/project/again", title: "a:gain ApS", image: "/images/home/again-pattern.svg" },
-  { path: "/project/erangers", title: "eRangers", image: "/images/erangers/97.jpg" },
+  { path: "/project/erangers", title: "eRangers", image: "/images/erangers/02.jpg" },
   { path: "/project/a-catalogue-of-words", title: "A Catalogue of Words", image: "/images/home/catalogue-cover.jpg" },
   { path: "/project/twenty-typefaces", title: "Twenty Typefaces", image: "/images/twenty-typefaces/cover-mockup.jpg" },
   { path: "/project/wilderlab", title: "Wilderlab", image: "/images/home/wilderlab.jpg" },

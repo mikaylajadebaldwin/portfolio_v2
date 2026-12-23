@@ -24,7 +24,7 @@ const projects = [
     subtitle: "Final Bachelors Project",
     categories: "Illustration / Game Design",
     link: "/project/erangers",
-    image: "/images/erangers/97.jpg", // a child playing with the cards
+    image: "/images/erangers/02.jpg", // cards being played on the table
     focus: "center",
   },
   {

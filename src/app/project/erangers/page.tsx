@@ -13,7 +13,7 @@ export default function ErangersPage() {
         title="eRangers"
         tags={["Final Bachelor Project", "Massey University", "Wellington, New Zealand", "2022"]}
         description="eRangers (Environmental Rangers) is a card game that teaches kids about New Zealand's freshwater species and how to protect them. Players use environmental DNA to discover species, build their own ecosystem and defend it from the risks they meet. I designed everything, from the gameplay and illustrations to the packaging and rules. It's now sold and given to schools as an educational resource."
-        image="/images/erangers/97.jpg"
+        image="/images/erangers/02.jpg"
       />
       {/* Content: Box */}
       <div className={styles.content}>
