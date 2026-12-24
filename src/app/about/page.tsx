@@ -56,6 +56,10 @@ export default function AboutPage() {
             My favourite project was eRangers, an educational card game for kids. I tested the gameplay, illustrated
             the cards and laid out the rules, and 500 copies went to schools across New Zealand.
           </p>
+          <p>
+            Away from the screen I make jewellery and do printmaking. Working with my hands keeps me close to
+            materials and craft, and it feeds back into my design work.
+          </p>
 {/* Contact links: at the top of the page on big screens, under the intro on phones */}
           <div className={styles.buttons}>
             <a href={`mailto:${EMAIL}`} className={styles.button}>
